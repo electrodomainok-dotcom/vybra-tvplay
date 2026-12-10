@@ -116,3 +116,4 @@ La URL de la playlist vive en Supabase, no en la APK:
 - El selector de perfiles y los textos generales del reproductor siguen
   en el idioma original del repo; traducirlos no formó parte de esta
   adaptación.
+
