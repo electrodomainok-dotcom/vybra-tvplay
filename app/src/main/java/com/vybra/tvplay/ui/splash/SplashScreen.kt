@@ -100,9 +100,9 @@ fun SplashScreen(message: String? = null) {
             horizontalAlignment = Alignment.CenterHorizontally,
         ) {
             Image(
-                painter = painterResource(R.drawable.ic_iptv_logo),
+                painter = painterResource(R.drawable.vybra_logo),
                 contentDescription = stringResource(R.string.app_name),
-                modifier = Modifier.size(width = 320.dp, height = 140.dp),
+                modifier = Modifier.size(168.dp),
             )
 
             Spacer(Modifier.height(28.dp))

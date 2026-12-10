@@ -1,0 +1,327 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Vybra TV</string>
+
+    <string name="nav_channels">Canales</string>
+    <string name="nav_settings">Configuración</string>
+
+    <string name="settings_title">Configurar fuente</string>
+    <string name="settings_source_type">Tipo de fuente</string>
+    <string name="settings_source_m3u">M3U</string>
+    <string name="settings_source_xtream">Xtream</string>
+    <string name="settings_m3u_url">URL M3U</string>
+    <string name="settings_xtream_host">Host (ej.: http://example.com:8080)</string>
+    <string name="settings_xtream_user">Usuario</string>
+    <string name="settings_xtream_pass">Contraseña</string>
+    <string name="settings_save">Guardar</string>
+    <string name="settings_saved">Guardado</string>
+
+    <string name="wizard_welcome_title">Bienvenido</string>
+    <string name="wizard_welcome_body">Un reproductor de IPTV liviano para tu TV. En tres pasos estás listo para mirar.</string>
+    <string name="wizard_configure">Configurar fuente</string>
+    <string name="wizard_step1_title">Tu fuente</string>
+    <string name="wizard_step1_body">Elige M3U (una sola URL) o Xtream (host, usuario y contraseña) de tu proveedor.</string>
+    <string name="wizard_step2_title">Se completa una sola vez</string>
+    <string name="wizard_step2_body">La app recuerda tus datos y actualiza el catálogo automáticamente.</string>
+    <string name="wizard_step3_title">A mirar</string>
+    <string name="wizard_step3_body">TV, películas y series en una sola lista, todo manejable con el control remoto.</string>
+    <string name="wizard_keyboard_hint">Consejo: un teclado USB ahorra mucho tiempo de tipeo con el control remoto al ingresar tu fuente.</string>
+
+    <string name="channels_loading">Cargando canales…</string>
+    <string name="channels_empty">No se encontraron canales.</string>
+    <string name="channels_refresh">Actualizar</string>
+    <string name="channels_open_settings">Abrir configuración</string>
+    <string name="channels_all_categories">Todos</string>
+    <string name="channels_play">Reproducir</string>
+    <string name="channels_last_watched">Visto recientemente</string>
+    <string name="channels_settings_hint">Configuración</string>
+
+    <string name="tab_tv">Televisión</string>
+    <string name="tab_movies">Películas</string>
+    <string name="tab_series">Series</string>
+    <string name="channels_empty_type_tv">Sin canales.</string>
+    <string name="channels_empty_type_movies">No hay películas disponibles en esta fuente.</string>
+    <string name="channels_empty_type_series">No hay series disponibles en esta fuente.</string>
+    <string name="channels_series_not_playable">Los episodios llegan en un paso siguiente.</string>
+
+    <string name="favorites_empty_title">Todavía no hay favoritos</string>
+    <string name="favorites_empty_body">Selecciona los canales que miras seguido.</string>
+    <string name="favorites_manage">Administrar canales</string>
+    <string name="favorites_done">Listo</string>
+    <string name="favorites_hint_add">OK = agregar o quitar</string>
+    <string name="favorites_marker">★</string>
+    <string name="favorites_all_categories">Todos</string>
+
+    <string name="search_placeholder">Buscar…</string>
+    <string name="search_empty">No se encontró nada para \"%1$s\".</string>
+    <string name="search_clear">Borrar</string>
+
+    <string name="detail_play">Reproducir</string>
+    <string name="detail_resume">Continuar</string>
+    <string name="detail_resume_hint">desde %1$s</string>
+    <string name="detail_add_to_list">Agregar a mi lista</string>
+    <string name="detail_remove_from_list">Quitar de mi lista</string>
+    <string name="detail_loading">Cargando…</string>
+    <string name="detail_not_found">Película no encontrada.</string>
+    <string name="detail_back">Volver</string>
+
+    <string name="rail_my_list">Mi lista</string>
+    <string name="rail_continue_watching">Seguir viendo</string>
+    <string name="rail_popular_now">Popular ahora</string>
+    <string name="tmdb_attribution">Popularidad vía TMDB</string>
+
+    <string name="series_season_prefix">S%1$d</string>
+    <string name="series_episode_prefix">E%1$d</string>
+    <string name="series_no_episodes">Esta serie no tiene episodios reproducibles.</string>
+    <string name="series_load_failed">No se pudo cargar la información de la serie</string>
+
+    <string name="player_error_skipping">\"%1$s\" no se reproduce — siguiente…</string>
+
+    <string name="status_refreshing">Actualizando…</string>
+    <string name="status_ok">Actualizado %1$s</string>
+    <string name="status_stale">Desactualizado (%1$s)</string>
+    <string name="status_error">La actualización falló</string>
+    <string name="status_never">Todavía no actualizado</string>
+    <string name="duration_just_now">recién</string>
+    <string name="duration_minutes_ago">hace %1$d min</string>
+    <string name="duration_hours_ago">hace %1$d h</string>
+    <string name="duration_days_ago">hace %1$d d</string>
+
+    <string name="epg_now_prefix">Ahora: %1$s</string>
+    <string name="hero_now_on_prefix">AHORA EN VIVO · %1$s</string>
+    <string name="hero_view_series">Ver</string>
+    <string name="hero_more_info">Más info</string>
+    <string name="profile_picker_title">¿Quién está mirando?</string>
+    <string name="detail_section_overview">Sinopsis</string>
+    <string name="player_skip_intro">Saltar intro</string>
+    <string name="rail_recently_added">Novedades en tu catálogo</string>
+    <string name="rail_watchlist">Guardar para más tarde</string>
+    <string name="detail_save_for_later">Guardar para más tarde</string>
+    <string name="detail_remove_from_watchlist">Quitar de más tarde</string>
+
+    <string name="error_generic">Algo salió mal.</string>
+    <string name="error_retry">Reintentar</string>
+    <string name="error_no_source">No hay ninguna fuente configurada.</string>
+
+    <string name="detail_resume_remaining">quedan %1$s</string>
+    <string name="status_refreshing_count">Actualizando… %1$d</string>
+
+    <string name="keyhint_ok_play">OK Reproducir</string>
+    <string name="keyhint_menu_favorites">MENU Favoritos</string>
+    <string name="keyhint_search">▶ Buscar</string>
+    <string name="keyhint_settings">⋮ Configuración</string>
+    <string name="keyhint_menu_settings">MENU Configuración</string>
+    <string name="keyhint_ok_toggle_favorite">OK Favorito sí/no</string>
+    <string name="keyhint_back_exit">BACK Volver</string>
+    <string name="keyhint_info_channel">INFO Info del canal</string>
+    <string name="keyhint_num_channel">0-9 Número de canal</string>
+    <string name="keyhint_updown_channel">▲▼ Canales</string>
+    <string name="keyhint_ok_pause">OK Pausa</string>
+    <string name="keyhint_green_tracks">VERDE Audio/Subtítulos</string>
+    <string name="keyhint_yellow_info">AMARILLO Info</string>
+    <string name="keyhint_blue_stats">AZUL Estadísticas</string>
+
+    <string name="search_recent">Recientes</string>
+    <string name="search_voice">Habla para buscar</string>
+    <string name="search_voice_unsupported">Reconocimiento de voz no disponible.</string>
+    <string name="search_clear_recent">Borrar recientes</string>
+
+    <string name="icon_desc_search">Buscar</string>
+    <string name="icon_desc_play">Reproducir</string>
+    <string name="icon_desc_back">Volver</string>
+    <string name="icon_desc_bookmark_add">Agregar a mi lista</string>
+    <string name="icon_desc_bookmark_remove">Quitar de mi lista</string>
+    <string name="icon_desc_voice">Habla para buscar</string>
+    <string name="icon_desc_settings">Configuración</string>
+
+    <string name="player_no_stream">Stream no disponible.</string>
+    <string name="player_error_title">No se puede reproducir este stream</string>
+    <string name="player_error_retry">Reintentar</string>
+    <string name="player_error_next">Siguiente</string>
+    <string name="player_error_exit">Volver</string>
+
+    <string name="player_audio_title">Audio</string>
+    <string name="player_audio_empty">No se encontraron pistas de audio</string>
+    <string name="player_subtitle_title">Subtítulos</string>
+    <string name="player_subtitle_off">Desactivados</string>
+    <string name="player_subtitle_empty">Este stream no tiene subtítulos</string>
+    <string name="player_subtitle_delay">Retraso de subtítulos</string>
+    <string name="player_subtitle_delay_hint">◀ ▶ en pasos de 0,1 s (0 – 10 s)</string>
+    <string name="player_panel_hint">▲ ARRIBA o MENU abre este panel</string>
+    <string name="player_panel_hint_nav">▲▼ Elegir · OK Confirmar</string>
+    <string name="player_panel_hint_back">BACK Cerrar</string>
+    <string name="player_banner_now">Ahora: %1$s</string>
+    <string name="player_banner_next">Después: %1$s</string>
+    <string name="player_aspect_title">Relación de aspecto</string>
+    <string name="player_aspect_fit">Ajustar</string>
+    <string name="player_aspect_fill">Rellenar</string>
+    <string name="player_aspect_zoom">Zoom</string>
+
+    <string name="player_stats_title">Info del stream</string>
+    <string name="player_stats_resolution">Resolución: %1$s</string>
+    <string name="player_stats_bitrate">Bitrate: %1$s</string>
+    <string name="player_stats_codec">Códec: %1$s</string>
+    <string name="player_stats_buffer">Búfer: %1$s</string>
+    <string name="player_stats_dropped">Fotogramas perdidos: %1$d</string>
+
+    <string name="player_ch_input">Canal: %1$s</string>
+    <string name="player_ch_input_hint">Pulsa OK para ir</string>
+
+    <string name="rail_all_channels">Todos los canales</string>
+    <string name="rail_categories">Por categoría</string>
+    <string name="rail_related">Más en %1$s</string>
+
+    <string name="episode_watched">✓ Visto</string>
+    <string name="episode_airdate">Emitido el %1$s</string>
+    <string name="season_progress">%1$d de %2$d vistos</string>
+
+    <string name="rail_top_ten">Top 10 de esta semana</string>
+    <string name="rail_more_like_this">Más como esto</string>
+    <string name="rail_cast">Reparto</string>
+
+    <string name="detail_trailer">Tráiler</string>
+    <string name="icon_desc_trailer">Reproducir tráiler</string>
+
+    <string name="player_next_episode_title">Episodio siguiente</string>
+    <string name="player_next_episode_in">En %1$ds</string>
+    <string name="player_next_episode_now">Reproducir ahora</string>
+    <string name="player_next_episode_cancel">Cancelar</string>
+
+    <string name="settings_refresh_title">Actualizar catálogo</string>
+    <string name="settings_refresh_body">Vuelve a traer canales, películas y series desde tu fuente.</string>
+    <string name="settings_refresh_now">Actualizar ahora</string>
+
+    <string name="settings_auto_refresh_title">Actualización automática</string>
+    <string name="settings_auto_refresh_body">Actualiza el catálogo automáticamente cada noche mientras duermes.</string>
+    <string name="settings_auto_refresh_on">Activado</string>
+    <string name="settings_auto_refresh_off">Desactivado</string>
+    <string name="settings_auto_refresh_hour">Hora: %1$02d:00</string>
+    <string name="settings_auto_refresh_hour_prev">− 1 hora</string>
+    <string name="settings_auto_refresh_hour_next">+ 1 hora</string>
+
+    <string name="profiles_title">Perfiles</string>
+    <string name="profiles_body">Cada usuario tiene su propia lista, favoritos y progreso.</string>
+    <string name="profiles_manage">Administrar perfiles</string>
+    <string name="profiles_add">Agregar perfil</string>
+    <string name="profiles_rename">Editar</string>
+    <string name="profiles_delete">Eliminar</string>
+    <string name="profiles_active">Activo</string>
+    <string name="profiles_name_label">Nombre</string>
+    <string name="profiles_color_label">Color</string>
+    <string name="profiles_default_new_name">Perfil %1$d</string>
+    <string name="profiles_select">Seleccionar</string>
+
+    <string name="splash_loading">INICIANDO…</string>
+
+    <string name="about_title">Acerca de esta app</string>
+    <string name="about_open_source">Código abierto bajo la Apache License 2.0.</string>
+    <string name="about_tmdb_credit">Los datos de películas y series provienen de The Movie Database (TMDB).</string>
+    <!-- Exact wording required by TMDB's API terms of use. Do not translate. -->
+    <string name="about_tmdb_disclaimer" translatable="false">This product uses the TMDB API but is not endorsed or certified by TMDB.</string>
+    <string name="about_formuler_disclaimer">Sin afiliación con Formuler. &quot;Formuler&quot; y &quot;Z10 Pro Max&quot; son marcas comerciales de sus respectivos propietarios.</string>
+    <string name="settings_category_filter">Filtro de categorías (códigos de país)</string>
+    <string name="settings_category_filter_hint">Ej.: NL, UK, US. Vacío = todas las categorías. Las categorías sin código de país se descartan; si nada coincide, se muestra todo.</string>
+    <string name="settings_invalid_m3u">Ingresa una URL de playlist válida (http:// o https://).</string>
+    <string name="settings_invalid_host">Ingresa una URL de servidor válida, ej.: http://provider.tv:8080</string>
+    <string name="settings_invalid_user">Ingresa un nombre de usuario.</string>
+    <string name="profiles_delete_confirm">¿Seguro?</string>
+    <string name="profiles_delete_title">¿Eliminar el perfil “%1$s”?</string>
+    <string name="profiles_delete_body">La lista y el progreso de visualización de este perfil también se eliminarán.</string>
+    <string name="profiles_delete_cancel">Cancelar</string>
+    <string name="profiles_emoji_label">Avatar</string>
+    <string name="profiles_emoji_none">Letra</string>
+    <string name="categories_title">Todas las categorías · %1$s</string>
+    <string name="categories_empty">No hay elementos en esta categoría.</string>
+    <string name="categories_open">Categorías</string>
+    <string name="rail_see_all">Ver todo</string>
+    <string name="search_section_tv">Canales (%1$d)</string>
+    <string name="search_section_movies">Películas (%1$d)</string>
+    <string name="search_section_series">Series (%1$d)</string>
+    <string name="context_favorite_add">Canal favorito</string>
+    <string name="context_favorite_remove">Quitar de favoritos</string>
+    <string name="context_remove_continue">Quitar de Seguir viendo</string>
+    <string name="context_mark_watched">Marcar como visto</string>
+    <string name="context_close">Cerrar</string>
+    <string name="hero_sound_on">Sonido activado</string>
+    <string name="hero_sound_off">Sonido desactivado</string>
+    <string name="series_continue_episode">Seguir con S%1$d:E%2$d</string>
+    <string name="series_play_episode">Reproducir S%1$d:E%2$d</string>
+    <string name="detail_play_from_start">Desde el principio</string>
+    <string name="detail_later_short">Ver más tarde</string>
+    <string name="series_section_episodes">Episodios</string>
+    <string name="favorites_order">Orden de favoritos</string>
+    <string name="favorites_hint_order">OK = tomar/soltar · ▲▼ = mover</string>
+    <string name="channel_list_favorites">Favoritos</string>
+    <string name="channel_list_uncategorized">Otros</string>
+    <string name="channel_list_count">Lista %1$d de %2$d · %3$d canales</string>
+    <string name="channel_list_hint">◀▶ Categoría · OK Cambiar · AMARILLO Controles · BACK Cerrar</string>
+    <string name="guide_title">Guía de TV</string>
+    <string name="guide_open">Guía</string>
+    <string name="guide_no_data">Sin datos de programación</string>
+    <string name="player_remaining">quedan %1$s</string>
+    <string name="player_live">EN VIVO</string>
+    <string name="player_pause">Pausa</string>
+    <string name="player_play">Reproducir</string>
+    <string name="player_tracks">Audio/Subtítulos</string>
+    <string name="player_next_episode">Episodio siguiente</string>
+    <string name="player_controls_hint">◀▶ Adelantar/Rebobinar · VERDE Audio/Subtítulos · AZUL Estadísticas · INFO Info</string>
+    <string name="player_controls_hint_live">OK Lista de canales · ROJO Canal anterior · VERDE Audio/Subtítulos · AZUL Estadísticas</string>
+    <string name="player_previous_channel">Canal anterior</string>
+    <string name="import_downloading">Obteniendo catálogo…</string>
+    <string name="import_live">%1$s canales cargados…</string>
+    <string name="import_movies">%1$s películas cargadas…</string>
+    <string name="import_series">%1$s series cargadas…</string>
+    <string name="import_saving">Guardando %1$s elementos…</string>
+    <string name="settings_screen_title">Configuración</string>
+    <string name="settings_section_source">Fuente</string>
+    <string name="settings_section_display">Pantalla</string>
+    <string name="settings_section_refresh">Actualización</string>
+    <string name="settings_trailers_title">Reproducir tráileres automáticamente</string>
+    <string name="settings_trailers_body">Reproduce un tráiler sin sonido en la pantalla de inicio después de unos segundos.</string>
+    <string name="settings_afr_title">Ajustar la frecuencia de imagen</string>
+    <string name="settings_afr_body">Pone la TV en 50 Hz para canales europeos (y 24 Hz para películas) para una imagen fluida. La pantalla puede ponerse negra un instante al empezar.</string>
+    <string name="settings_av_sync_title">Sincronizar imagen y sonido por hardware</string>
+    <string name="settings_av_sync_body">Mantiene el sonido sincronizado con la imagen (tunneled playback). Desactívalo si un canal se traba o queda en negro.</string>
+    <string name="settings_aspect_title">Relación de aspecto predeterminada</string>
+    <string name="settings_audio_lang_title">Idioma de audio preferido</string>
+    <string name="settings_subtitle_lang_title">Idioma de subtítulos preferido</string>
+    <string name="settings_lang_none">Sin preferencia</string>
+    <string name="settings_lang_off">Desactivado</string>
+    <string name="settings_test">Probar conexión</string>
+    <string name="settings_testing">Probando…</string>
+    <string name="settings_test_ok">La conexión funciona: se encontraron %1$s canales, %2$s películas y %3$s series.</string>
+    <string name="settings_test_bad_login">El inicio de sesión falló: revisa el usuario y la contraseña.</string>
+    <string name="settings_test_unreachable">Host inalcanzable: revisa la dirección y tu conexión a internet.</string>
+    <string name="settings_test_timeout">La fuente no responde (tiempo de espera agotado). Inténtalo de nuevo más tarde.</string>
+    <string name="settings_test_not_playlist">La dirección no devuelve una playlist utilizable.</string>
+    <string name="settings_test_other">La prueba falló: %1$s</string>
+    <string name="phone_setup_title">Completar con tu teléfono</string>
+    <string name="phone_setup_body">Escanea el código con tu teléfono (misma red wifi) y completa tu fuente ahí.</string>
+    <string name="phone_setup_offline">No se encontró red; completa los datos aquí.</string>
+    <string name="phone_setup_received">Datos recibidos de tu teléfono. Prueba la conexión y guarda.</string>
+    <string name="guide_earlier">◀ Antes</string>
+    <string name="guide_now">Ahora</string>
+    <string name="guide_later">Después ▶</string>
+    <string name="guide_today">Hoy</string>
+    <string name="guide_yesterday">Ayer</string>
+    <string name="guide_tomorrow">Mañana</string>
+    <string name="catchup_unavailable">No se puede volver a ver este programa</string>
+    <string name="player_start_over">Desde el principio</string>
+    <string name="reminder_soon">Empieza a las %1$s</string>
+    <string name="reminder_now">Empezó a las %1$s</string>
+    <string name="reminder_watch">Mirar</string>
+    <string name="reminder_close">Cerrar</string>
+    <string name="reminder_set">Recordatorio creado: %1$s a las %2$s</string>
+    <string name="reminder_removed">Recordatorio eliminado</string>
+    <string name="pin_enter">Ingresa el código PIN</string>
+    <string name="pin_wrong">Código PIN incorrecto</string>
+    <string name="pin_new">Elige un código PIN nuevo</string>
+    <string name="pin_current">Ingresa el código PIN actual</string>
+    <string name="settings_pin_title">Código PIN</string>
+    <string name="settings_pin_set">Configurado</string>
+    <string name="settings_pin_unset">No configurado</string>
+    <string name="settings_pin_body">Necesario para abrir Configuración o cambiar de perfil desde un perfil infantil.</string>
+    <string name="settings_pin_remove">Eliminar código PIN</string>
+    <string name="profiles_kids_label">Perfil infantil</string>
+    <string name="profiles_kids_body">Oculta las categorías para adultos. Cambiar de perfil pide el código PIN.</string>
+</resources>

@@ -216,7 +216,7 @@ fun ActivationGateScreen(errorExterno: String = "", onActivado: (String) -> Unit
             verticalArrangement = Arrangement.spacedBy(14.dp)
         ) {
             Text(
-                text = "TVPLAY",
+                text = "Vybra TV",
                 color = Color.White,
                 fontSize = 40.sp,
                 fontWeight = FontWeight.Bold,
