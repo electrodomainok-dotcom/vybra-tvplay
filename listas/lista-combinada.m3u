@@ -1,0 +1,72 @@
+#EXTM3U
+# Noticias
+#EXTINF:-1 tvg-id="ar0016" tvg-name="A24" group-title="Noticias" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/A24_%282025%29.svg/3840px-A24_%282025%29.svg.png", A24
+https://g3.mc-hor.transport.edge-access.net/a12/ngrp:a24-100056_all/Playlist.m3u8?sense=true
+#EXTINF:-1 tvg-id="ar0014" tvg-name="Canal 26" group-title="Noticias" tvg-logo="https://files.catbox.moe/n6c2ol.png", Canal 26
+https://stream-gtlc.telecentro.net.ar/hls/canal26hls/main.m3u8
+#EXTINF:-1 tvg-id="ar0011" tvg-name="TN" group-title="Noticias" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/TN_todo_noticias_logo.svg/3840px-TN_todo_noticias_logo.svg.png", TN
+#EXTVLCOPT:http-referrer=https://tn.com.ar/envivo/24hs
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+https://live-01-01-tn.vodgc.net/TN_DAI_Beta/index.m3u8
+#EXTINF:-1 tvg-id="ar0013" tvg-name="Crónica TV" group-title="Noticias" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/fb/Cr%C3%B3nica_TV_logotipo_%282016%29.png", Crónica TV
+https://g5.vxral-slo.transport.edge-access.net/a09/ngrp:cronicatv_video1-100044_all/Playlist.m3u8?sense=true
+#EXTINF:-1 tvg-id="0964" tvg-name="+Perfil" group-title="Noticias" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/60/%2BPerfil_Logo_2026.png", +Perfil
+https://unlimited1-us.dps.live/perfiltv/perfiltv.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="ar0012" tvg-name="C5N" group-title="Noticias" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/C5N_2017_Alternate.svg/3840px-C5N_2017_Alternate.svg.png", C5N
+http://181.209.91.106:2222/Live/120e4c580311c6685df90ec4dca2c0b1/c5n.playlist.m3u8
+#EXTINF:-1 tvg-id="0937" tvg-name="Telemax" group-title="Amigis" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/13/Telemax_Argentina_%282018%29.png", Telemax
+https://stream-gtlc.telecentro.net.ar/hls/telemaxhls/main.m3u8
+#EXTINF:-1 tvg-id="0912" tvg-name="Argentinisima Satelital" group-title="Amigis" tvg-logo="https://files.catbox.moe/lk049e.png", Argentinisima Satelital
+https://stream1.sersat.com/hls/argentinisima.m3u8
+#EXTINF:-1 tvg-id="ar0005" tvg-name="América TV" group-title="General/Abierta" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Logotipo_de_America_TV.svg/3840px-Logotipo_de_America_TV.svg.png", América TV
+https://prepublish.f.qaotic.net/a07/americahls-100056/playlist_720p.m3u8
+# General
+#EXTINF:-1 tvg-id="ar0002" tvg-name="Telefe" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/cc/Telefe_%28nuevo_logo%29.png" group-title="General/Abierta", Telefe
+#EXTVLCOPT:http-referrer=https://mitelefe.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+https://telefe.argtelemax.workers.dev/
+#EXTINF:-1 tvg-id="ar0006" tvg-name="Net TV" group-title="General/Abierta" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/a5/Net_TV_logo.png", Net TV
+https://unlimited1-us.dps.live/nettv/nettv.smil/nettv/livestream1/playlist.m3u8
+#EXTINF:-1 tvg-id="ar0003" group-title="General/Abierta" tvg-name="El Trece" tvg-logo="https://files.catbox.moe/finwuj.png", El Trece
+#EXTVLCOPT:http-referrer=https://vodgc.net
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 8.0.0; Pixel 2 XL Build/OPD1.170816.004) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/93.0.4577.82 Mobile Safari/537.36
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://vodgc.net&User-Agent=Mozilla/5.0 (Linux; Android 8.0.0; Pixel 2 XL Build/OPD1.170816.004) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/93.0.4577.82 Mobile Safari/537.36
+https://livetrx01.vodgc.net/eltrecetv/index.m3u8
+#EXTINF:-1 tvg-id="ar0004" tvg-name="El Nueve" group-title="General/Abierta" tvg-logo="https://files.catbox.moe/5xa4p6.png", Canal 9
+http://45.188.229.33:8000/play/a1a5/index.m3u8?hls
+#EXTINF:-1 tvg-id="ar0001" tvg-name="Canal Siete" group-title="General/Abierta" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Canal_7_Argentina.svg/3840px-Canal_7_Argentina.svg.png", Canal Siete
+https://g5.vxral-hor.transport.edge-access.net/b16/ngrp:c7_vivo01_dai_source-20001_all/playlist.m3u8
+#EXTINF:-1 tvg-id="0919" tvg-name="Canal de la Ciudad" group-title="General/Abierta" tvg-logo="https://files.catbox.moe/ql9rbg.png", Canal de la Ciudad
+https://g4.proy-hor.transport.edge-access.net/a06/ngrp:gcba_video4-100042_all/Playlist.m3u8?sense=true
+#EXTINF:-1 tvg-id="0640" tvg-name="Unife TV" group-title="General/Abierta" tvg-logo="https://files.catbox.moe/cmjw0h.png", Unife TV
+https://cdn.mycloudstream.io/hls/live/broadcast/pgv5kerk/index.m3u8
+# Variedad
+#EXTINF:-1 tvg-id="1610" tvg-name="El Gourmet" group-title="Variedad" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/El_Gourmet_logo.svg/3840px-El_Gourmet_logo.svg.png", El Gourmet
+https://iptv.bitred.cl/ELGOURMET_HD/index.m3u8
+#EXTINF:-1 tvg-id="0648" tvg-name="Garage TV" group-title="Variedad" tvg-logo="https://i.ibb.co/8gxqLTwF/Large-Logo-Garage-TV2019-png-c7694a48fbe8a1685d4eee68cbafe44e.png", Garage TV
+https://stream1.sersat.com/hls/garagetv.m3u8
+#EXTINF:-1 tvg-id="0636" tvg-name="TVE" group-title="Variedad" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Logo_TVE-Internacional.svg/3840px-Logo_TVE-Internacional.svg.png", Television Española
+https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/tvei_ame_main_1080.m3u8
+#EXTINF:-1 tvg-id="0205" tvg-name="DW Español" group-title="Variedad" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Deutsche_Welle_symbol_2012.svg/3840px-Deutsche_Welle_symbol_2012.svg.png", DW Español
+https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/master.m3u8
+#EXTINF:-1 tvg-id="ar0036" tvg-name="Chacra TV" group-title="Variedad" tvg-logo="https://files.catbox.moe/5pftk5.png", Chacra TV
+https://media.cdnvid.com/public/1tgsjc7hs1kv.m3u8
+#EXTINF:-1 tvg-id="0530" tvg-name="Canal 20 Copan Ruinas" group-title="Variedad" tvg-logo="https://i.ibb.co/Ngr7kCHm/1000141512.png", CTV Internacional
+https://tv.webmedialive.com/ctvinternacional/live/playlist.m3u8
+#EXTINF:-1 tvg-id="0985" tvg-name="ENT Channel" group-title="Variedad" tvg-logo="https://www.40mediagroup.com/images/channels/ent-channel.png", ENT Channel
+https://cdn.40mediagroup.com/live/c7eds/ENT_Channel/SA_LIVE_hls_enc/master.m3u8
+# Radios
+#EXTINF:-1 tvg-id="" tvg-name="Radio La 100" group-title="Radios" tvg-logo="https://i.ibb.co/yFqTXRTC/CZJMM4-BJVRFANO4-VGMMYWSTEVE.webp", Radio La 100
+https://mdstrm.com/live-stream-playlist/68b74fd1d6512526f1f7c75a.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Latina TV" group-title="Radios" tvg-logo="https://www.latina101.com.ar/assets/LATINA_LOGO-DejT1LZw.png", Latina TV
+https://stream-gtlc.telecentro.net.ar/hls/latinatvhls/main.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Rock & Pop" group-title="Radios" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/37/Radio_rockpop.png", Rock & Pop
+https://redirector.rudo.video/hls-video/c54ac2799874375c81c1672abb700870537c5223/bravo/bravo.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Aspen 102.3" group-title="Radios" tvg-logo="https://i.postimg.cc/KjLPYnSq/1000013311.png", Aspen 102.3
+https://playerservices.streamtheworld.com/api/livestream-redirect/ASPEN.mp3
+#EXTINF:-1 tvg-id="" tvg-name="Vorterix" group-title="Radios" tvg-logo="https://files.catbox.moe/eoj677.png", Vorterix
+https://g4.mc-hor.transport.edge-access.net/a08/ngrp:vorterix_video1-20057_all/Playlist.m3u8?sense=true
+#EXTINF:-1 tvg-id="" tvg-name="Radio Máxima 89.3 FM" group-title="Radios" tvg-logo="https://www.radiomaxima893.com.ar/img/logo.png", Radio Máxima 89.3 FM
+https://streaming01.shockmedia.com.ar:10743/;stream.mp4
+#EXTINF:-1 tvg-id="" tvg-name="Radio La Tremenda" group-title="Radios" tvg-logo="https://files.catbox.moe/tit5jv.png", Radio La Tremenda
+https://iptv.latremenda.pe/LaTremendaTv/index.m3u8
