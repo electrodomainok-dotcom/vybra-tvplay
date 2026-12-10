@@ -14,5 +14,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "androidplayer"
+rootProject.name = "tvplay"
 include(":app")

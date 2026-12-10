@@ -17,15 +17,15 @@ val localProps: Properties = Properties().apply {
 val tmdbBearerToken: String = localProps.getProperty("TMDB_BEARER_TOKEN", "")
 
 android {
-    namespace = "nl.vanvrouwerff.iptv"
+    namespace = "com.vybra.tvplay"
     compileSdk = 34
 
     defaultConfig {
-        applicationId = "nl.vanvrouwerff.iptv"
+        applicationId = "com.vybra.tvplay"
         minSdk = 29
         targetSdk = 34
         versionCode = 1
-        versionName = "0.1.0"
+        versionName = "1.0.0"
 
         buildConfigField("String", "TMDB_BEARER_TOKEN", "\"$tmdbBearerToken\"")
     }

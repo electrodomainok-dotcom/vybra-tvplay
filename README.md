@@ -1,3 +1,14 @@
+# TVPLAY (fork)
+
+> **TVPLAY** es la adaptación de este reproductor para el panel **VYBRA**:
+> puerta de activación por código de 8 dígitos y lista M3U cargada desde el
+> panel. Ver **README-TVPLAY.md** para los cambios, la activación y los
+> pendientes.
+>
+> Proyecto original: **SERFF/iptv-app** — IPTV Player for Android TV,
+> open-source bajo **Apache License 2.0** (ver `LICENSE`). Todo el crédito
+> del reproductor base es de sus autores originales.
+
 # IPTV Player for Android TV
 
 A lightweight, open-source IPTV player for Android TV 10+, built natively in
