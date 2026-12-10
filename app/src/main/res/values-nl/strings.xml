@@ -267,6 +267,8 @@
     <string name="player_controls_hint">◀▶ Spoelen · GROEN Audio/Ondertitels · BLAUW Stats · INFO Info</string>
     <string name="player_controls_hint_live">OK Zenderlijst · ROOD Vorige zender · GROEN Audio/Ondertitels · BLAUW Stats</string>
     <string name="player_previous_channel">Vorige zender</string>
+    <string name="player_channel_minus">Kanaal −</string>
+    <string name="player_channel_plus">Kanaal +</string>
     <string name="import_downloading">Catalogus ophalen…</string>
     <string name="import_live">%1$s zenders geladen…</string>
     <string name="import_movies">%1$s films geladen…</string>

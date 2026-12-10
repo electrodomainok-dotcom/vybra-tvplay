@@ -267,6 +267,8 @@
     <string name="player_controls_hint">◀▶ Adelantar/Rebobinar · VERDE Audio/Subtítulos · AZUL Estadísticas · INFO Info</string>
     <string name="player_controls_hint_live">OK Lista de canales · ROJO Canal anterior · VERDE Audio/Subtítulos · AZUL Estadísticas</string>
     <string name="player_previous_channel">Canal anterior</string>
+    <string name="player_channel_minus">Canal −</string>
+    <string name="player_channel_plus">Canal +</string>
     <string name="import_downloading">Obteniendo catálogo…</string>
     <string name="import_live">%1$s canales cargados…</string>
     <string name="import_movies">%1$s películas cargadas…</string>

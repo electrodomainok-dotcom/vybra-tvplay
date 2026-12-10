@@ -17,6 +17,8 @@ import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Pause
 import androidx.compose.material.icons.filled.PlayArrow
 import androidx.compose.material.icons.filled.Replay
+import androidx.compose.material.icons.filled.KeyboardArrowDown
+import androidx.compose.material.icons.filled.KeyboardArrowUp
 import androidx.compose.material.icons.filled.SkipNext
 import androidx.compose.material.icons.filled.Subtitles
 import androidx.compose.material.icons.filled.SwapHoriz
@@ -52,6 +54,7 @@ import androidx.tv.material3.Surface
 import androidx.tv.material3.Text
 import com.vybra.tvplay.R
 import com.vybra.tvplay.ui.theme.IptvPalette
+import com.vybra.tvplay.ui.theme.touchAction
 
 /** What the playback controls show about the current item. */
 data class ControlsUi(
@@ -81,6 +84,7 @@ fun PlayerControlsOverlay(
     onFromStart: () -> Unit,
     onNextEpisode: () -> Unit,
     onPreviousChannel: () -> Unit,
+    onChannelStep: (Int) -> Unit,
     onStartOver: () -> Unit,
     onInteraction: () -> Unit,
 ) {
@@ -207,6 +211,18 @@ fun PlayerControlsOverlay(
                         onClick = onStartOver,
                     )
                 }
+                if (ui.isLive) {
+                    ControlButton(
+                        icon = Icons.Filled.KeyboardArrowDown,
+                        label = stringResource(R.string.player_channel_minus),
+                        onClick = { onChannelStep(-1) },
+                    )
+                    ControlButton(
+                        icon = Icons.Filled.KeyboardArrowUp,
+                        label = stringResource(R.string.player_channel_plus),
+                        onClick = { onChannelStep(+1) },
+                    )
+                }
                 if (ui.hasPreviousChannel) {
                     ControlButton(
                         icon = Icons.Filled.SwapHoriz,
@@ -253,6 +269,7 @@ private fun Timebar(
         scale = ClickableSurfaceDefaults.scale(focusedScale = 1f),
         modifier = modifier
             .fillMaxWidth()
+            .touchAction(onPlayPause)
             .onFocusChanged { focused = it.isFocused }
             .onPreviewKeyEvent { event ->
                 if (event.nativeKeyEvent.action != android.view.KeyEvent.ACTION_DOWN) return@onPreviewKeyEvent false
@@ -300,7 +317,7 @@ private fun ControlButton(
 ) {
     Button(
         onClick = onClick,
-        modifier = modifier,
+        modifier = modifier.touchAction(onClick),
         colors = ButtonDefaults.colors(
             containerColor = Color.White.copy(alpha = 0.12f),
             contentColor = Color.White,

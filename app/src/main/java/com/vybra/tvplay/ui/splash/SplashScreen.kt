@@ -102,7 +102,7 @@ fun SplashScreen(message: String? = null) {
             Image(
                 painter = painterResource(R.drawable.vybra_logo),
                 contentDescription = stringResource(R.string.app_name),
-                modifier = Modifier.size(168.dp),
+                modifier = Modifier.size(220.dp),
             )
 
             Spacer(Modifier.height(28.dp))

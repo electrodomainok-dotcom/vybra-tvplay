@@ -242,6 +242,17 @@ class PlayerActivity : ComponentActivity() {
                             hideControls()
                             flipLastChannel()
                         },
+                        onChannelStep = { delta ->
+                            channelStep(delta)
+                            bumpControlsTimer()
+                        },
+                        onTapScreen = {
+                            when {
+                                channelListVisible -> channelListVisible = false
+                                controlsVisible -> hideControls()
+                                else -> showControls()
+                            }
+                        },
                         onStartOver = {
                             hideControls()
                             startOver()

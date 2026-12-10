@@ -48,6 +48,7 @@ import com.vybra.tvplay.data.Channel
 import com.vybra.tvplay.ui.theme.FocusStyle
 import com.vybra.tvplay.ui.theme.IptvPalette
 import com.vybra.tvplay.ui.theme.tvFocus
+import com.vybra.tvplay.ui.theme.touchAction
 
 /** One zap list in the in-player channel list: favourites or a category. */
 data class ChannelGroup(val title: String, val channels: List<Channel>)
@@ -180,7 +181,7 @@ private fun ChannelListItem(
             focusedContentColor = IptvPalette.TextPrimary,
         ),
         scale = ClickableSurfaceDefaults.scale(focusedScale = 1f),
-        modifier = modifier
+        modifier = modifier.touchAction(onClick)
             .fillMaxWidth()
             .onFocusChanged { focused = it.isFocused }
             .tvFocus(focused, shape),

@@ -43,7 +43,9 @@ import androidx.compose.ui.graphics.toArgb
 import androidx.compose.ui.input.key.Key
 import androidx.compose.ui.input.key.KeyEventType
 import androidx.compose.ui.input.key.key
+import androidx.compose.foundation.gestures.detectTapGestures
 import androidx.compose.ui.input.key.onKeyEvent
+import androidx.compose.ui.input.pointer.pointerInput
 import androidx.compose.ui.input.key.type
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.res.stringResource
@@ -96,6 +98,8 @@ fun PlayerScreen(
     onFromStart: () -> Unit = {},
     onNextEpisode: () -> Unit = {},
     onPreviousChannel: () -> Unit = {},
+    onChannelStep: (Int) -> Unit = {},
+    onTapScreen: () -> Unit = {},
     onStartOver: () -> Unit = {},
     onControlsInteraction: () -> Unit = {},
     onSelectChannelGroup: (Int) -> Unit = {},
@@ -200,6 +204,14 @@ fun PlayerScreen(
             modifier = Modifier.fillMaxSize(),
         )
 
+        // Capa táctil sobre el video: tocar muestra/oculta los controles.
+        // Va debajo de los overlays, así los botones reciben el toque primero.
+        Box(
+            modifier = Modifier
+                .fillMaxSize()
+                .pointerInput(Unit) { detectTapGestures { onTapScreen() } },
+        )
+
         // Top-left: channel info banner.
         AnimatedVisibility(
             visible = banner != null && channelList == null,
@@ -264,6 +276,7 @@ fun PlayerScreen(
                     onFromStart = onFromStart,
                     onNextEpisode = onNextEpisode,
                     onPreviousChannel = onPreviousChannel,
+                    onChannelStep = onChannelStep,
                     onStartOver = onStartOver,
                     onInteraction = onControlsInteraction,
                 )
