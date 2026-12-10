@@ -124,6 +124,9 @@ data class ChannelsUiState(
     val activeProfileName: String? = null,
     val activeProfileColorArgb: Int? = null,
     val activeProfileEmoji: String? = null,
+    /** Días/horas que le quedan al código VYBRA; null = no se sabe (no se muestra). */
+    val diasRestantes: Int? = null,
+    val horasRestantes: Int? = null,
 ) {
     val isSearching: Boolean get() = searchQuery.isNotBlank()
 
@@ -372,8 +375,23 @@ class ChannelsViewModel : ViewModel() {
     // all three warm; memory cost is bounded by `limitFor` plus the country filter.
     private val channelsByType: Map<ContentType, StateFlow<List<Channel>>> =
         ContentType.values().associateWith { type ->
-            combine(dao.observeChannelsByType(type.name, limitFor(type)), app.kidsMode) { rows, kids ->
-                AdultContent.filterChannels(rows.map { it.toDomain() }.distinctBy { it.id }, kids) { it.groupTitle }
+            // Películas/Series: VOD del proveedor (type) + canales en vivo de
+            // cine/series marcados con vybra-genero en la lista del panel.
+            val genero = when (type) {
+                ContentType.MOVIE -> "peliculas"
+                ContentType.SERIES -> "series"
+                ContentType.TV -> null
+            }
+            val porTipo = dao.observeChannelsByType(type.name, limitFor(type))
+            val porGenero = if (genero != null) {
+                dao.observeChannelsByGenero(genero, limitFor(type))
+            } else {
+                flowOf(emptyList())
+            }
+            combine(porTipo, porGenero, app.kidsMode) { rows, generoRows, kids ->
+                AdultContent.filterChannels(
+                    (rows + generoRows).map { it.toDomain() }.distinctBy { it.id }, kids,
+                ) { it.groupTitle }
             }
                 .flowOn(Dispatchers.Default)
                 .stateIn(viewModelScope, SharingStarted.Eagerly, emptyList())
@@ -389,6 +407,19 @@ class ChannelsViewModel : ViewModel() {
         }
 
     init {
+        // Días restantes del código VYBRA para el cartelito de la esquina.
+        // Se refresca cada minuto, igual que la revalidación del acceso.
+        viewModelScope.launch {
+            while (true) {
+                val codigo = com.vybra.tvplay.gate.codigoGuardado(app)
+                if (codigo != null) {
+                    com.vybra.tvplay.gate.obtenerDiasRestantes(codigo)?.let { (dias, horas) ->
+                        _state.update { it.copy(diasRestantes = dias, horasRestantes = horas) }
+                    }
+                }
+                delay(60_000L)
+            }
+        }
         app.settings.trailersAutoplay
             .onEach { on -> _state.update { it.copy(trailersAutoplay = on) } }
             .launchIn(viewModelScope)

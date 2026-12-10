@@ -13,6 +13,7 @@ fun ChannelEntity.toDomain(): Channel = Channel(
     epgChannelId = epgChannelId,
     type = runCatching { ContentType.valueOf(type) }.getOrDefault(ContentType.TV),
     archiveDays = archiveDays,
+    genero = genero,
 )
 
 fun Channel.toEntity(
@@ -29,4 +30,5 @@ fun Channel.toEntity(
     type = type.name,
     addedAt = addedAt,
     archiveDays = archiveDays,
+    genero = genero,
 )

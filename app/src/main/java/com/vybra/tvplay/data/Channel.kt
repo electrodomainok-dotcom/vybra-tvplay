@@ -12,4 +12,6 @@ data class Channel(
     val type: ContentType,
     /** Days of catch-up archive the provider keeps for this live channel; 0 = none. */
     val archiveDays: Int = 0,
+    /** Canal en vivo de cine/series (atributo vybra-genero de la lista): "peliculas" | "series" | null. */
+    val genero: String? = null,
 )

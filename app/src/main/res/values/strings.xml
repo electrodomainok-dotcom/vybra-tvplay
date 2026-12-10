@@ -269,6 +269,10 @@
     <string name="player_previous_channel">Canal anterior</string>
     <string name="player_channel_minus">Canal −</string>
     <string name="player_channel_plus">Canal +</string>
+    <string name="dias_restantes">Te quedan %1$d días</string>
+    <string name="dia_restante">Te queda 1 día</string>
+    <string name="horas_restantes">Te quedan %1$d h</string>
+    <string name="vence_hoy">Vence hoy</string>
     <string name="import_downloading">Obteniendo catálogo…</string>
     <string name="import_live">%1$s canales cargados…</string>
     <string name="import_movies">%1$s películas cargadas…</string>

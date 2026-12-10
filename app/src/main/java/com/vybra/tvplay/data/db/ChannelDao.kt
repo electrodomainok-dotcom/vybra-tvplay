@@ -16,6 +16,10 @@ interface ChannelDao {
     @Query("SELECT * FROM channels WHERE type = :type ORDER BY sortIndex ASC LIMIT :limit")
     fun observeChannelsByType(type: String, limit: Int): Flow<List<ChannelEntity>>
 
+    /** Canales en vivo de cine/series (vybra-genero) para las pestañas Películas/Series. */
+    @Query("SELECT * FROM channels WHERE genero = :genero ORDER BY sortIndex ASC LIMIT :limit")
+    fun observeChannelsByGenero(genero: String, limit: Int): Flow<List<ChannelEntity>>
+
     @Query("SELECT COUNT(*) FROM channels")
     fun observeChannelCount(): Flow<Int>
 

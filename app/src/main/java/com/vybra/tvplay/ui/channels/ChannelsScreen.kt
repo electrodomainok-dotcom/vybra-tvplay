@@ -339,7 +339,9 @@ private fun NetflixLayout(
             onOpenProfiles = onOpenProfiles,
             onOpenSearch = { searchVisible = true },
             onOpenCategories = { onOpenCategories(state.selectedType, null) },
-            onOpenGuide = onOpenGuide.takeIf { state.selectedType == ContentType.TV },
+            // Guía oculta por pedido de Mathias: el EPG de la lista no coincide
+            // con los canales. Volver a pasar onOpenGuide cuando haya EPG real.
+            onOpenGuide = null,
             onRefresh = onRefresh,
             refreshing = state.refreshing,
             lastRefreshAtMs = state.lastRefreshAtMs,
@@ -347,6 +349,8 @@ private fun NetflixLayout(
             activeProfileName = state.activeProfileName,
             activeProfileColorArgb = state.activeProfileColorArgb,
             activeProfileEmoji = state.activeProfileEmoji,
+            diasRestantes = state.diasRestantes,
+            horasRestantes = state.horasRestantes,
             selectedTabFocusRequester = tabFocusRequester,
             onFocusChanged = { topBarHasFocus = it },
         )
@@ -1212,6 +1216,8 @@ private fun TopBar(
     activeProfileName: String?,
     activeProfileColorArgb: Int?,
     activeProfileEmoji: String?,
+    diasRestantes: Int? = null,
+    horasRestantes: Int? = null,
     selectedTabFocusRequester: FocusRequester,
     onFocusChanged: (Boolean) -> Unit = {},
 ) {
@@ -1274,6 +1280,35 @@ private fun TopBar(
             Spacer(Modifier.width(12.dp))
         }
         SettingsChip(onClick = onOpenSettings)
+        if (diasRestantes != null) {
+            Spacer(Modifier.width(12.dp))
+            DiasRestantesChip(dias = diasRestantes, horas = horasRestantes)
+        }
+    }
+}
+
+/** Cartelito con los días que le quedan al servicio, esquina superior derecha. */
+@Composable
+private fun DiasRestantesChip(dias: Int, horas: Int?) {
+    val texto = when {
+        dias >= 2 -> stringResource(R.string.dias_restantes, dias)
+        dias == 1 -> stringResource(R.string.dia_restante)
+        horas != null && horas >= 1 -> stringResource(R.string.horas_restantes, horas)
+        else -> stringResource(R.string.vence_hoy)
+    }
+    Box(
+        modifier = Modifier
+            .background(IptvPalette.Accent.copy(alpha = 0.18f), RoundedCornerShape(999.dp))
+            .border(1.dp, IptvPalette.Accent.copy(alpha = 0.55f), RoundedCornerShape(999.dp))
+            .padding(horizontal = 14.dp, vertical = 8.dp),
+    ) {
+        Text(
+            text = "⏳ $texto",
+            style = MaterialTheme.typography.labelLarge.copy(
+                color = IptvPalette.Accent,
+                fontWeight = FontWeight.Bold,
+            ),
+        )
     }
 }
 

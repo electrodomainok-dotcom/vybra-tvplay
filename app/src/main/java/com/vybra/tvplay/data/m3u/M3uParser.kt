@@ -65,6 +65,7 @@ object M3uParser {
             tvgId = attrs["tvg-id"]?.takeIf { it.isNotBlank() },
             logo = attrs["tvg-logo"]?.takeIf { it.isNotBlank() },
             group = attrs["group-title"]?.takeIf { it.isNotBlank() },
+            genero = attrs["vybra-genero"]?.takeIf { it.isNotBlank() },
         )
     }
 
@@ -88,6 +89,7 @@ object M3uParser {
         val tvgId: String?,
         val logo: String?,
         val group: String?,
+        val genero: String? = null,
     ) {
         fun toChannel(url: String, usedIds: HashMap<String, Int>): Channel {
             val base = tvgId ?: "${name.lowercase()}#${Integer.toHexString(url.hashCode())}"
@@ -101,6 +103,7 @@ object M3uParser {
                 streamUrl = url,
                 epgChannelId = tvgId,
                 type = typeFor(url),
+                genero = genero,
             )
         }
     }

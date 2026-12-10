@@ -20,6 +20,7 @@ data class ChannelEntity(
     /** Epoch millis when this row first appeared in the catalogue (preserved across refreshes). */
     val addedAt: Long = 0L,
     @androidx.room.ColumnInfo(defaultValue = "0") val archiveDays: Int = 0,
+    val genero: String? = null,
 )
 
 @Entity(

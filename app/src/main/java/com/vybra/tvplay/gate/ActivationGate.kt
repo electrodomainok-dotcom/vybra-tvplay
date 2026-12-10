@@ -121,6 +121,37 @@ suspend fun validarCodigo(context: Context, codigo: String): String =
         }
     }
 
+/**
+ * Días y horas que le quedan al código (RPC estado_codigo_app,
+ * ver 16-estado-codigo.sql), para mostrarlos en la esquina de la
+ * pantalla principal. Null si no se pudo saber (sin red, función
+ * todavía no cargada en Supabase, código inexistente): la app
+ * simplemente no muestra el cartelito.
+ */
+suspend fun obtenerDiasRestantes(codigo: String): Pair<Int, Int>? =
+    withContext(Dispatchers.IO) {
+        try {
+            val url = URL("$SUPABASE_URL/rest/v1/rpc/estado_codigo_app")
+            val conn = (url.openConnection() as HttpURLConnection).apply {
+                requestMethod = "POST"
+                doOutput = true
+                connectTimeout = 10_000
+                readTimeout = 10_000
+                setRequestProperty("Content-Type", "application/json")
+                setRequestProperty("apikey", SUPABASE_ANON_KEY)
+                setRequestProperty("Authorization", "Bearer $SUPABASE_ANON_KEY")
+            }
+            val body = JSONObject().put("p_codigo", codigo).toString()
+            conn.outputStream.use { it.write(body.toByteArray()) }
+            if (conn.responseCode !in 200..299) return@withContext null
+            val json = JSONObject(conn.inputStream.bufferedReader().readText())
+            if (!json.has("dias_restantes")) return@withContext null
+            json.optInt("dias_restantes") to json.optInt("horas_restantes")
+        } catch (e: Throwable) {
+            null
+        }
+    }
+
 /** True si el panel/código rechaza el acceso (no cuenta un corte de red). */
 fun esRechazo(resultado: String): Boolean =
     resultado == "vencido" || resultado == "desactivado" ||
