@@ -168,7 +168,8 @@ class PlaylistRefreshUseCase(
     companion object {
         private const val TAG = "PlaylistRefresh"
         /** Bump when the stored catalogue gains data that only a full reload fills in. */
-        const val CATALOGUE_VERSION = 15
+        // 16: reimportar para poblar genero (peliculas/series) y categorias por pais.
+        const val CATALOGUE_VERSION = 16
         const val EPG_MAX_AGE_MS: Long = 6L * 3_600_000L
     }
 }

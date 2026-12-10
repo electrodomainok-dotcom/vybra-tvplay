@@ -204,6 +204,17 @@ fun ChannelsScreen(
                 )
             }
         }
+        // Días restantes del servicio, esquina superior derecha.
+        // Overlay (no va en el TopBar: en celular la fila desborda y quedaba fuera).
+        if (state.diasRestantes != null) {
+            Box(
+                modifier = Modifier
+                    .align(Alignment.TopEnd)
+                    .padding(top = 84.dp, end = 16.dp),
+            ) {
+                DiasRestantesChip(dias = state.diasRestantes, horas = state.horasRestantes)
+            }
+        }
     }
 }
 
@@ -1280,10 +1291,6 @@ private fun TopBar(
             Spacer(Modifier.width(12.dp))
         }
         SettingsChip(onClick = onOpenSettings)
-        if (diasRestantes != null) {
-            Spacer(Modifier.width(12.dp))
-            DiasRestantesChip(dias = diasRestantes, horas = horasRestantes)
-        }
     }
 }
 
