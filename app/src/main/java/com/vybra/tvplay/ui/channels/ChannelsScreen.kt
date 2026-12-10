@@ -206,13 +206,14 @@ fun ChannelsScreen(
         }
         // Días restantes del servicio, esquina superior derecha.
         // Overlay (no va en el TopBar: en celular la fila desborda y quedaba fuera).
-        if (state.diasRestantes != null) {
+        val diasRestantes = state.diasRestantes
+        if (diasRestantes != null) {
             Box(
                 modifier = Modifier
                     .align(Alignment.TopEnd)
                     .padding(top = 84.dp, end = 16.dp),
             ) {
-                DiasRestantesChip(dias = state.diasRestantes, horas = state.horasRestantes)
+                DiasRestantesChip(dias = diasRestantes, horas = state.horasRestantes)
             }
         }
     }
