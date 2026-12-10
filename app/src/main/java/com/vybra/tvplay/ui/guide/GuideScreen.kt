@@ -1,5 +1,6 @@
 package com.vybra.tvplay.ui.guide
 
+import com.vybra.tvplay.ui.theme.touchAction
 import com.vybra.tvplay.data.DisplayNames
 import androidx.activity.compose.BackHandler
 import androidx.compose.foundation.background
@@ -218,7 +219,7 @@ private fun TimeButton(label: String, onClick: () -> Unit) {
             focusedContentColor = IptvPalette.TextPrimary,
         ),
         scale = ClickableSurfaceDefaults.scale(focusedScale = 1f),
-        modifier = Modifier
+        modifier = Modifier.touchAction(onClick)
             .onFocusChanged { focused = it.isFocused }
             .tvFocus(focused, shape, FocusStyle.ChipScale),
     ) {
@@ -346,7 +347,7 @@ private fun GuideCell(
             focusedContentColor = IptvPalette.TextPrimary,
         ),
         scale = ClickableSurfaceDefaults.scale(focusedScale = 1f),
-        modifier = modifier
+        modifier = modifier.touchAction(onClick)
             .fillMaxHeight()
             .onFocusChanged { focused = it.isFocused }
             .tvFocus(focused, shape, focusedScale = 1f),

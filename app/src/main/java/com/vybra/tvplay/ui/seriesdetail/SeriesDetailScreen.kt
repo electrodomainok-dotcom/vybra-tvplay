@@ -1,5 +1,6 @@
 package com.vybra.tvplay.ui.seriesdetail
 
+import com.vybra.tvplay.ui.theme.touchAction
 import androidx.activity.compose.BackHandler
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
@@ -121,7 +122,7 @@ private fun DetailBody(
             val next = state.nextUp
             Button(
                 onClick = { if (next != null) onPlayEpisode(next.episode, next.season, next.resumeMs) },
-                modifier = Modifier.focusRequester(playFocus),
+                modifier = Modifier.focusRequester(playFocus).touchAction({ if (next != null) onPlayEpisode(next.episode, next.season, next.resumeMs) }),
             ) {
                 Icon(
                     imageVector = Icons.Filled.PlayArrow,
@@ -303,7 +304,7 @@ private fun SeasonChip(
             focusedContentColor = Color.White,
         ),
         scale = ClickableSurfaceDefaults.scale(focusedScale = 1f),
-        modifier = Modifier
+        modifier = Modifier.touchAction(onClick)
             .onFocusChanged { focused = it.isFocused }
             .tvFocus(focused, shape, FocusStyle.ChipScale),
     ) {
@@ -362,7 +363,7 @@ private fun EpisodeRow(episode: Episode, onClick: (resumeMs: Long) -> Unit) {
             focusedContentColor = IptvPalette.TextPrimary,
         ),
         scale = ClickableSurfaceDefaults.scale(focusedScale = 1f),
-        modifier = Modifier
+        modifier = Modifier.touchAction({ onClick(if (hasProgress && !watched) positionMs else 0L) })
             .fillMaxWidth()
             .onFocusChanged { rowFocused = it.isFocused }
             .tvFocus(rowFocused, episodeShape),

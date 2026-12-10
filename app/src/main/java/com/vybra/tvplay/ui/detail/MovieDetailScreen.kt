@@ -1,5 +1,6 @@
 package com.vybra.tvplay.ui.detail
 
+import com.vybra.tvplay.ui.theme.touchAction
 import android.content.Intent
 import android.net.Uri
 import androidx.activity.compose.BackHandler
@@ -141,7 +142,7 @@ private fun DetailBody(
         actions = {
             Button(
                 onClick = { onPlay(if (resumable) state.positionMs else 0L) },
-                modifier = Modifier.focusRequester(playFocus),
+            modifier = Modifier.focusRequester(playFocus).touchAction({ onPlay(if (resumable) state.positionMs else 0L) }),
             ) {
                 Icon(
                     imageVector = Icons.Filled.PlayArrow,
@@ -234,6 +235,7 @@ internal fun DetailActionButton(
     contentDescription: String = label,
 ) {
     Button(
+        modifier = Modifier.touchAction(onClick),
         onClick = onClick,
         colors = androidx.tv.material3.ButtonDefaults.colors(
             containerColor = IptvPalette.SurfaceElevated.copy(alpha = 0.7f),
@@ -325,7 +327,7 @@ private fun RelatedCard(channel: Channel, onClick: () -> Unit) {
             focusedContentColor = IptvPalette.TextPrimary,
         ),
         scale = ClickableSurfaceDefaults.scale(focusedScale = 1.06f),
-        modifier = Modifier.size(width = 132.dp, height = 200.dp),
+        modifier = Modifier.size(width = 132.dp, height = 200.dp).touchAction(onClick),
     ) {
         Box(modifier = Modifier.fillMaxSize()) {
             if (channel.logoUrl != null) {

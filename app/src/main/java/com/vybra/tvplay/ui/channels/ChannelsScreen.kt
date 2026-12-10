@@ -1,5 +1,6 @@
 package com.vybra.tvplay.ui.channels
 
+import com.vybra.tvplay.ui.theme.touchAction
 import com.vybra.tvplay.data.DisplayNames
 import android.content.ActivityNotFoundException
 import android.content.Intent
@@ -746,6 +747,7 @@ private fun SearchBar(
 @Composable
 private fun VoiceSearchButton(onClick: () -> Unit) {
     Surface(
+        modifier = Modifier.touchAction(onClick),
         onClick = onClick,
         shape = ClickableSurfaceDefaults.shape(RoundedCornerShape(999.dp)),
         colors = ClickableSurfaceDefaults.colors(
@@ -808,6 +810,7 @@ private fun RecentSearchChips(
 @Composable
 private fun RecentChip(label: String, subtle: Boolean = false, onClick: () -> Unit) {
     Surface(
+        modifier = Modifier.touchAction(onClick),
         onClick = onClick,
         shape = ClickableSurfaceDefaults.shape(RoundedCornerShape(999.dp)),
         colors = ClickableSurfaceDefaults.colors(
@@ -1106,7 +1109,7 @@ private fun ChannelListRow(
             focusedContentColor = IptvPalette.TextPrimary,
         ),
         scale = ClickableSurfaceDefaults.scale(focusedScale = 1f),
-        modifier = Modifier
+        modifier = Modifier.touchAction(onClick)
             .fillMaxWidth()
             .onFocusChanged { focused = it.isFocused }
             .tvFocus(focused, shape),
@@ -1174,7 +1177,7 @@ internal fun CategoryItem(label: String, selected: Boolean, onClick: () -> Unit)
             focusedContentColor = Color.White,
         ),
         scale = ClickableSurfaceDefaults.scale(focusedScale = 1f),
-        modifier = Modifier
+        modifier = Modifier.touchAction(onClick)
             .fillMaxWidth()
             .padding(horizontal = 8.dp)
             .onFocusChanged { focused = it.isFocused }
@@ -1298,6 +1301,7 @@ private fun SourceStatusPill(
         }
     }
     Surface(
+        modifier = Modifier.touchAction({ if (!refreshing) onClick() }),
         onClick = { if (!refreshing) onClick() },
         shape = ClickableSurfaceDefaults.shape(RoundedCornerShape(999.dp)),
         colors = ClickableSurfaceDefaults.colors(
@@ -1350,7 +1354,7 @@ private fun ProfileChip(name: String, colorArgb: Int?, emoji: String?, onClick: 
             focusedContentColor = IptvPalette.TextPrimary,
         ),
         scale = ClickableSurfaceDefaults.scale(focusedScale = 1f),
-        modifier = Modifier
+        modifier = Modifier.touchAction(onClick)
             .scale(scale)
             .onFocusChanged { focused = it.isFocused },
     ) {
@@ -1421,7 +1425,7 @@ private fun TabPill(
             focusedContentColor = Color.White,
         ),
         scale = ClickableSurfaceDefaults.scale(focusedScale = 1f),
-        modifier = Modifier
+        modifier = Modifier.touchAction(onClick)
             .onFocusChanged { focused = it.isFocused }
             .tvFocus(focused, shape, FocusStyle.ChipScale)
             .then(if (focusRequester != null) Modifier.focusRequester(focusRequester) else Modifier),
@@ -1459,7 +1463,7 @@ private fun SearchChip(onClick: () -> Unit) {
             focusedContentColor = Color.White,
         ),
         scale = ClickableSurfaceDefaults.scale(focusedScale = 1f),
-        modifier = Modifier
+        modifier = Modifier.touchAction(onClick)
             .scale(scale)
             .onFocusChanged { focused = it.isFocused },
     ) {
@@ -1491,7 +1495,7 @@ private fun SettingsChip(onClick: () -> Unit) {
             focusedContentColor = IptvPalette.TextPrimary,
         ),
         scale = ClickableSurfaceDefaults.scale(focusedScale = 1f),
-        modifier = Modifier
+        modifier = Modifier.touchAction(onClick)
             .scale(scale)
             .onFocusChanged { focused = it.isFocused },
     ) {
@@ -1896,7 +1900,7 @@ private fun HeroBanner(
                 var playFocused by remember { mutableStateOf(false) }
                 Button(
                     onClick = onPlay,
-                    modifier = Modifier
+                    modifier = Modifier.touchAction(onPlay)
                         .focusRequester(activeFocus)
                         .onFocusChanged {
                             playFocused = it.isFocused
@@ -1920,7 +1924,7 @@ private fun HeroBanner(
                     Spacer(Modifier.width(12.dp))
                     Button(
                         onClick = onMoreInfo,
-                        modifier = Modifier.onFocusChanged { if (it.isFocused) focusedButton = 1 },
+                        modifier = Modifier.onFocusChanged { if (it.isFocused) focusedButton = 1 }.touchAction(onMoreInfo),
                         colors = androidx.tv.material3.ButtonDefaults.colors(
                             containerColor = IptvPalette.SurfaceElevated.copy(alpha = 0.65f),
                             contentColor = IptvPalette.TextPrimary,
@@ -1944,7 +1948,7 @@ private fun HeroBanner(
                     Spacer(Modifier.width(12.dp))
                     Button(
                         onClick = { trailerMuted = !trailerMuted },
-                        modifier = Modifier.onFocusChanged { if (it.isFocused) focusedButton = 2 },
+                        modifier = Modifier.onFocusChanged { if (it.isFocused) focusedButton = 2 }.touchAction({ trailerMuted = !trailerMuted }),
                         colors = androidx.tv.material3.ButtonDefaults.colors(
                             containerColor = IptvPalette.SurfaceElevated.copy(alpha = 0.65f),
                             contentColor = IptvPalette.TextPrimary,
@@ -2443,7 +2447,7 @@ private fun FocusableCard(
             focusedContentColor = IptvPalette.TextPrimary,
         ),
         scale = ClickableSurfaceDefaults.scale(focusedScale = 1f),
-        modifier = Modifier
+        modifier = Modifier.touchAction(onClick)
             .size(width = width, height = height)
             .scale(scale)
             .then(if (focusRequester != null) Modifier.focusRequester(focusRequester) else Modifier)
@@ -2788,7 +2792,7 @@ private fun ContextMenuItem(label: String, onClick: () -> Unit, modifier: Modifi
             focusedContentColor = IptvPalette.TextPrimary,
         ),
         scale = ClickableSurfaceDefaults.scale(focusedScale = 1f),
-        modifier = modifier
+        modifier = modifier.touchAction(onClick)
             .fillMaxWidth()
             .onFocusChanged { focused = it.isFocused }
             .tvFocus(focused, shape),
@@ -2936,7 +2940,7 @@ private fun CompactTvHero(
         var playFocused by remember { mutableStateOf(false) }
         Button(
             onClick = onPlay,
-            modifier = Modifier
+            modifier = Modifier.touchAction(onPlay)
                 .focusRequester(focusRequester)
                 .onFocusChanged { playFocused = it.isFocused }
                 .tvFocus(playFocused, RoundedCornerShape(999.dp), FocusStyle.ChipScale),
