@@ -18,9 +18,9 @@ jobs:
           distribution: temurin
           java-version: '17'
 
-      - name: Set up Android SDK
-        uses: android-actions/setup-android@v3
-
+      # El runner ubuntu-latest ya trae el Android SDK (plataforma 34)
+      # preinstalado; android-actions/setup-android falla buscando el
+      # paquete legacy 'tools', por eso no se usa.
       - name: Grant execute permission for gradlew
         run: chmod +x gradlew
 
