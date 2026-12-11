@@ -25,6 +25,8 @@ http://15.204.246.24:8080/elnueveHD/index.m3u8
 #EXTINF:-1 tvg-id="AmericaTV.ar@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Am%C3%A9rica_TV_%28Nuevo_logo_Junio_2020%29.png/500px-Am%C3%A9rica_TV_%28Nuevo_logo_Junio_2020%29.png" http-user-agent="Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, como Gecko) Chrome/112.0.0.0 Mobile Safari/537.36" group-title="Argentina",America TV (720p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, como Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
 https://prepublish.f.qaotic.net/a07/americahls-100056/playlist_720p.m3u8
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VI7SALTA.png" group-title="Argentina",Canal 7
+https://radiosargentina.com.ar/php/artvDI.php?id=ARSASALTA__28.1CANAL7____
 #EXTINF:-1 tvg-id="Canal7Jujuy.ar@SD" tvg-logo="https://i.imgur.com/K0jk8p4.png" group-title="Argentina",Canal 7 Jujuy (720p)
 https://stream.arcast.live/canal7jujuy/ngrp:canal7jujuy_all/playlist.m3u8
 #EXTINF:-1 tvg-id="Canal7Neuquen.ar@SD" tvg-logo="https://i.ibb.co/BrvQsWm/C7neuquenlogo2023.png" group-title="Argentina",Canal 7 Neuquen (1080p)
@@ -45,10 +47,20 @@ http://45.226.205.96:48000/play/a09p/index.m3u8
 https://unlimited1-us.dps.live/nettv/nettv.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="NETTV.ar@SD" group-title="Argentina",NET TV (720p)
 https://unlimited6-cl.dps.live/nettv/nettv.smil/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VI-NETTV.png" group-title="Argentina",NET TV
+https://radiosargentina.com.ar/php/artvDI.php?id=ARCD_CABA__27.2NETTV_____
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VI----TN.png" group-title="Argentina",TN Todo Noticias
+https://radiosargentina.com.ar/php/artvDI.php?id=ARCD_CABA_____CTNTODONOTI
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VI---A24.png" group-title="Argentina",A24
+https://radiosargentina.com.ar/php/artvDI.php?id=ARCD_CABA__36.3A24_______
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VI--26TV.png" group-title="Argentina",Canal 26
+https://radiosargentina.com.ar/php/artvDI.php?id=ARCD_CABA__26.1CANAL26___
 #EXTINF:-1 tvg-id="Canal26.ar@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Canal_26_logo_%282022%29.svg/500px-Canal_26_logo_%282022%29.svg.png" group-title="Argentina",Canal 26 (Argentina) (1080p)
 https://stream-gtlc.telecentro.net.ar/hls/canal26hls/main.m3u8
 #EXTINF:-1 tvg-id="TyCSports.ar@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/TyC_Sports_logo.svg/960px-TyC_Sports_logo.svg.png" group-title="Argentina",TyC Sports (1080p)
 https://amg26268-amg26268c14-freelivesports-emea-10267.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg26268-sportsstudio-tycsports-freelivesportsemea/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VI---TYC.png" group-title="Argentina",TyC Sports
+https://radiosargentina.com.ar/php/artvDI.php?id=ARCD_CABA_____CTYCSPORTS_
 #EXTINF:-1 tvg-id="TyCSportsUSA.ar@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/TyC_Sports_logo.svg/960px-TyC_Sports_logo.svg.png" group-title="Argentina",TyC Sports USA
 http://45.170.130.224:8000/play/a020/index.m3u8
 #EXTINF:-1 tvg-id="ESPNPremium.ar@HD" group-title="Argentina",ESPN Premium HD
@@ -75,52 +87,106 @@ http://38.250.174.39:8199/play/a01e/index.m3u8
 https://iptv.bitred.cl/ELGOURMET_HD/index.m3u8
 #EXTINF:-1 tvg-id="La100.ar@SD" tvg-logo="https://cloudfront-us-east-1.images.arcpublishing.com/radiomitre/CZJMM4BJVRFANO4VGMMYWSTEVE.png" group-title="Argentina",La 100 (1080p)
 https://mdstrm.com/live-stream-playlist/68b74fd1d6512526f1f7c75a.m3u8
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VIVORTER.png" group-title="Argentina",Vorterix
+https://radiosargentina.com.ar/php/artvDI.php?id=ARCD_CABA_92.1_VORTERIX__
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VI-35TVD.png" group-title="Argentina",35 TVD
+https://radiosargentina.com.ar/php/artvDI.php?id=ARMIPOSAD___35_35TVD_____
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VI---5TV.png" group-title="Argentina",5tv
+https://radiosargentina.com.ar/php/artvDI.php?id=ARCRCORRI____5_5TV_______
 #EXTINF:-1 tvg-id="5tv.ar@SD" group-title="Argentina",5tv (608p)
 https://617c5175c970b.streamlock.net:4444/tvcinco/live1/playlist.m3u8
 #EXTINF:-1 tvg-id="5tv.ar@SD" group-title="Argentina",5TV Corrientes (480p) [Not 24/7]
 http://www.coninfo.net:1935/tvcinco/live1/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VI999MDQ.png" group-title="Argentina",99.9 Radio
+https://radiosargentina.com.ar/php/artvDI.php?id=ARBAMAR_D_99.9_99.9RADIO_
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VIABTVBA.png" group-title="Argentina",ABTV Alto Bariloche
+https://radiosargentina.com.ar/php/artvDI.php?id=ARRNSC_DE___34_ABTVALTOBA
 #EXTINF:-1 tvg-id="ABTVBariloche.ar@SD" tvg-logo="https://i.imgur.com/l4TSfDr.png" group-title="Argentina",ABTV Bariloche
 https://videostream.shockmedia.com.ar/hls/abtvbariloche/abtvbariloche.m3u8
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VIAIRESF.png" group-title="Argentina",Aire
+https://radiosargentina.com.ar/php/artvDI.php?id=ARSTSANTA_91.1_AIRE______
 #EXTINF:-1 tvg-id="AiredeSantaFe.ar@SD" tvg-logo="https://files.catbox.moe/9tm8wx.png" group-title="Argentina",Aire de Santa Fe (1080p)
 https://mdstrm.com/live-stream-playlist/6931a0eb06778645348008e0.m3u8
 #EXTINF:-1 tvg-id="AlternaTV.ar@SD" tvg-logo="https://tv.alterna.ar/alternatv.png" group-title="Argentina",AlternaTV (720p) [Not 24/7]
 https://tv.alterna.ar/web/live.m3u8
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VIAM1330.png" group-title="Argentina",AM 1330
+https://radiosargentina.com.ar/php/artvDI.php?id=ARSTROSAR_1330_AM1330____
 #EXTINF:-1 tvg-id="AMCSeriesLatinAmerica.us@Panregional" tvg-logo="https://amc-series.s3.amazonaws.com/menu/hbfen1Gom0_k1cyqi7rw4-amc-series-train-w.png" group-title="Argentina" vybra-genero="peliculas",AMC Series Latin America (1080p)
 http://45.171.64.30:6060/play/a005/index.m3u8
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VIAMP660.png" group-title="Argentina",Amplitud
+https://radiosargentina.com.ar/php/artvDI.php?id=ARGBL_DEL__660_AMPLITUD__
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VIALERTN.png" group-title="Argentina",AN24 TV - WebTV - CABA TV Web - CD Cd Aut Bs As
+https://radiosargentina.com.ar/php/artvDI.php?id=ARCD_CABA___WEBAN24TV____
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VI-ARGTV.png" group-title="Argentina",Argentinisima
+https://radiosargentina.com.ar/php/artvDI.php?id=ARCD_CABA_____CARGENTINIS
 #EXTINF:-1 tvg-id="ArgentinisimaSatelital.ar@SD" tvg-logo="https://i.imgur.com/xFgJawa.png" group-title="Argentina",Argentinisima Satelital (540p)
 https://stream1.sersat.com/hls/argentinisima.m3u8
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VI--79TV.png" group-title="Argentina",ATCCO
+https://radiosargentina.com.ar/php/artvDI.php?id=ARBASAN_C___69CATCCO_____
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VIAURARG.png" group-title="Argentina",Aurora Argentina
+https://radiosargentina.com.ar/php/artvDI.php?id=ARMEMENDO_91.3_AURORAARGE
 #EXTINF:-1 tvg-id="AzaharesRadiovisualMultimedia.ar@SD" tvg-logo="https://i.imgur.com/g1BFoSs.png" group-title="Argentina",Azahares Radiovisual Multimedia (720p)
 https://streamyes.alsolnet.com/azaharesfm/live/playlist.m3u8
 #EXTINF:-1 tvg-id="BayresTV.ar@SD" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjKrroOZ4RYMYlzGqMQjiIO2QbRNVndEM9PiC-CaRn0PO2AoB_YKyrt6Eigzh4M1gPZaVn5udDL5YzrzxAmyQCj_HTF8Pszo46dk9dABt9TpepY43_IEzT80atZEMaiMcdrqt3lmxAbZYaLwCgr6vDUgV1HlvmhIOJ99UlwAhG2FoHgtCm13CWEugV7Bvg/w1200-h630-p-k-no-nu/bayres-tv-removebg-preview.png" group-title="Argentina",Bayres TV (720p)
 https://streaming01.mikrolive.tv/bayrestv/live/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VI--41GL.png" group-title="Argentina",Bayres tv
+https://radiosargentina.com.ar/php/artvDI.php?id=ARGBG_DE___41.1BAYRESTV__
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VI-BEATS.png" group-title="Argentina",Beats
+https://radiosargentina.com.ar/php/artvDI.php?id=ARGBTIGRE100.5_BEATS_____
 #EXTINF:-1 tvg-id="BeatsRadio.ar@SD" group-title="Argentina",Beats Radio (480p)
 https://videostream.shockmedia.com.ar:19360/beatsradio/beatsradio.m3u8
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VIBLOOMB.png" group-title="Argentina",Bloomberg
+https://radiosargentina.com.ar/php/artvDI.php?id=ARCD_CABA_____CBLOOMBERG_
 #EXTINF:-1 tvg-id="BragadoTV.ar@SD" group-title="Argentina",Bragado TV
 https://vivo.solumedia.com:19360/bragadato/bragadato.m3u8
 #EXTINF:-1 tvg-id="BVC.ar@SD" group-title="Argentina",BVC
 https://vivo.solumedia.com:19360/bvnet/bvnet.m3u8
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VI----C4.png" group-title="Argentina",C4 Teleaire
+https://radiosargentina.com.ar/php/artvDI.php?id=ARGBSAN_M____4_C4TELEAIRE
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VI--C5SF.png" group-title="Argentina",C5SF
+https://radiosargentina.com.ar/php/artvDI.php?id=ARSTSANTA____5_C5SF______
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VI-C10RG.png" group-title="Argentina",Cable 10
+https://radiosargentina.com.ar/php/artvDI.php?id=ARSCRIO_G___10CCABLE10___
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VI---CIA.png" group-title="Argentina",Cable Imagen
+https://radiosargentina.com.ar/php/artvDI.php?id=ARSTARMST_____CCABLEIMAGE
 #EXTINF:-1 tvg-id="CableImagenArmstrong.ar@SD" tvg-logo="https://i.imgur.com/U9NuJQC.png" group-title="Argentina",Cable Imagen Armstrong (540p) [Not 24/7]
 https://stream.arcast.com.ar/casse/casse/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VIRC1470.png" group-title="Argentina",Cadena
+https://radiosargentina.com.ar/php/artvDI.php?id=ARGBLANUS_1470_CADENA____
 #EXTINF:-1 tvg-id="Cadena103TV.ar@SD" tvg-logo="https://i.imgur.com/vBsry35.png" group-title="Argentina",Cadena103.TV (720p)
 https://streamlov.alsolnet.com/cadena103/live/playlist.m3u8
 #EXTINF:-1 tvg-id="Canal10Goya.ar@SD" group-title="Argentina",Canal 10 Goya (1080p)
 https://tv.streamcasthd.com:3637/live/canal10goyalive.m3u8
 #EXTINF:-1 tvg-id="Canal10MardelPlata.ar@SD" tvg-logo="https://i.imgur.com/bq29sfG.png" group-title="Argentina",Canal 10 Mar del Plata
 https://g1.mc-hor.transport.edge-access.net/a12/ngrp:canal10mdq-100044_all/Playlist.m3u8?sense=true
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VI--11MA.png" group-title="Argentina",Canal 11
+https://radiosargentina.com.ar/php/artvDI.php?id=ARBAMAR_D___11_CANAL11___
 #EXTINF:-1 tvg-id="Canal11delaCosta.ar@SD" group-title="Argentina",Canal 11 de la Costa (1080p)
 https://vivo.solumedia.com:19360/dadaproductora/dadaproductora.m3u8
 #EXTINF:-1 tvg-id="Canal11Machagai.ar@SD" tvg-logo="https://i.imgur.com/1pXrcdO.jpg" group-title="Argentina",Canal 11 Machagai (1080i)
 https://srv2.zcast.com.br/machagay/machagay/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VI--12VT.png" group-title="Argentina",Canal 12
+https://radiosargentina.com.ar/php/artvDI.php?id=ARSTVENAD___12_CANAL12___
 #EXTINF:-1 tvg-id="Canal12VenadoTuerto.ar@SD" group-title="Argentina",Canal 12 Venado Tuerto (1080i)
 https://nd106.republicaservers.com:4433/hls/diegologonitv/index.m3u8
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VI--13LR.png" group-title="Argentina",Canal 13
+https://radiosargentina.com.ar/php/artvDI.php?id=ARLRLA_RI___13_CANAL13___
 #EXTINF:-1 tvg-id="Canal13LaRioja.ar@SD" tvg-logo="https://i.imgur.com/OI97Sgq.png" group-title="Argentina",Canal 13 La Rioja (480p)
 http://arcast.net:1935/mp/mp/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VI---2MI.png" group-title="Argentina",Canal 2
+https://radiosargentina.com.ar/php/artvDI.php?id=ARMIPOSAD__35.1CANAL2____
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VI---2CP.png" group-title="Argentina",Canal 2 CM
+https://radiosargentina.com.ar/php/artvDI.php?id=ARBACORON__14.1CANAL2CM__
 #EXTINF:-1 tvg-id="Canal2deUshuaia.ar@SD" group-title="Argentina",Canal 2 de Ushuaia (1080p)
 https://nd106.republicaservers.com:4433/hls/c6611/index.m3u8
 #EXTINF:-1 tvg-id="Canal2Gualeguay.ar@SD" group-title="Argentina",Canal 2 Gualeguay (1080p)
 https://stream.arcast.net:4443/gualeguay/gualeguay/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VI--2GTC.png" group-title="Argentina",Canal 2 Gualeguay TC
+https://radiosargentina.com.ar/php/artvDI.php?id=ARERGUALE____2CCANAL2GUAL
 #EXTINF:-1 tvg-id="Canal2MardelPlata.ar@SD" group-title="Argentina",Canal 2 Mar del Plata (720p)
 https://tv.streamcasthd.com:3641/live/canal2mdplive.m3u8
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VI--2MDP.png" group-title="Argentina",Canal 2 MDP
+https://radiosargentina.com.ar/php/artvDI.php?id=ARBAMAR_D____2_CANAL2MDP_
 #EXTINF:-1 tvg-id="Canal2Misiones.ar@SD" group-title="Argentina",Canal 2 Misiones (1080p)
 https://nd106.republicaservers.com:4433/hls/canal2misioness/index.m3u8
 #EXTINF:-1 tvg-id="Canal2NexTVRafaela.ar@SD" tvg-logo="https://i.imgur.com/hgj3CaR.jpeg" group-title="Argentina",Canal 2 NexTV Rafaela (720p)
@@ -128,10 +194,16 @@ https://edge.enhdtv.com/nexthd/index.m3u8
 #EXTINF:-1 tvg-id="Canal20VillaMaria.ar@SD" tvg-logo="https://i.imgur.com/PaQH5JM.png" http-referrer="https://www.canal20villamaria.com.ar/" group-title="Argentina",Canal 20 Villa Maria (1080p)
 #EXTVLCOPT:http-referrer=https://www.canal20villamaria.com.ar/
 https://stmvideo3.livecastv.com/canal20/canal20/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VI21POSA.png" group-title="Argentina",Canal 21
+https://radiosargentina.com.ar/php/artvDI.php?id=ARMIPOSAD___21_CANAL21___
 #EXTINF:-1 tvg-id="Canal21TV.ar@SD" group-title="Argentina",Canal 21 TV (1080p)
 https://iptv.ixfo.com.ar:30443/c21tv/hd/c21tv/playlist.m3u8
 #EXTINF:-1 tvg-id="Canal22.ar@SD" tvg-logo="https://i.imgur.com/R4wXVxf.png" group-title="Argentina",Canal 22 (1080p)
 https://media.cdnvid.com/public/7c3g8h159tip.m3u8
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VI---C22.png" group-title="Argentina",Canal 22 - WebTV - CABA TV Web - CD Cd Aut Bs As
+https://radiosargentina.com.ar/php/artvDI.php?id=ARCD_CABA___WEBCANAL22___
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VI---C3T.png" group-title="Argentina",Canal 3
+https://radiosargentina.com.ar/php/artvDI.php?id=ARSTTACUR____3CCANAL3____
 #EXTINF:-1 tvg-id="Canal3Arroyito.ar@SD" tvg-logo="https://i.imgur.com/FHVdMwg.jpeg" http-referrer="https://canal3.cespalarroyito.coop/" group-title="Argentina",Canal 3 Arroyito (1080p)
 #EXTVLCOPT:http-referrer=https://canal3.cespalarroyito.coop/
 https://envivo.cespalarroyito.coop/live/Canal3Arroyito.m3u8
@@ -141,8 +213,20 @@ https://stmvideo6.livecastv.com/agenfor/agenfor/playlist.m3u8
 https://stream.arcast.com.ar/c3lapampa/ngrp:c3lapampa_all/playlist.m3u8
 #EXTINF:-1 tvg-id="Canal3LasHeras.ar@SD" tvg-logo="https://i.imgur.com/bd2afET.png" group-title="Argentina",Canal 3 Las Heras (720p)
 https://stream.arcast.com.ar/canal3/canal3/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VI---3LH.png" group-title="Argentina",Canal 3 Paralelo 46
+https://radiosargentina.com.ar/php/artvDI.php?id=ARSCLAS_H____3CCANAL3PARA
 #EXTINF:-1 tvg-id="Canal3Tacural.ar@SD" tvg-logo="https://i.imgur.com/RKvSa52.jpeg" group-title="Argentina",Canal 3 Tacural
 http://vivo.canal3tacural.com.ar:8081/hls/stream.m3u8
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VI---C34.png" group-title="Argentina",Canal 34
+https://radiosargentina.com.ar/php/artvDI.php?id=ARSJSAN_J__34.1CANAL34___
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VI---4SF.png" group-title="Argentina",Canal 4
+https://radiosargentina.com.ar/php/artvDI.php?id=ARCOSAN_F____4CCANAL4____
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VI--4NOG.png" group-title="Argentina",Canal 4
+https://radiosargentina.com.ar/php/artvDI.php?id=ARERNOGOY____4CCANAL4____
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VI-4TVJU.png" group-title="Argentina",Canal 4
+https://radiosargentina.com.ar/php/artvDI.php?id=ARJUSAN_S____4CCANAL4____
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VI---4PO.png" group-title="Argentina",Canal 4
+https://radiosargentina.com.ar/php/artvDI.php?id=ARMIPOSAD____4_CANAL4____
 #EXTINF:-1 tvg-id="Canal4Esquel.ar@SD" tvg-logo="https://i.imgur.com/6kbOr16.png" group-title="Argentina",Canal 4 Esquel (720p)
 https://stream.arcast.com.ar/canal4esquel/canal4esquel/playlist.m3u8
 #EXTINF:-1 tvg-id="Canal4Jujuy.ar@SD" tvg-logo="https://i.imgur.com/qB6I274.png" group-title="Argentina",Canal 4 Jujuy (1080p)
@@ -155,14 +239,26 @@ https://streamlov.alsolnet.com/canal4sanjuan/live/playlist.m3u8
 https://stmvideo6.livecastv.com/canal4/canal4/playlist.m3u8
 #EXTINF:-1 tvg-id="Canal4VillaDolores.ar@SD" tvg-logo="https://i.imgur.com/ZKSnGfw.png" group-title="Argentina",Canal 4 Villa Dolores
 https://stmvideo3.livecastv.com/canal4vd/canal4vd/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VI---C5T.png" group-title="Argentina",Canal 5
+https://radiosargentina.com.ar/php/artvDI.php?id=ARBATANDI____5_CANAL5____
 #EXTINF:-1 tvg-id="Canal5DelPueblo.ar@SD" tvg-logo="https://i.ibb.co/XzcYYMc/Canal-5-alcorta-ver.jpg" group-title="Argentina",Canal 5 Del Pueblo [Not 24/7]
 https://stmv4.voxtvhd.com.br/canal5pueblo/canal5pueblo/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VI--C5DP.png" group-title="Argentina",Canal 5 del Pueblo
+https://radiosargentina.com.ar/php/artvDI.php?id=ARSTALCOR____5_CANAL5DELP
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VI---5PT.png" group-title="Argentina",Canal 5 Paralelo 46
+https://radiosargentina.com.ar/php/artvDI.php?id=ARSCPICO_____5CCANAL5PARA
 #EXTINF:-1 tvg-id="Canal5SantaFe.ar@SD" tvg-logo="https://i.imgur.com/WX0esjQ.png" group-title="Argentina",Canal 5 Santa Fe (240p)
 https://stream.arcast.com.ar/c5sf/c5sf/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VI--C50M.png" group-title="Argentina",Canal 50 Cooptel
+https://radiosargentina.com.ar/php/artvDI.php?id=ARCOMORTE___50_CANAL50COO
 #EXTINF:-1 tvg-id="Canal50Morteros.ar@SD" tvg-logo="https://i.imgur.com/IDhgBav.png" group-title="Argentina",Canal 50 Morteros
 https://online.coopmorteros.coop/canal50/vivo.m3u8
 #EXTINF:-1 tvg-id="Canal6Posadas.ar@SD" group-title="Argentina",Canal 6 Posadas (1080p)
 https://iptv.ixfo.com.ar:30443/live/c6digital/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VI---C72.png" group-title="Argentina",Canal 72 - WebTV - CABA TV Web - CD Cd Aut Bs As
+https://radiosargentina.com.ar/php/artvDI.php?id=ARCD_CABA___WEBCANAL72___
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VI--79TV.png" group-title="Argentina",Canal 79
+https://radiosargentina.com.ar/php/artvDI.php?id=ARBAS_CLA___69CCANAL79___
 #EXTINF:-1 tvg-id="Canal79LaCosta.ar@SD" group-title="Argentina",Canal 79 La Costa (240p)
 https://streamconex.com:19360/lacosta/lacosta.m3u8
 #EXTINF:-1 tvg-id="Canal79MardelPlata.ar@SD" group-title="Argentina",Canal 79 Mar del Plata
@@ -173,12 +269,24 @@ https://streamconex.com:19360/puan/puan.m3u8
 https://streamconex.com:19360/santaclara-1/santaclara-1.m3u8
 #EXTINF:-1 tvg-id="Canal79VillaMaza.ar@SD" tvg-logo="https://i.imgur.com/HYuSqJy.png" group-title="Argentina",Canal 79 Villa Maza
 https://streamconex.com:19360/villamaza/villamaza.m3u8
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VI--8ROS.png" group-title="Argentina",Canal 8
+https://radiosargentina.com.ar/php/artvDI.php?id=ARSTROSAR____8CCANAL8____
 #EXTINF:-1 tvg-id="Canal8MardelPlata.ar@SD" tvg-logo="https://i.imgur.com/G7TaQ1L.png" group-title="Argentina",Canal 8 Mar del Plata (720p) [Not 24/7]
 https://canal8mdq.unpocodeawita.workers.dev
 #EXTINF:-1 tvg-id="Canal99Miramar.ar@SD" group-title="Argentina",Canal 99 Miramar
 https://vivo.solumedia.com:19360/cardinal/cardinal.m3u8
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VI-99BLU.png" group-title="Argentina",Canal Blu
+https://radiosargentina.com.ar/php/artvDI.php?id=ARSJSAN_J__29.1CANALBLU__
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VICDADAB.png" group-title="Argentina",Canal de la Ciudad
+https://radiosargentina.com.ar/php/artvDI.php?id=ARCD_CABA_____CCANALDELAC
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VI----CM.png" group-title="Argentina",Canal de la Musica
+https://radiosargentina.com.ar/php/artvDI.php?id=ARCD_CABA_____CCANALDELAM
 #EXTINF:-1 tvg-id="CanalLuz.ar@SD" tvg-logo="https://i.imgur.com/GnY6dNT.png" group-title="Argentina",Canal Luz
 https://g4.vxral-hor.transport.edge-access.net/a11/ngrp:canal_luz01-100009_all/Playlist.m3u8
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VI--LUZR.png" group-title="Argentina",Canal Luz - STV - Rosario  TV - ST Santa Fe
+https://radiosargentina.com.ar/php/artvDI.php?id=ARSTROSAR_____SCANALLUZ__
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VI--C11M.png" group-title="Argentina",Canal Once
+https://radiosargentina.com.ar/php/artvDI.php?id=ARCCMACHA___11_CANALONCE_
 #EXTINF:-1 tvg-id="CanalOrbe21.ar@SD" group-title="Argentina",Canal Orbe 21 (1080p)
 https://stream.arcast.net:4443/canal21/ngrp:canal21_all/playlist.m3u8
 #EXTINF:-1 tvg-id="CanalProvincial.ar@SD" tvg-logo="https://i.imgur.com/bXHHtcb.png" group-title="Argentina",Canal Provincial (360p)
@@ -191,14 +299,26 @@ https://streaming.telered.com.ar/santa-maria/streaming/mystream.m3u8
 https://tdcserver.com:19360/tdconlione-2/tdconlione-2.m3u8
 #EXTINF:-1 tvg-id="CanalUniversidad.ar@SD" tvg-logo="https://i.imgur.com/trmPKYw.png" group-title="Argentina",Canal Universidad
 https://videostream.shockmedia.com.ar/hls/canaluniversidadmdp/canaluniversidadmdp.m3u8
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VICANALE.png" group-title="Argentina",Canal-E
+https://radiosargentina.com.ar/php/artvDI.php?id=ARCD_CABA__25.6CANAL-E___
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VICAN985.png" group-title="Argentina",Candela
+https://radiosargentina.com.ar/php/artvDI.php?id=ARGBBERAZ_98.5_CANDELA___
 #EXTINF:-1 tvg-id="CarasTV.ar@SD" tvg-logo="https://i.imgur.com/7dl4yQY.jpeg" group-title="Argentina",Caras TV (1080p)
 https://unlimited1-us.dps.live/carastv/carastv.smil/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VI-CARAS.png" group-title="Argentina",Caras TV - WebTV - CABA TV Web - CD Cd Aut Bs As
+https://radiosargentina.com.ar/php/artvDI.php?id=ARCD_CABA___WEBCARASTV___
 #EXTINF:-1 tvg-id="CartoonNetworkLatinAmerica.us@SouthAtlantic" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" group-title="Argentina",Cartoon Network Latin America South Atlantic (1080p)
 http://158.172.217.18:8000/play/a03a/index.m3u8
 #EXTINF:-1 tvg-id="CatamarcaTV.ar@SD" tvg-logo="https://i.imgur.com/CEuPoqG.png" group-title="Argentina",Catamarca TV (720p)
 https://stream.arcast.com.ar/canal7catamarca/ngrp:canal7catamarca_all/playlist.m3u8?DVR=
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VICELTTV.png" group-title="Argentina",CELT TV
+https://radiosargentina.com.ar/php/artvDI.php?id=ARBATORNQ____2CCELTTV____
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VI9CELTA.png" group-title="Argentina",Celta TV
+https://radiosargentina.com.ar/php/artvDI.php?id=ARBATRES_____9_CELTATV___
 #EXTINF:-1 tvg-id="CeltaTV.ar@SD" group-title="Argentina",Celta TV (240p)
 https://vivo.solumedia.com:19360/celta/celta.m3u8
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VICENTTV.png" group-title="Argentina",Centro TV
+https://radiosargentina.com.ar/php/artvDI.php?id=ARMIOBERA____8_CENTROTV__
 #EXTINF:-1 tvg-id="ChacraTV.ar@SD" tvg-logo="https://i.imgur.com/gy7AEfO.png" group-title="Argentina",Chacra TV (1080p)
 https://media.cdnvid.com/public/1tgsjc7hs1kv.m3u8
 #EXTINF:-1 tvg-id="ChamameTV.ar@SD" tvg-logo="https://i.imgur.com/JigzJck.png" group-title="Argentina",Chamame TV
@@ -207,20 +327,54 @@ https://srv4.zcast.com.br/chamametv/chamametv/playlist.m3u8
 http://www.radiosargentina.com.ar/php/tvm3u.php?id=DIAR0040
 #EXTINF:-1 tvg-id="Cinecanal.us@South" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/CinecanalLA.png/960px-CinecanalLA.png" group-title="Argentina" vybra-genero="peliculas",Cinecanal South
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/17.m3u8
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VICIUDAM.png" group-title="Argentina",Ciudad
+https://radiosargentina.com.ar/php/artvDI.php?id=ARGBMERLO_91.1_CIUDAD____
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VICIURES.png" group-title="Argentina",Ciudad TV
+https://radiosargentina.com.ar/php/artvDI.php?id=ARCCRESIS__27.1CIUDADTV__
 #EXTINF:-1 tvg-id="CiudadTVResistencia.ar@SD" group-title="Argentina",Ciudad TV Resistencia (720p)
 https://617c5175c970b.streamlock.net:4444/chacodxdtv/livenew/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VI-CLUNA.png" group-title="Argentina",Claro de Luna - WebTV - Santa Fe  TV - ST Santa Fe
+https://radiosargentina.com.ar/php/artvDI.php?id=ARSTSANTA___WEBCLARODELUN
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VI--79TV.png" group-title="Argentina",Clima + Servicios
+https://radiosargentina.com.ar/php/artvDI.php?id=ARBAMAR_D___69CCLIMA_SERV
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VI--79TV.png" group-title="Argentina",Clima + Servicios
+https://radiosargentina.com.ar/php/artvDI.php?id=ARBAPUAN____79CCLIMA_SERV
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VI--79TV.png" group-title="Argentina",Clima + Servicios
+https://radiosargentina.com.ar/php/artvDI.php?id=ARBAVILLA___79CCLIMA_SERV
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VICLUBAL.png" group-title="Argentina",Club
+https://radiosargentina.com.ar/php/artvDI.php?id=ARCOALMAF_89.5_CLUB______
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VICNGOYA.png" group-title="Argentina",CN Goya
+https://radiosargentina.com.ar/php/artvDI.php?id=ARCRGOYA____10_CNGOYA____
 #EXTINF:-1 tvg-id="ComedyCentralLatinAmerica.us@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Comedy_Central_2018.svg/960px-Comedy_Central_2018.svg.png" group-title="Argentina" vybra-genero="series",Comedy Central Latin America (1080p)
 http://190.93.224.42/COMEDY-CENTRAL/index.m3u8
 #EXTINF:-1 tvg-id="CorreaRadiovision.ar@SD" group-title="Argentina",Correa Radiovision (720p)
 https://stream.arcast.net:4443/correadigital/canal12/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VICORREA.png" group-title="Argentina",Correa Radiovision
+https://radiosargentina.com.ar/php/artvDI.php?id=ARSTCORRE___12CCORREARADI
 #EXTINF:-1 tvg-id="CorrientesTV.ar@SD" group-title="Argentina",Corrientes TV (352p)
 https://617c5175c970b.streamlock.net:4444/13max2/live13maxtv2026/playlist.m3u8
 #EXTINF:-1 tvg-id="CosmosTv.ar@HD" tvg-logo="https://i0.wp.com/fmcosmos.com/wp-content/uploads/2021/11/COSMOS-TV.png" group-title="Argentina",Cosmos Tv
 https://tv.mediacp.eu:19360/cosmos/cosmos.m3u8
 #EXTINF:-1 tvg-id="CosmosTv.ar@SD" tvg-logo="https://i0.wp.com/fmcosmos.com/wp-content/uploads/2021/11/COSMOS-TV.png" group-title="Argentina",Cosmos Tv SD
 https://canaletaplus.com:3922/live/cosmoslive.m3u8
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VICOSMSJ.png" group-title="Argentina",Cosmos TV
+https://radiosargentina.com.ar/php/artvDI.php?id=ARSJSAN_J_93.5_COSMOSTV__
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VI-CPETV.png" group-title="Argentina",CPEtv
+https://radiosargentina.com.ar/php/artvDI.php?id=ARLPSANTA____2CCPETV_____
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VICROSTV.png" group-title="Argentina",Crossing TV - WebTV - Rio Gallegos - SC Santa Cruz
+https://radiosargentina.com.ar/php/artvDI.php?id=ARSCRIO_G___WEBCROSSINGTV
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VI--2CTV.png" group-title="Argentina",CTV
+https://radiosargentina.com.ar/php/artvDI.php?id=ARSLSAN_L____2CCTV_______
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VI--CTV7.png" group-title="Argentina",CTV Canal 7
+https://radiosargentina.com.ar/php/artvDI.php?id=ARCRCORRI__35.1CTVCANAL7_
 #EXTINF:-1 tvg-id="CumbiaMix.ar@HD" tvg-logo="https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/6901dfd41a05195b77301d7b/b306e57e4_Logo-TV-C.png" group-title="Argentina",Cumbia Mix (720p)
 https://cloud.tvomix.com/CUMBIAMIX/index.m3u8
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VI---CVI.png" group-title="Argentina",CVI
+https://radiosargentina.com.ar/php/artvDI.php?id=ARMIPUERT____5_CVI_______
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VI-DP935.png" group-title="Argentina",Del Plata
+https://radiosargentina.com.ar/php/artvDI.php?id=ARSTROSAR_93.5_DELPLATA__
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VI-DEMOS.png" group-title="Argentina",Demos Radio Visual - WebTV - Florida - GB Gran Bs As
+https://radiosargentina.com.ar/php/artvDI.php?id=ARGBFLORI___WEBDEMOSRADIO
 #EXTINF:-1 tvg-id="DisneyChannelLatinAmerica.ar@Panregional" group-title="Argentina",Disney Channel Latin America (1080p)
 http://15.204.246.24:8080/DisneyHD/index.m3u8
 #EXTINF:-1 tvg-id="DisneyChannelLatinAmerica.ar@Panregional" group-title="Argentina",Disney Channel Latin America (1080p)
@@ -247,61 +401,271 @@ http://45.185.163.75:8000/play/a016/index.m3u8
 http://tr.live.clarovtrcdn.vtrplay.com/disneyjrhdchi/vxfmt=dp/playlist.m3u8?device_profile=STB_HLS_VCAS_LIVE_HD
 #EXTINF:-1 tvg-id="DisneyJrLatinAmerica.ar@South" group-title="Argentina",Disney Jr. Latin America South (1080p)
 https://cdnbarinas.tvzamora.com/disneyjr/index.m3u8
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VI-DONNA.png" group-title="Argentina",Donna TV
+https://radiosargentina.com.ar/php/artvDI.php?id=ARMIPOSAD_97.7_DONNATV___
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VI----DW.png" group-title="Argentina",DW Español
+https://radiosargentina.com.ar/php/artvDI.php?id=ARCD_CABA_____CDWESPANOL_
 #EXTINF:-1 tvg-id="EcoTV.ar@SD" tvg-logo="https://i.imgur.com/V2ldYVd.jpg" group-title="Argentina",Eco TV (1080p)
 https://stream.arcast.com.ar/ecotv/ngrp:ecotv_all/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VI-ECOTV.png" group-title="Argentina",Eco TV
+https://radiosargentina.com.ar/php/artvDI.php?id=ARBATANDI____2CECOTV_____
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VIELPATV.png" group-title="Argentina",El Palomar TV
+https://radiosargentina.com.ar/php/artvDI.php?id=ARTUBDA_D__21.1ELPALOMART
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VISIGNOR.png" group-title="Argentina",El Signo
+https://radiosargentina.com.ar/php/artvDI.php?id=ARSTROSAR106.5_ELSIGNO___
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VI-ESTRE.png" group-title="Argentina",Estrella Games
+https://radiosargentina.com.ar/php/artvDI.php?id=ARCD_CABA_____CESTRELLAGA
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VI-ESTRE.png" group-title="Argentina",Estrella News
+https://radiosargentina.com.ar/php/artvDI.php?id=ARCD_CABA_____CESTRELLANE
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VI-ESTRE.png" group-title="Argentina",Estrella TV
+https://radiosargentina.com.ar/php/artvDI.php?id=ARCD_CABA_____CESTRELLATV
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VIEST9DJ.png" group-title="Argentina",Estudio
+https://radiosargentina.com.ar/php/artvDI.php?id=ARBA9_DE_100.3_ESTUDIO___
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VIES1005.png" group-title="Argentina",Estudio Net
+https://radiosargentina.com.ar/php/artvDI.php?id=ARSTCASIL100.5_ESTUDIONET
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VI---ETC.png" group-title="Argentina",ETC
+https://radiosargentina.com.ar/php/artvDI.php?id=ARCHESQUE____4CETC_______
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VI--ETER.png" group-title="Argentina",Eter
+https://radiosargentina.com.ar/php/artvDI.php?id=ARBAMAR_D_90.5_ETER______
 #EXTINF:-1 tvg-id="EuropaEuropa.ar@SD" group-title="Argentina" vybra-genero="peliculas",Europa Europa (1080p)
 http://138.121.15.230:9002/EUROPA-EUROPA/index.m3u8
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VI---FTV.png" group-title="Argentina",Fashion TV
+https://radiosargentina.com.ar/php/artvDI.php?id=ARCD_CABA_____CFASHIONTV_
 #EXTINF:-1 tvg-id="FIFAPlus.uk@HispanicAmerica" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_(2025).svg/960px-FIFA%2B_(2025).svg.png" group-title="Argentina",FIFA+ Hispanic America (720p)
 https://6c849fb3.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctbXhfRklGQVBsdXNTcGFuaXNoLTFfSExT/playlist.m3u8
 #EXTINF:-1 tvg-id="FilmArts.ar@Panregional" group-title="Argentina" vybra-genero="peliculas",Film & Arts (1080p)
 http://200.115.120.1:8000/play/ca131/index.m3u8
 #EXTINF:-1 tvg-id="FilmArts.ar@Panregional" group-title="Argentina" vybra-genero="peliculas",Film & Arts (1080p)
 https://cdnbarinas.tvzamora.com/filmyarts/index.m3u8
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VIFIVETV.png" group-title="Argentina",Five TV
+https://radiosargentina.com.ar/php/artvDI.php?id=ARGBG_DE___16.1FIVETV____
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VI---FMQ.png" group-title="Argentina",FM Q
+https://radiosargentina.com.ar/php/artvDI.php?id=ARGBQUILM_93.5_FMQ_______
 #EXTINF:-1 tvg-id="FolcloreandoTV.ar@SD" tvg-logo="https://folcloreando.com/wp-content/uploads/elementor/thumbs/logo-qvcz16ulfxe7qqvftihvlcoku8l2hux59qcndiy3qo.png" group-title="Argentina",Folcloreando TV
 https://stmvideo6.livecastv.com/radioactivasanjuan/radioactivasanjuan/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VIFORMOS.png" group-title="Argentina",Formosa
+https://radiosargentina.com.ar/php/artvDI.php?id=ARFOFORMO_88.1_FORMOSA___
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VI--FOXN.png" group-title="Argentina",FOX LiveNOW
+https://radiosargentina.com.ar/php/artvDI.php?id=ARCD_CABA_____CFOXLIVENOW
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VI---3FO.png" group-title="Argentina",FTC
+https://radiosargentina.com.ar/php/artvDI.php?id=ARFOFORMO____3_FTC_______
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VIFULLZA.png" group-title="Argentina",Full Medios
+https://radiosargentina.com.ar/php/artvDI.php?id=ARBAZARAT_90.1_FULLMEDIOS
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VIGALICI.png" group-title="Argentina",Galicia TV
+https://radiosargentina.com.ar/php/artvDI.php?id=ARCD_CABA_____CGALICIATV_
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VIGARAGE.png" group-title="Argentina",Garage TV
+https://radiosargentina.com.ar/php/artvDI.php?id=ARCD_CABA_____CGARAGETV__
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VI--GOOD.png" group-title="Argentina",Good Radio
+https://radiosargentina.com.ar/php/artvDI.php?id=ARCOJESUS101.1_GOODRADIO_
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VI----GP.png" group-title="Argentina",GP TV
+https://radiosargentina.com.ar/php/artvDI.php?id=ARGBSAN_M_88.9_GPTV______
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VIGRANRO.png" group-title="Argentina",Gran Rosario
+https://radiosargentina.com.ar/php/artvDI.php?id=ARSTROSAR_88.9_GRANROSARI
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VIIDENPO.png" group-title="Argentina",Identidad
+https://radiosargentina.com.ar/php/artvDI.php?id=ARMIPOSAD_87.9_IDENTIDAD_
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VIIS1021.png" group-title="Argentina",ISonica
+https://radiosargentina.com.ar/php/artvDI.php?id=ARCHLAGO_102.1_ISONICA___
 #EXTINF:-1 tvg-id="ItelTVCanal2.ar@SD" tvg-logo="https://i.imgur.com/OxmpRDx.png" group-title="Argentina",Itel TV Canal 2
 https://proxystream.iteltv.com.ar/output/iteltv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VIKAIZEN.png" group-title="Argentina",Kaizen
+https://radiosargentina.com.ar/php/artvDI.php?id=ARCHTRELE103.5_KAIZEN____
 #EXTINF:-1 tvg-id="KpopMix.ar@SD" tvg-logo="https://tvomix.com/Logos/Kpopmix.png" group-title="Argentina",Kpop Mix (720p)
 https://cloud.tvomix.com/KPOPMIX/index.m3u8
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VILA105N.png" group-title="Argentina",La 105 Libertad
+https://radiosargentina.com.ar/php/artvDI.php?id=ARNQNEUQU105.1_LA105LIBER
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VILAPODE.png" group-title="Argentina",La Poderosa 21 HD
+https://radiosargentina.com.ar/php/artvDI.php?id=ARGBSARAN_99.3_LAPODEROSA
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VITRIBUN.png" group-title="Argentina",La Tribuna
+https://radiosargentina.com.ar/php/artvDI.php?id=ARBAMERCE103.5_LATRIBUNA_
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VIVITROL.png" group-title="Argentina",La Vitrola TV - ITV - San Justo - ST Santa Fe
+https://radiosargentina.com.ar/php/artvDI.php?id=ARSTSAN_J_____ILAVITROLAT
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VILMIL35.png" group-title="Argentina",Lamil35 Canal 78
+https://radiosargentina.com.ar/php/artvDI.php?id=ARBACAMPA___78_LAMIL35CAN
 #EXTINF:-1 tvg-id="LAMIL35TV.ar@SD" tvg-logo="https://i.pinimg.com/736x/2d/fa/25/2dfa25f5d2e4d5c19886a3a263706317.jpg" http-referrer="https://www.lamil35.com.ar/" group-title="Argentina",LAMIL35 TV (720p)
 #EXTVLCOPT:http-referrer=https://www.lamil35.com.ar/
 https://vtm2.msinteractiva.com/lamil35/lamil35/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VI-LDMTV.png" group-title="Argentina",LDM tv
+https://radiosargentina.com.ar/php/artvDI.php?id=ARLPSANTA_____CLDMTV_____
 #EXTINF:-1 tvg-id="LifetimeLatinAmerica.us@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Logo_Lifetime_2020.svg/960px-Logo_Lifetime_2020.svg.png" group-title="Argentina" vybra-genero="series",Lifetime Latin America (1080p)
 http://138.121.15.230:9002/LIFETIME/index.m3u8
 #EXTINF:-1 tvg-id="LitusTV.ar@SD" tvg-logo="https://i.imgur.com/QIGSf4L.png" group-title="Argentina",Litus TV (720p) [Not 24/7]
 https://edge.enhdtv.com/litustv/index.m3u8
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VILOLARC.png" group-title="Argentina",Lola
+https://radiosargentina.com.ar/php/artvDI.php?id=ARCORIO_C101.1_LOLA______
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VILRF405.png" group-title="Argentina",LRF405 Universo
+https://radiosargentina.com.ar/php/artvDI.php?id=ARCHCDRO__89.5_LRF405UNIV
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VILRH393.png" group-title="Argentina",LRH393 SMdl Misiones
+https://radiosargentina.com.ar/php/artvDI.php?id=ARMIPOSAD_89.3_LRH393SMDL
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VILRH450.png" group-title="Argentina",LRH450 Canal 10
+https://radiosargentina.com.ar/php/artvDI.php?id=ARBAJUNIN___10_LRH450CANA
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VITRUJUI.png" group-title="Argentina",LRI404 Trujui
+https://radiosargentina.com.ar/php/artvDI.php?id=ARGBTRUJU_90.1_LRI404TRUJ
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VI--UNLM.png" group-title="Argentina",LRI427 Universidad
+https://radiosargentina.com.ar/php/artvDI.php?id=ARGBSAN_J_89.1_LRI427UNIV
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VILRI863.png" group-title="Argentina",LRI863 RC
+https://radiosargentina.com.ar/php/artvDI.php?id=ARSTCASIL_91.1_LRI863RC__
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VILRI966.png" group-title="Argentina",LRI966 Cadena 103
+https://radiosargentina.com.ar/php/artvDI.php?id=ARBAOLAVA103.1_LRI966CADE
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VILRI974.png" group-title="Argentina",LRI974 Mega
+https://radiosargentina.com.ar/php/artvDI.php?id=ARBAAZUL__90.9_LRI974MEGA
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VI-MIL20.png" group-title="Argentina",LRJ214 Mil20
+https://radiosargentina.com.ar/php/artvDI.php?id=ARSJSAN_J__36.2LRJ214MIL2
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VILRJ362.png" group-title="Argentina",LRJ362 Amadeus
+https://radiosargentina.com.ar/php/artvDI.php?id=ARMERIVAD_91.9_LRJ362AMAD
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VILRJ518.png" group-title="Argentina",LRJ518 Canal 4
+https://radiosargentina.com.ar/php/artvDI.php?id=ARSJSAN_J__32.2LRJ518CANA
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VILRJ825.png" group-title="Argentina",LRJ825 Masi
+https://radiosargentina.com.ar/php/artvDI.php?id=ARSLSAN_L_92.7_LRJ825MASI
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VILRJ955.png" group-title="Argentina",LRJ955 Comunicar TV
+https://radiosargentina.com.ar/php/artvDI.php?id=ARCOCOLON__907CLRJ955COMU
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VILRK458.png" group-title="Argentina",LRK458 El Ocho
+https://radiosargentina.com.ar/php/artvDI.php?id=ARTUSAN_M__20.1LRK458ELOC
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VILRK471.png" group-title="Argentina",LRK471 Catamarca RTV
+https://radiosargentina.com.ar/php/artvDI.php?id=ARCASFV_D__27.1LRK471CATA
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VILRK775.png" group-title="Argentina",LRK775 Fiesta
+https://radiosargentina.com.ar/php/artvDI.php?id=ARJUSAN_S_91.7_LRK775FIES
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VI-RCITY.png" group-title="Argentina",LRK923 Radio City
+https://radiosargentina.com.ar/php/artvDI.php?id=ARJUSAN_S107.1_LRK923RADI
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VILRL318.png" group-title="Argentina",LRL318 Latina
+https://radiosargentina.com.ar/php/artvDI.php?id=ARCD_CABA101.1_LRL318LATI
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VILRL331.png" group-title="Argentina",LRL331 Jai
+https://radiosargentina.com.ar/php/artvDI.php?id=ARCD_CABA_96.3_LRL331JAI_
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VILRL456.png" group-title="Argentina",LRL456 Orbe 21
+https://radiosargentina.com.ar/php/artvDI.php?id=ARCD_CABA__21.2LRL456ORBE
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VILRM378.png" group-title="Argentina",LRM378 Victoria
+https://radiosargentina.com.ar/php/artvDI.php?id=ARBAMAGDA_98.5_LRM378VICT
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VIPANAME.png" group-title="Argentina",LRM421 Panamericana
+https://radiosargentina.com.ar/php/artvDI.php?id=ARSTRUFIN105.7_LRM421PANA
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VILRM869.png" group-title="Argentina",LRM869 Power Max
+https://radiosargentina.com.ar/php/artvDI.php?id=ARSTRECRE104.5_LRM869POWE
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VILRM918.png" group-title="Argentina",LRM918 Eclipse
+https://radiosargentina.com.ar/php/artvDI.php?id=ARERVALLE_96.3_LRM918ECLI
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VILRN893.png" group-title="Argentina",LRN893 Republica
+https://radiosargentina.com.ar/php/artvDI.php?id=ARCOMORTE_95.5_LRN893REPU
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VILRP426.png" group-title="Argentina",LRP426 NEC
+https://radiosargentina.com.ar/php/artvDI.php?id=ARBANECOC_98.3_LRP426NEC_
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VIAZAHJP.png" group-title="Argentina",LRR778 Azahares
+https://radiosargentina.com.ar/php/artvDI.php?id=ARCRJUAN_101.5_LRR778AZAH
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VI----CR.png" group-title="Argentina",LRS769 Cdna Regional
+https://radiosargentina.com.ar/php/artvDI.php?id=ARSTMAXIM_96.5_LRS769CDNA
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VILRT778.png" group-title="Argentina",LRT778 Cardinal C99
+https://radiosargentina.com.ar/php/artvDI.php?id=ARCOMIRAM_89.7_LRT778CARD
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VI-ZEROC.png" group-title="Argentina",LRU381 Zero
+https://radiosargentina.com.ar/php/artvDI.php?id=ARRNCATRI_94.5_LRU381ZERO
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VILRV313.png" group-title="Argentina",LRV313 Zona
+https://radiosargentina.com.ar/php/artvDI.php?id=ARBAMIRAM_89.3_LRV313ZONA
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VI---TVP.png" group-title="Argentina",LS82 TVP
+https://radiosargentina.com.ar/php/artvDI.php?id=ARCD_CABA__23.2LS82TVP___
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VI--LS86.png" group-title="Argentina",LS86 America
+https://radiosargentina.com.ar/php/artvDI.php?id=ARCD_CABA__36.1LS86AMERIC
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VI--LT28.png" group-title="Argentina",LT28 Rafaela
+https://radiosargentina.com.ar/php/artvDI.php?id=ARSTRAFAE_1470_LT28RAFAEL
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VI--LT85.png" group-title="Argentina",LT85 Canal 12
+https://radiosargentina.com.ar/php/artvDI.php?id=ARMIPOSAD__36.1LT85CANAL1
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VI--LT88.png" group-title="Argentina",LT88 Lapacho 11
+https://radiosargentina.com.ar/php/artvDI.php?id=ARFOFORMO__29.1LT88LAPACH
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VI--LU82.png" group-title="Argentina",LU82 Canal 10
+https://radiosargentina.com.ar/php/artvDI.php?id=ARBAMAR_D__27.1LU82CANAL1
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VI--LU84.png" group-title="Argentina",LU84 Canal 7
+https://radiosargentina.com.ar/php/artvDI.php?id=ARNQNEUQU__34.1LU84CANAL7
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VI--LU85.png" group-title="Argentina",LU85 Canal 9
+https://radiosargentina.com.ar/php/artvDI.php?id=ARSCRIO_G__30.1LU85CANAL9
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VI--LU89.png" group-title="Argentina",LU89 Canal 3
+https://radiosargentina.com.ar/php/artvDI.php?id=ARLPSANTA__30.1LU89CANAL3
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VI--LW80.png" group-title="Argentina",LW80 Canal 7
+https://radiosargentina.com.ar/php/artvDI.php?id=ARJUSAN_S__36.1LW80CANAL7
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VI--LW81.png" group-title="Argentina",LW81 Canal 7
+https://radiosargentina.com.ar/php/artvDI.php?id=ARSESTGO___42.1LW81CANAL7
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VI--12PM.png" group-title="Argentina",Madryn TV
+https://radiosargentina.com.ar/php/artvDI.php?id=ARCHPUERT___12CMADRYNTV__
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VI975MAS.png" group-title="Argentina",Mas
+https://radiosargentina.com.ar/php/artvDI.php?id=ARCOLA_CA_97.5_MAS_______
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VI-MASFM.png" group-title="Argentina",Mas
+https://radiosargentina.com.ar/php/artvDI.php?id=ARSTSANTA_95.9_MAS_______
 #EXTINF:-1 tvg-id="MasFM.ar@SD" group-title="Argentina",Más FM 95.9 (720p)
 https://vivo.solumedia.com:19360/masfm/masfm.m3u8
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VIMST899.png" group-title="Argentina",Master
+https://radiosargentina.com.ar/php/artvDI.php?id=ARCCRESIS_89.9_MASTER____
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VIMEDIAT.png" group-title="Argentina",Mediatica
+https://radiosargentina.com.ar/php/artvDI.php?id=ARSCRIO_G_98.9_MEDIATICA_
 #EXTINF:-1 tvg-id="MercurioNoticias.ar@SD" tvg-logo="https://i.imgur.com/sfd87LX.png" group-title="Argentina",Mercurio Noticias
 https://videostream.shockmedia.com.ar/hls/mercuriotv/mercuriotv.m3u8
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VI12TVTU.png" group-title="Argentina",Metro 12 TV
+https://radiosargentina.com.ar/php/artvDI.php?id=ARTUSAN_M__18.1METRO12TV_
 #EXTINF:-1 tvg-id="MetroTV.ar@SD" group-title="Argentina",Metro TV (720p)
 https://streamtv12.ddns.net:5443/LiveApp/streams/193945633734205616732920.m3u8
 #EXTINF:-1 tvg-id="MisionesCuatro.ar@SD" group-title="Argentina",Misiones Cuatro
 https://iptv.ixfo.com.ar:30443/live-HD/MISIONES4/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VI---4MI.png" group-title="Argentina",Misiones Cuatro
+https://radiosargentina.com.ar/php/artvDI.php?id=ARMIPOSAD____8_MISIONESCU
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VI--MTVC.png" group-title="Argentina",Mosconi TVC
+https://radiosargentina.com.ar/php/artvDI.php?id=ARSAGENER____7CMOSCONITVC
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VI9SALTA.png" group-title="Argentina",Multivision 9
+https://radiosargentina.com.ar/php/artvDI.php?id=ARSASALTA__35.1MULTIVISIO
 #EXTINF:-1 tvg-id="MultivisionFederal.ar@SD" tvg-logo="https://i.imgur.com/jX0lqy3.png" group-title="Argentina",Multivision Federal
 https://videostream.shockmedia.com.ar/hls/multivisionfederal/multivisionfederal.m3u8
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VIMUSTOP.png" group-title="Argentina",Musictop
+https://radiosargentina.com.ar/php/artvDI.php?id=ARCD_CABA_____CMUSICTOP__
 #EXTINF:-1 tvg-id="NeoxTV.ar@SD" group-title="Argentina",Neox TV [Not 24/7]
 https://tv.streamcasthd.com:3031/live/neoxtvlive.m3u8
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VINEOXTV.png" group-title="Argentina",Neox TV
+https://radiosargentina.com.ar/php/artvDI.php?id=ARSASALTA___37_NEOXTV____
 #EXTINF:-1 tvg-id="NGFederal.ar@SD" tvg-logo="https://i.imgur.com/lJCIqYn.png" group-title="Argentina",NG Federal (720p)
 http://www.coninfo.net:1935/tvlink/live/playlist.m3u8
 #EXTINF:-1 tvg-id="NGFederal.ar@SD" group-title="Argentina",NG Federal (720p)
 https://617c5175c970b.streamlock.net:4444/tvlink/live/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VI----NG.png" group-title="Argentina",NG Federal
+https://radiosargentina.com.ar/php/artvDI.php?id=ARCCRESIS__27.2NGFEDERAL_
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VINEONET.png" group-title="Argentina",NNM Neo Net Music - WebTV - Diamante - ER Entre Rios
+https://radiosargentina.com.ar/php/artvDI.php?id=ARERDIAMA___WEBNNMNEONETM
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VINOTISF.png" group-title="Argentina",Noticias
+https://radiosargentina.com.ar/php/artvDI.php?id=ARSTSANTA_90.1_NOTICIAS__
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VI---C6P.png" group-title="Argentina",Noticias del 6
+https://radiosargentina.com.ar/php/artvDI.php?id=ARMIPOSAD____6_NOTICIASDE
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VI--10NM.png" group-title="Argentina",Nuevo Mundo
+https://radiosargentina.com.ar/php/artvDI.php?id=ARSTCARCA___10CNUEVOMUNDO
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VIOK1057.png" group-title="Argentina",OK FM
+https://radiosargentina.com.ar/php/artvDI.php?id=ARGBFLORE105.7_OKFM______
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VIOKFMAR.png" group-title="Argentina",OK FM
+https://radiosargentina.com.ar/php/artvDI.php?id=ARCOARROY_95.5_OKFM______
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VIOP1017.png" group-title="Argentina",Open
+https://radiosargentina.com.ar/php/artvDI.php?id=ARMIPOSAD101.7_OPEN______
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VIDLP947.png" group-title="Argentina",Plaza
+https://radiosargentina.com.ar/php/artvDI.php?id=ARERPARAN_94.7_PLAZA_____
 #EXTINF:-1 tvg-id="PlimPlim.ar@SD" tvg-logo="https://i.imgur.com/MYc8srh.png" group-title="Argentina",Plim Plim (1080p)
 http://45.70.168.162:1503/play/a02a/index.m3u8
 #EXTINF:-1 tvg-id="PlimPlim.ar@SD" group-title="Argentina",Plim Plim (1080p)
 http://200.115.120.1:8000/play/ca091/index.m3u8
 #EXTINF:-1 tvg-id="PlimPlim.ar@SD" group-title="Argentina",Plim Plim (1080p)
 http://38.250.174.39:8199/play/a03l/index.m3u8
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VIPLU881.png" group-title="Argentina",Plus
+https://radiosargentina.com.ar/php/artvDI.php?id=ARGBSAN_M_88.1_PLUS______
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VIPOPROS.png" group-title="Argentina",Pop
+https://radiosargentina.com.ar/php/artvDI.php?id=ARSTROSAR_96.1_POP_______
 #EXTINF:-1 tvg-id="PowerMaxRadioTV.ar@SD" group-title="Argentina",Power Max Radio TV (720p)
 https://videostream.shockmedia.com.ar:19360/radio1045/radio1045.m3u8
 #EXTINF:-1 tvg-id="PowerHD.ar@SD" tvg-logo="https://i.imgur.com/15gMDG0.png" group-title="Argentina",PowerHD (720p)
 https://live2.tensila.com/1-1-1.power-tv/hls/master.m3u8
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VIPRE919.png" group-title="Argentina",Premier
+https://radiosargentina.com.ar/php/artvDI.php?id=ARJUEL_CA_91.9_PREMIER___
 #EXTINF:-1 tvg-id="Primired.ar@HD" tvg-logo="https://primired.vercel.app/imgs/primired-logo.png" group-title="Argentina",Primired (1080p) [Not 24/7]
 https://cdn.40mediagroup.com/live/c7eds/Primired/SA_LIVE_hls_enc/master.m3u8
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VIPUCARA.png" group-title="Argentina",Pucara
+https://radiosargentina.com.ar/php/artvDI.php?id=ARLRCHILE_91.7_PUCARA____
 #EXTINF:-1 tvg-id="QuanticaTV.ar@SD" group-title="Argentina",Quantica TV
 https://videostream.shockmedia.com.ar:19360/quanticatv/quanticatv.m3u8
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VIQUANTV.png" group-title="Argentina",Quantica TV
+https://radiosargentina.com.ar/php/artvDI.php?id=ARGBFLORE__16.3QUANTICATV
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VIRAD7NQ.png" group-title="Argentina",Radio 7
+https://radiosargentina.com.ar/php/artvDI.php?id=ARNQNEUQU_97.7_RADIO7____
 #EXTINF:-1 tvg-id="RadioConexionWebTV.ar@SD" group-title="Argentina",Radio Conexion Web TV (720p)
 https://tuvideoonline.com.ar:3391/live/radioconexionlive.m3u8
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VIRADIOG.png" group-title="Argentina",Radio G
+https://radiosargentina.com.ar/php/artvDI.php?id=ARGBQUILM_90.9_RADIOG____
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VIGALACT.png" group-title="Argentina",Radio Galactica - WebTV - CABA TV Web - CD Cd Aut Bs As
+https://radiosargentina.com.ar/php/artvDI.php?id=ARCD_CABA___WEBRADIOGALAC
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VIGALACT.png" group-title="Argentina",Radio Galactica - WebTV - CABA TV Web - CD Cd Aut Bs As
+https://radiosargentina.com.ar/php/artvDI.php?id=ARCD_CABA___WEBRADIOGALAC
 #EXTINF:-1 tvg-id="RadioRealpolitik.ar@SD" group-title="Argentina",Radio Realpolitik (720p)
 https://vivo.solumedia.com:19360/realpolitik/realpolitik.m3u8
 #EXTINF:-1 tvg-id="RadioTVNeuquen.ar@SD" tvg-logo="https://i.imgur.com/HXBLozl.png" group-title="Argentina",Radio TV Neuquen (720p) [Not 24/7]
@@ -312,58 +676,126 @@ https://iptv.ixfo.com.ar:30443/live/RadioUpTvStreaming/playlist.m3u8
 https://live.enhdtv.com:8081/radioiguazutv/index.m3u8
 #EXTINF:-1 tvg-id="Radiocanal.ar@SD" tvg-logo="https://i.ibb.co/NNyDWsz/download-8.png" group-title="Argentina",Radiocanal (1080p)
 http://204.199.3.2/.m3u8
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VI-SOLFO.png" group-title="Argentina",RDS
+https://radiosargentina.com.ar/php/artvDI.php?id=ARFOFORMO_95.9_RDS_______
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VIRETROH.png" group-title="Argentina",Retro Hit
+https://radiosargentina.com.ar/php/artvDI.php?id=ARMIPUERT102.7_RETROHIT__
 #EXTINF:-1 tvg-id="Retroclub.ar@HD" group-title="Argentina",Retroclub (720p)
 https://video03.logicahost.com.br/retroclub02/retroclub02/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VI-ROCHA.png" group-title="Argentina",Rocha
+https://radiosargentina.com.ar/php/artvDI.php?id=ARBALA_PL_1570_ROCHA_____
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VI-ROCKZ.png" group-title="Argentina",Rock
+https://radiosargentina.com.ar/php/artvDI.php?id=ARBAZARAT103.3_ROCK______
 #EXTINF:-1 tvg-id="RTN.ar@SD" tvg-logo="https://i.imgur.com/8xqYg4C.png" group-title="Argentina",RTN (Argentina) (720p) [Not 24/7]
 https://media.neuquen.gov.ar/rtn/television/media.m3u8
 #EXTINF:-1 tvg-id="SanLuisPlus.ar@SD" group-title="Argentina",San Luis +
 https://stream.radiosmundiales.com/hls/sanluismas/sanluismas.m3u8
 #EXTINF:-1 tvg-id="SantaFeCanal.ar@SD" tvg-logo="https://i.imgur.com/C1mY5X4.png" group-title="Argentina",Santa Fe Canal (1080p)
 https://canalsantaferts.argtelemax.workers.dev
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VISC1120.png" group-title="Argentina",Santiago y Copla
+https://radiosargentina.com.ar/php/artvDI.php?id=ARGBG_DE__1130_SANTIAGOYC
 #EXTINF:-1 tvg-id="SenillosaTV.ar@SD" tvg-logo="https://yt3.ggpht.com/ytc/AKedOLTrvk7gv0uCQ8QdGREqv6Rtzm4F6UMetdxKub6D=s400-c-k-c0x00ffffff-no-rj" group-title="Argentina",Senillosa TV (360p)
 https://player.videohost.click/senillosatv/senillosatv/playlist.m3u8
 #EXTINF:-1 tvg-id="SicardiTV.ar@SD" group-title="Argentina",Sicardi TV (720p)
 https://vivo.solumedia.com:19360/sicarditv/sicarditv.m3u8
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VISICARD.png" group-title="Argentina",Sicardi TV
+https://radiosargentina.com.ar/php/artvDI.php?id=ARBALA_PL__15.3SICARDITV_
 #EXTINF:-1 tvg-id="SionTV.ar@SD" group-title="Argentina",Sion TV (1080p)
 https://tv.streamcasthd.com:3536/live/siontvlive.m3u8
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VISIONTV.png" group-title="Argentina",SION TV
+https://radiosargentina.com.ar/php/artvDI.php?id=ARGBSAN_F___20_SIONTV____
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VISOLSPO.png" group-title="Argentina",Sol Play
+https://radiosargentina.com.ar/php/artvDI.php?id=ARSTSANTA_91.5_SOLPLAY___
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VISOLIVE.png" group-title="Argentina",SOLive
+https://radiosargentina.com.ar/php/artvDI.php?id=ARTUCONCE____7CSOLIVE____
 #EXTINF:-1 tvg-id="SoliveTV.ar@SD" tvg-logo="https://i.imgur.com/dyUxugT.png" group-title="Argentina",Solive TV
 https://stmv6.voxtvhd.com.br/solivetv/solivetv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VISOMOLP.png" group-title="Argentina",Somos La Pampa
+https://radiosargentina.com.ar/php/artvDI.php?id=ARLPSANTA_____CSOMOSLAPAM
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VISUNOTV.png" group-title="Argentina",Somos Uno
+https://radiosargentina.com.ar/php/artvDI.php?id=ARCCRESIS__26.1SOMOSUNO__
 #EXTINF:-1 tvg-id="SonyChannel.ar@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Sony_Channel_Logo.png/960px-Sony_Channel_Logo.png" group-title="Argentina" vybra-genero="series",Sony Channel (Argentina) (1080p)
 http://138.121.15.230:9002/SONY/index.m3u8
 #EXTINF:-1 tvg-id="Space.ar@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/SpaceLogo.svg/960px-SpaceLogo.svg.png" group-title="Argentina" vybra-genero="peliculas",Space (1080p)
 http://45.171.64.30:6060/play/a04n/index.m3u8
 #EXTINF:-1 tvg-id="Space.ar@Panregional" group-title="Argentina" vybra-genero="peliculas",Space (1080p)
 https://cdnbarinas.tvzamora.com/space/index.m3u8
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VIGRACIA.png" group-title="Argentina",Sublime Gracia 70/7 - WebTV - Formosa - FO Formosa
+https://radiosargentina.com.ar/php/artvDI.php?id=ARFOFORMO___WEBSUBLIMEGRA
 #EXTINF:-1 tvg-id="T5Satelital.ar@SD" tvg-logo="https://i.imgur.com/ZcD0rUP.png" group-title="Argentina",T5 Satelital
 https://stream.t5satelital.blog/hls/t5satelitalweb.m3u8
 #EXTINF:-1 tvg-id="TCMLatinAmerica.us@South" tvg-logo="https://i.imgur.com/QpDkrmT.png" group-title="Argentina" vybra-genero="peliculas",TCM Latin America South (1080p)
 http://45.171.64.30:6060/play/a014/index.m3u8
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VI---TDC.png" group-title="Argentina",TDC HD
+https://radiosargentina.com.ar/php/artvDI.php?id=ARSTFIRMA_____CTDCHD_____
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VI---5TW.png" group-title="Argentina",Telecinco
+https://radiosargentina.com.ar/php/artvDI.php?id=ARCHTRELE____5_TELECINCO_
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VITELEC5.png" group-title="Argentina",Telecreativa
+https://radiosargentina.com.ar/php/artvDI.php?id=ARGBLANUS____5_TELECREATI
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VITJUNIN.png" group-title="Argentina",TeleJunín
+https://radiosargentina.com.ar/php/artvDI.php?id=ARBAJUNIN____7CTELEJUNIN_
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VI---TLX.png" group-title="Argentina",Telemax
+https://radiosargentina.com.ar/php/artvDI.php?id=ARCD_CABA__26.3TELEMAX___
 #EXTINF:-1 tvg-id="Telemax.ar@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Telemax_Argentina_%282018%29.png/960px-Telemax_Argentina_%282018%29.png" group-title="Argentina",Telemax (Argentina) (1080p)
 https://stream-gtlc.telecentro.net.ar/hls/telemaxhls/main.m3u8
 #EXTINF:-1 tvg-id="Telesol.ar@SD" tvg-logo="https://i.imgur.com/79sTxtP.png" group-title="Argentina",Telesol (1080p)
 https://cdn1.tvlin.net/open/telesol/playlist.m3u8
 #EXTINF:-1 tvg-id="TelpinTVCanal2HD.ar@SD" group-title="Argentina",Telpin TV Canal 2 HD (1080p)
 https://mistserver.telpin.com.ar:8443/hls/telpinlive/index.m3u8
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VITEMPLE.png" group-title="Argentina",Temple
+https://radiosargentina.com.ar/php/artvDI.php?id=ARGBHAEDO_93.3_TEMPLE____
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VITIEMIA.png" group-title="Argentina",TierraMia
+https://radiosargentina.com.ar/php/artvDI.php?id=ARCD_CABA_____CTIERRAMIA_
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VI-TIVTV.png" group-title="Argentina",TIV
+https://radiosargentina.com.ar/php/artvDI.php?id=ARCCTRES____10_TIV_______
 #EXTINF:-1 tvg-id="TIVTelevision.ar@SD" group-title="Argentina",TIV Television (720p)
 https://videohd.live:19360/8008/8008.m3u8
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VI---TLS.png" group-title="Argentina",TLS 5 Telesol
+https://radiosargentina.com.ar/php/artvDI.php?id=ARSJSAN_J__36.1TLS5TELESO
 #EXTINF:-1 tvg-id="Tooncast.us@Panregional" tvg-logo="https://i.imgur.com/3yXRbQy.png" group-title="Argentina",Tooncast (1080p)
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/69.m3u8
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VITOTTAL.png" group-title="Argentina",Tottal
+https://radiosargentina.com.ar/php/artvDI.php?id=ARMIGARUP_88.7_TOTTAL____
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VI-TRIBU.png" group-title="Argentina",Tribu TV
+https://radiosargentina.com.ar/php/artvDI.php?id=ARCOLAS_V____9CTRIBUTV___
 #EXTINF:-1 tvg-id="TVCanal72.ar@SD" tvg-logo="https://tvcanal72.com.ar/wp-content/uploads/2022/08/LOGO-CANAL-72-1-1024x256.png" group-title="Argentina",TV Canal 72
 https://stmv1.voxtvhd.com.br/canal72tv2/canal72tv2/playlist.m3u8
 #EXTINF:-1 tvg-id="TVManaArgentina.ar@SD" tvg-logo="https://i.imgur.com/jars0mP.png" group-title="Argentina",TV Mana Argentina (576p) [Not 24/7]
 https://w2.manasat.com/tvmana-ar/smil:tvmana-ar.smil/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VI-TVPMP.png" group-title="Argentina",TVP Marcos Paz
+https://radiosargentina.com.ar/php/artvDI.php?id=ARGBMARCO_19.1_TVPMARCOSP
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VIUS1033.png" group-title="Argentina",Un Sueño en el Aire
+https://radiosargentina.com.ar/php/artvDI.php?id=ARBARANCH103.3_UNSUENOENE
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VI-UNIFE.png" group-title="Argentina",UNIFE
+https://radiosargentina.com.ar/php/artvDI.php?id=ARCD_CABA__25.1UNIFE_____
 #EXTINF:-1 tvg-id="UnifeTV.ar@SD" tvg-logo="https://i.imgur.com/TLM592m.png" group-title="Argentina",Unife TV (720p)
 https://cdn.mycloudstream.io/hls/live/broadcast/pgv5kerk/index.m3u8
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VIUNIRIO.png" group-title="Argentina",UniRío TV
+https://radiosargentina.com.ar/php/artvDI.php?id=ARCORIO_C__31.1UNIRIOTV__
 #EXTINF:-1 tvg-id="Uniteve.ar@SD" group-title="Argentina",Uniteve (720p) [Not 24/7]
 https://vivo.solumedia.com:19360/uniteve/uniteve.m3u8
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VI-UNITV.png" group-title="Argentina",Uniteve
+https://radiosargentina.com.ar/php/artvDI.php?id=ARCOVILLA__34.1UNITEVE___
 #EXTINF:-1 tvg-id="UrbanMix.ar@SD" group-title="Argentina",Urban Mix (720p)
 https://cloud.tvomix.com/URBANMIX/index.m3u8
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VIURTEVE.png" group-title="Argentina",Urbana TeVe
+https://radiosargentina.com.ar/php/artvDI.php?id=ARCD_CABA__32.2URBANATEVE
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VITVURBA.png" group-title="Argentina",Urbana TV
+https://radiosargentina.com.ar/php/artvDI.php?id=ARCOMORTE__651CURBANATV__
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VIURUGUA.png" group-title="Argentina",Uruguay
+https://radiosargentina.com.ar/php/artvDI.php?id=ARSTROSAR_87.9_URUGUAY___
 #EXTINF:-1 tvg-id="USANetworkLatinAmerica.us@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/USA_Network_logo_%282016%29.svg/960px-USA_Network_logo_%282016%29.svg.png" group-title="Argentina",USA Network Latin America (1080p)
 http://138.121.15.230:9002/USA/index.m3u8
 #EXTINF:-1 tvg-id="VillaManteroTV.ar@SD" tvg-logo="https://i.imgur.com/mmEenTm.png" group-title="Argentina",Villa Mantero TV
 https://micanal.ovh/livestreams/515.AUTOOAAZ721F.m3u8
 #EXTINF:-1 tvg-id="VIVETV.ar@HD" group-title="Argentina",VIVE TV (1080p)
 https://vivo.solumedia.com:19360/vivetv/vivetv.m3u8
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VIVIVETV.png" group-title="Argentina",ViveTV
+https://radiosargentina.com.ar/php/artvDI.php?id=ARSTFUNES__36.1VIVETV____
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VI---VOX.png" group-title="Argentina",Vox
+https://radiosargentina.com.ar/php/artvDI.php?id=ARGBQUILM102.9_VOX_______
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VI---WOX.png" group-title="Argentina",WOX
+https://radiosargentina.com.ar/php/artvDI.php?id=ARSTROSAR_88.3_WOX_______
 #EXTINF:-1 tvg-id="XtremaAccion.ar@SD" group-title="Argentina",Xtrema Accion
 https://stmv6.voxtvhd.com.br/cineaccion/cineaccion/playlist.m3u8
 #EXTINF:-1 tvg-id="XtremaCartoons.ar@SD" group-title="Argentina",Xtrema Cartoons
@@ -372,6 +804,12 @@ https://stmv6.voxtvhd.com.br/xtremacartoons/xtremacartoons/playlist.m3u8
 https://stmv6.voxtvhd.com.br/cineclasico/cineclasico/playlist.m3u8
 #EXTINF:-1 tvg-id="XtremaTerror.ar@SD" group-title="Argentina",Xtrema Terror
 https://stmv6.voxtvhd.com.br/cineterror/cineterror/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VI---YCC.png" group-title="Argentina",Yapeyú Cable Color
+https://radiosargentina.com.ar/php/artvDI.php?id=ARCRYAPEY____2CYAPEYUCABL
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VIIGUAZU.png" group-title="Argentina",Yguazú
+https://radiosargentina.com.ar/php/artvDI.php?id=ARMIPUERT_99.9_YGUAZU____
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VIZONACO.png" group-title="Argentina",Zona
+https://radiosargentina.com.ar/php/artvDI.php?id=ARERCONCO_99.7_ZONA______
 #EXTINF:-1 tvg-id="La1.TV" tvg-logo="https://graph.facebook.com/la1detve/picture?width=200&height=200" tvg-name="La 1" group-title="España",La 1
 https://rtvelivestream.rtve.es/rtvesec/la1/la1_main_dvr.m3u8
 #EXTINF:-1 tvg-id="La1.TV" tvg-logo="https://graph.facebook.com/la1detve/picture?width=200&height=200" tvg-name="La 1" group-title="España",La 1
