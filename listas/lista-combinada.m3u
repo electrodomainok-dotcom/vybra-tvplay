@@ -1,38 +1,48 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="TyCSports.ar@SD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/tyc-sports-ar.png" group-title="Argentina",TyC Sports (1080p)
+#EXTINF:-1 tvg-id="TyCSports.ar@SD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/tyc-sports-ar.png" group-title="Argentina" vybra-backup="http://38.49.138.194:8000/play/a032/index.m3u8|http://45.186.254.75:8000/play/a08n/index.m3u8|http://45.5.57.132:8000/play/a09b/index.m3u8",TyC Sports (1080p)
 https://amg26268-amg26268c14-freelivesports-emea-10267.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg26268-sportsstudio-tycsports-freelivesportsemea/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/tyc-sports-ar.png" group-title="Argentina",TyC Sports
 https://radiosargentina.com.ar/php/artvDI.php?id=ARCD_CABA_____CTYCSPORTS_
 #EXTINF:-1 tvg-id="TyCSportsUSA.ar@SD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/tyc-sports-ar.png" group-title="Argentina",TyC Sports USA
 http://45.170.130.224:8000/play/a020/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/espn-premium-ar.png" tvg-id="ESPNPremium.ar@HD" group-title="Argentina",ESPN Premium HD
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/espn-premium-ar.png" tvg-id="ESPNPremium.ar@HD" group-title="Argentina" vybra-backup="http://190.119.143.218:8000/play/a0l5/index.m3u8|http://205.235.6.29:8000/play/a0wl/index.m3u8?hls",ESPN Premium HD
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/116.m3u8
-#EXTINF:-1 tvg-id="ESPNLatinAmerica.us@Argentina" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/espn-ar.png" group-title="Argentina",ESPN
+#EXTINF:-1 tvg-id="ESPNLatinAmerica.us@Argentina" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/espn-ar.png" group-title="Argentina" vybra-backup="http://181.78.197.59:8000/play/a0ff/index.m3u8|http://201.240.104.137:8000/play/a0g4/index.m3u8|http://190.61.101.11:7050/play/a09k/index.m3u8?hls",ESPN
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/89.m3u8
-#EXTINF:-1 tvg-id="ESPNLatinAmerica.us@Argentina" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/espn-ar.png" group-title="Argentina",ESPN
+#EXTINF:-1 tvg-id="ESPNLatinAmerica.us@Argentina" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/espn-ar.png" group-title="Argentina" vybra-backup="http://181.78.197.59:8000/play/a0ff/index.m3u8|http://201.240.104.137:8000/play/a0g4/index.m3u8|http://190.61.101.11:7050/play/a09k/index.m3u8?hls",ESPN
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/89.m3u8
-#EXTINF:-1 tvg-id="ESPN2LatinAmerica.us@Argentina" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/espn-2-ar.png" group-title="Argentina",ESPN 2
+#EXTINF:-1 tvg-id="ESPN2LatinAmerica.us@Argentina" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/espn-2-ar.png" group-title="Argentina" vybra-backup="http://158.172.217.18:8000/play/a0ny/index.m3u8|http://181.66.249.246:8000/play/a0ff/index.m3u8|http://45.130.161.15:8000/play/a02x/index.m3u8",ESPN 2
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/88.m3u8
-#EXTINF:-1 tvg-id="ESPN2LatinAmerica.us@Argentina" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/espn-2-ar.png" group-title="Argentina",ESPN 2
+#EXTINF:-1 tvg-id="ESPN2LatinAmerica.us@Argentina" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/espn-2-ar.png" group-title="Argentina" vybra-backup="http://158.172.217.18:8000/play/a0ny/index.m3u8|http://181.66.249.246:8000/play/a0ff/index.m3u8|http://45.130.161.15:8000/play/a02x/index.m3u8",ESPN 2
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/88.m3u8
-#EXTINF:-1 tvg-id="ESPN4LatinAmerica.us@South" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/brazil/espn-4-br.png" group-title="Argentina",ESPN 4
+#EXTINF:-1 tvg-id="ESPN4LatinAmerica.us@South" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/brazil/espn-4-br.png" group-title="Argentina" vybra-backup="http://181.78.12.119:16123/play/ch90/index.m3u8|http://181.78.61.202:8000/play/a01j|http://181.224.255.210:8001/play/a0og/index.m3u8?hls",ESPN 4
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/91.m3u8
-#EXTINF:-1 tvg-id="ESPN5LatinAmerica.us@South" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/brazil/espn-5-br.png" group-title="Argentina",ESPN 5
+#EXTINF:-1 tvg-id="ESPN5LatinAmerica.us@South" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/brazil/espn-5-br.png" group-title="Argentina" vybra-backup="http://190.61.101.11:7050/play/a06j/index.m3u8?hls|http://181.224.255.210:8001/play/a0pr/index.m3u8?hls|http://192.141.98.91:8000/play/a1om/index.m3u8",ESPN 5
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/92.m3u8
-#EXTINF:-1 tvg-id="ESPN6LatinAmerica.us@SD" tvg-logo="https://raw.githubusercontent.com/electrodomainok-dotcom/vybra-tvplay/tvplay/logos/espn-6.png" group-title="Argentina",ESPN 6
+#EXTINF:-1 tvg-id="ESPN6LatinAmerica.us@SD" tvg-logo="https://raw.githubusercontent.com/electrodomainok-dotcom/vybra-tvplay/tvplay/logos/espn-6.png" group-title="Argentina" vybra-backup="http://181.78.197.59:8000/play/a08c/index.m3u8|http://45.130.161.15:8000/play/a02z/index.m3u8|http://190.61.101.11:7050/play/a05e/index.m3u8?hls",ESPN 6
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/25.m3u8
-#EXTINF:-1 tvg-id="ESPN6LatinAmerica.us@SD" tvg-logo="https://raw.githubusercontent.com/electrodomainok-dotcom/vybra-tvplay/tvplay/logos/espn-6.png" group-title="Argentina",ESPN 6
+#EXTINF:-1 tvg-id="ESPN6LatinAmerica.us@SD" tvg-logo="https://raw.githubusercontent.com/electrodomainok-dotcom/vybra-tvplay/tvplay/logos/espn-6.png" group-title="Argentina" vybra-backup="http://181.78.197.59:8000/play/a08c/index.m3u8|http://45.130.161.15:8000/play/a02z/index.m3u8|http://190.61.101.11:7050/play/a05e/index.m3u8?hls",ESPN 6
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/25.m3u8
-#EXTINF:-1 tvg-id="ESPN7LatinAmerica.us@SD" tvg-logo="https://raw.githubusercontent.com/electrodomainok-dotcom/vybra-tvplay/tvplay/logos/espn-7.png" group-title="Argentina",ESPN 7
+#EXTINF:-1 tvg-id="ESPN7LatinAmerica.us@SD" tvg-logo="https://raw.githubusercontent.com/electrodomainok-dotcom/vybra-tvplay/tvplay/logos/espn-7.png" group-title="Argentina" vybra-backup="http://181.78.14.26:4000/play/a042/index.m3u8|http://181.78.8.199:8000/play/a08o/index.m3u8|http://181.224.255.210:8001/play/a0m5/index.m3u8?hls",ESPN 7
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/26.m3u8
-#EXTINF:-1 tvg-id="ESPN7LatinAmerica.us@SD" tvg-logo="https://raw.githubusercontent.com/electrodomainok-dotcom/vybra-tvplay/tvplay/logos/espn-7.png" group-title="Argentina",ESPN 7
+#EXTINF:-1 tvg-id="ESPN7LatinAmerica.us@SD" tvg-logo="https://raw.githubusercontent.com/electrodomainok-dotcom/vybra-tvplay/tvplay/logos/espn-7.png" group-title="Argentina" vybra-backup="http://181.78.14.26:4000/play/a042/index.m3u8|http://181.78.8.199:8000/play/a08o/index.m3u8|http://181.224.255.210:8001/play/a0m5/index.m3u8?hls",ESPN 7
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/26.m3u8
-#EXTINF:-1 tvg-id="FoxSports.ar@HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/fox-sports-ar.png" group-title="Argentina",Fox Sports HD
+#EXTINF:-1 tvg-id="FoxSports.ar@HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/fox-sports-ar.png" group-title="Argentina" vybra-backup="http://177.53.153.207:8000/play/a008/index.m3u8|http://190.61.101.11:7050/play/a08t/index.m3u8?hls",Fox Sports HD
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/1552.m3u8
-#EXTINF:-1 tvg-id="TNTSports.ar@HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/tnt-sports-ar.png" group-title="Argentina",TNT Sports (Argentina)
+#EXTINF:-1 tvg-id="TNTSports.ar@HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/tnt-sports-ar.png" group-title="Argentina" vybra-backup="http://192.141.98.91:8000/play/a1ya/index.m3u8|http://45.4.3.177:9999/play/a0bi",TNT Sports (Argentina)
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/86.m3u8
 #EXTINF:-1 tvg-id="TNTSports.ar@SD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/tnt-sports-ar.png" group-title="Argentina",TNT Sports (Argentina) SD (576p)
 http://181.78.79.131:8000/play/a0mo
+#EXTINF:-1 tvg-logo="https://i.imgur.com/d2ZVpVo.png" group-title="Argentina" vybra-backup="http://64.76.72.182:8000/play/a0hn/index.m3u8|http://190.117.20.37:8000/play/a08d/index.m3u",DSports
+http://38.252.208.34:40000/play/a0l7/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/d2ZVpVo.png" group-title="Argentina",DSports 2
+http://45.188.229.33:8000/play/a1ix/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/espn-3-ar.png" group-title="Argentina" vybra-backup="http://181.78.61.202:8000/play/a01n|http://190.60.60.114:8000/play/a03w/index.m3u8",ESPN 3
+http://181.119.86.1:8000/play/a0e5
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/fox-sports-2-ar.png" group-title="Argentina",Fox Sports 2
+http://190.61.101.11:7050/play/a08v/index.m3u8?hls
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/fox-sports-3-ar.png" group-title="Argentina" vybra-backup="http://186.33.57.100:8000/play/a1ew/index.m3u8",Fox Sports 3
+http://181.115.239.66:8000/play/a012/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/HNcCX3h.png" tvg-id="Telefe.ar@SD" group-title="Argentina",Telefe (720p)
 https://cdnbarinas.tvzamora.com/telefe/index.m3u8
 #EXTINF:-1 tvg-id="TelefeInternacional.ar@SD" tvg-logo="https://i.imgur.com/HNcCX3h.png" group-title="Argentina",Telefe Internacional (1080p)
@@ -41,12 +51,12 @@ http://200.115.120.1:8000/play/ca016/index.m3u8
 http://190.108.83.69:8000/play/a08l/index.m3u8
 #EXTINF:-1 tvg-id="TelefeSalta.ar@SD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/telefe-ar.png" group-title="Argentina",Telefe Salta (720p)
 https://canal11saltatv.unpocodeawita.workers.dev
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/telefe-ar.png" tvg-id="TelefeTucuman.ar@SD" group-title="Argentina",Telefe Tucuman (1080p)
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/telefe-ar.png" tvg-id="TelefeTucuman.ar@SD" group-title="Argentina" vybra-backup="https://g5.vxral-slo.transport.edge-access.net/a05/ngrp:elochotv-100168_all/Playlist.m3u8",Telefe Tucuman (1080p)
 https://g2.mc-hor.transport.edge-access.net/a05/ngrp:elochotv-100168_all/Playlist.m3u8?sense=true
-#EXTINF:-1 tvg-id="ElTrece.ar@SD" tvg-logo="https://i.imgur.com/TrgBAdA.png" http-referrer="https://vodgc.net" group-title="Argentina",El Trece (1080p)
+#EXTINF:-1 tvg-id="ElTrece.ar@SD" tvg-logo="https://i.imgur.com/TrgBAdA.png" http-referrer="https://vodgc.net" group-title="Argentina" vybra-backup="http://200.7.99.59:8000/play/a0gm/index.m3u8",El Trece (1080p)
 #EXTVLCOPT:http-referrer=https://vodgc.net
 https://livetrx01.vodgc.net/eltrecetv/index.m3u8
-#EXTINF:-1 tvg-id="ElTrece.ar" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/eltrece-ar.png" group-title="Argentina",El Trece (1080p)
+#EXTINF:-1 tvg-id="ElTrece.ar" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/eltrece-ar.png" group-title="Argentina" vybra-backup="http://200.7.99.59:8000/play/a0gm/index.m3u8",El Trece (1080p)
 https://live-01-02-eltrece.vodgc.net/eltrecetv/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/TrgBAdA.png" tvg-id="ElTrece.ar@SD" group-title="Argentina",El Trece (480p)
 http://190.108.83.69:8000/play/a01d/index.m3u8
@@ -93,7 +103,7 @@ https://live-01-01-tn.vodgc.net/TN_DAI_Beta/index_TN_DAI_Beta_1080.m3u8
 https://radiosargentina.com.ar/php/artvDI.php?id=ARCD_CABA_____CTNTODONOTI
 #EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VI---A24.png" group-title="Argentina",A24
 https://radiosargentina.com.ar/php/artvDI.php?id=ARCD_CABA__36.3A24_______
-#EXTINF:-1 tvg-id="A24.ar" tvg-logo="https://i.imgur.com/LnXQkIU.png" user-agent="iPhone" group-title="Argentina",A24 (720p)
+#EXTINF:-1 tvg-id="A24.ar" tvg-logo="https://i.imgur.com/LnXQkIU.png" user-agent="iPhone" group-title="Argentina" vybra-backup="https://g3.mc-hor.transport.edge-access.net/a12/ngrp:a24-100056_all/Playlist.m3u8?sense=true",A24 (720p)
 https://g1.vxral-hor.transport.edge-access.net/a15/ngrp:a24-100056_all/a24-100056.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/canal-26-ar.png" group-title="Argentina",Canal 26
 https://radiosargentina.com.ar/php/artvDI.php?id=ARCD_CABA__26.1CANAL26___
@@ -115,7 +125,7 @@ http://38.250.174.39:8199/play/a01e/index.m3u8
 https://iptv.bitred.cl/ELGOURMET_HD/index.m3u8
 #EXTINF:-1 tvg-id="La100.ar@SD" tvg-logo="https://cloudfront-us-east-1.images.arcpublishing.com/radiomitre/CZJMM4BJVRFANO4VGMMYWSTEVE.png" group-title="Argentina",La 100 (1080p)
 https://mdstrm.com/live-stream-playlist/68b74fd1d6512526f1f7c75a.m3u8
-#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VIVORTER.png" group-title="Argentina",Vorterix
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VIVORTER.png" group-title="Argentina" vybra-backup="https://vivo.solumedia.com:19360/vorterixmza/vorterixmza.m3u8",Vorterix
 https://radiosargentina.com.ar/php/artvDI.php?id=ARCD_CABA_92.1_VORTERIX__
 #EXTINF:-1 tvg-name="+Perfil" tvg-logo="https://i.imgur.com/3wZdPwN.png" tvg-id="MasPerfil.ar" tvg-chno="25.6" tvg-country="AR" group-title="Argentina",+Perfil
 https://unlimited1-us.dps.live/perfiltv/perfiltv.smil/perfiltv/livestream2/chunks.m3u8
@@ -147,7 +157,7 @@ https://stream1.sersat.com/hls/argentinisima.m3u8
 https://radiosargentina.com.ar/php/artvDI.php?id=ARBASAN_C___69CATCCO_____
 #EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VIAURARG.png" group-title="Argentina",Aurora Argentina
 https://radiosargentina.com.ar/php/artvDI.php?id=ARMEMENDO_91.3_AURORAARGE
-#EXTINF:-1 tvg-id="AXNLatinAmerica.us@South" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/axn-ar.png" group-title="Argentina" vybra-genero="series",AXN Latin America South
+#EXTINF:-1 tvg-id="AXNLatinAmerica.us@South" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/axn-ar.png" group-title="Argentina" vybra-genero="series" vybra-backup="http://181.78.12.119:16123/play/ch46/index.m3u8",AXN Latin America South
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/10.m3u8
 #EXTINF:-1 tvg-id="AzaharesRadiovisualMultimedia.ar@SD" tvg-logo="https://i.imgur.com/g1BFoSs.png" group-title="Argentina",Azahares Radiovisual Multimedia (720p)
 https://streamyes.alsolnet.com/azaharesfm/live/playlist.m3u8
@@ -189,7 +199,7 @@ https://unlimited1-us.dps.live/perfiltv/perfiltv.smil/playlist.m3u8?PlaylistM3UC
 https://g4.vxral-hor.transport.edge-access.net/a11/ngrp:canal_luz01-100009_all/Playlist.m3u8
 #EXTINF:-1 tvg-id="CanalLuz.ar" tvg-logo="https://i.imgur.com/GnY6dNT.png" user-agent="Mozilla/5.0 (iPad; CPU OS 9_3_5 like Mac OS X) AppleWebKit/601.1.46 (KHTML, like Gecko) Mobile/13G36" group-title="Argentina",Canal Luz (1080p) [Not 24/7]
 https://g1.mc-slo.transport.edge-access.net/a11/ngrp:canal_luz01-100009_all/Playlist.m3u8?sense=true
-#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VI--C11M.png" group-title="Argentina",Canal Once
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VI--C11M.png" group-title="Argentina" vybra-backup="https://vivo.canaloncelive.tv/oncedos/ngrp:pruebachunks_all/.m3u8",Canal Once
 https://radiosargentina.com.ar/php/artvDI.php?id=ARCCMACHA___11_CANALONCE_
 #EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VILRL456.png" tvg-id="CanalOrbe21.ar@SD" group-title="Argentina",Canal Orbe 21 (1080p)
 https://stream.arcast.net:4443/canal21/ngrp:canal21_all/playlist.m3u8
@@ -219,7 +229,7 @@ https://vivo.solumedia.com:19360/celta/celta.m3u8
 https://radiosargentina.com.ar/php/artvDI.php?id=ARMIOBERA____8_CENTROTV__
 #EXTINF:-1 tvg-id="ChacraTV.ar@SD" tvg-logo="https://i.imgur.com/gy7AEfO.png" group-title="Argentina",Chacra TV (1080p)
 https://media.cdnvid.com/public/1tgsjc7hs1kv.m3u8
-#EXTINF:-1 tvg-id="ChamameTV.ar@SD" tvg-logo="https://i.imgur.com/JigzJck.png" group-title="Argentina",Chamame TV
+#EXTINF:-1 tvg-id="ChamameTV.ar@SD" tvg-logo="https://i.imgur.com/JigzJck.png" group-title="Argentina" vybra-backup="https://stmv1.voxtvhd.com.br/chamametv/chamametv/playlist.m3u8",Chamame TV
 https://srv4.zcast.com.br/chamametv/chamametv/playlist.m3u8
 #EXTINF:-1 tvg-id="CincoTV.ar" tvg-logo="https://i.imgur.com/p9aaBKg.png" group-title="Argentina",Cinco TV (480p)
 https://videostream.shockmedia.com.ar:19360/cincotv/cincotv.m3u8
@@ -239,7 +249,7 @@ https://radiosargentina.com.ar/php/artvDI.php?id=ARBAPUAN____79CCLIMA_SERV
 https://radiosargentina.com.ar/php/artvDI.php?id=ARBAVILLA___79CCLIMA_SERV
 #EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VICLUBAL.png" group-title="Argentina",Club
 https://radiosargentina.com.ar/php/artvDI.php?id=ARCOALMAF_89.5_CLUB______
-#EXTINF:-1 tvg-id="ComedyCentralLatinAmerica.us@Panregional" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/comedy-central-ar.png" group-title="Argentina" vybra-genero="series",Comedy Central Latin America (1080p)
+#EXTINF:-1 tvg-id="ComedyCentralLatinAmerica.us@Panregional" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/comedy-central-ar.png" group-title="Argentina" vybra-genero="series" vybra-backup="http://15.204.246.24:8080/ComedyCentralHD/index.m3u8",Comedy Central Latin America (1080p)
 http://190.93.224.42/COMEDY-CENTRAL/index.m3u8
 #EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VICORREA.png" tvg-id="CorreaRadiovision.ar@SD" group-title="Argentina",Correa Radiovision (720p)
 https://stream.arcast.net:4443/correadigital/canal12/playlist.m3u8
@@ -253,7 +263,7 @@ https://canaletaplus.com:3922/live/cosmoslive.m3u8
 https://radiosargentina.com.ar/php/artvDI.php?id=ARSJSAN_J_93.5_COSMOSTV__
 #EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VI-CPETV.png" group-title="Argentina",CPEtv
 https://radiosargentina.com.ar/php/artvDI.php?id=ARLPSANTA____2CCPETV_____
-#EXTINF:-1 tvg-id="219" tvg-name="Crossing TV" tvg-logo="https://cdn.m3u.cl/logo/219_Crossing_TV.png" group-title="Argentina",Crossing TV ✪ | AR
+#EXTINF:-1 tvg-id="219" tvg-name="Crossing TV" tvg-logo="https://cdn.m3u.cl/logo/219_Crossing_TV.png" group-title="Argentina" vybra-backup="https://stmv6.voxtvhd.com.br/crossingtv/crossingtv/playlist.m3u8?PlaylistM3UCL",Crossing TV ✪ | AR
 https://vtm1.msinteractiva.com/crossingtv/crossingtv/playlist.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VI--2CTV.png" group-title="Argentina",CTV
 https://radiosargentina.com.ar/php/artvDI.php?id=ARSLSAN_L____2CCTV_______
@@ -267,15 +277,15 @@ https://radiosargentina.com.ar/php/artvDI.php?id=ARMIPUERT____5_CVI_______
 https://radiosargentina.com.ar/php/artvDI.php?id=ARSTROSAR_93.5_DELPLATA__
 #EXTINF:-1 tvg-id="InvestigationDiscoveryLatinAmerica.us@Panregional" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/id-investigation-discovery-ar.png" group-title="Argentina",Discovery ID Panregional
 http://38.250.174.39:8199/play/a03f/index.m3u8
-#EXTINF:-1 tvg-id="DiscoveryKidsLatinAmerica.us@Panregional" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/discovery-kids-ar.png" group-title="Argentina",Discovery Kids
+#EXTINF:-1 tvg-id="DiscoveryKidsLatinAmerica.us@Panregional" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/discovery-kids-ar.png" group-title="Argentina" vybra-backup="http://186.148.196.100:8000/play/a00s",Discovery Kids
 http://181.224.200.5:2277/play/a00o/index.m3u8
 #EXTINF:-1 tvg-id="DiscoveryChannelLatinAmerica.us@Panregional" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/discovery-channel-ar.png" group-title="Argentina",Discovery Panregional
 http://45.171.64.30:6060/play/a032/index.m3u8
-#EXTINF:-1 tvg-id="DiscoveryTheaterLatinAmerica.us@SD" tvg-logo="https://i.imgur.com/AqR0Jkn.png" group-title="Argentina",Discovery Theater
+#EXTINF:-1 tvg-id="DiscoveryTheaterLatinAmerica.us@SD" tvg-logo="https://i.imgur.com/AqR0Jkn.png" group-title="Argentina" vybra-backup="http://186.33.0.57:8000/play/a04b/index.m3u8|http://186.148.184.22:8000/play/a0lq/index.m3u8",Discovery Theater
 http://181.224.200.5:2277/play/a0bj/index.m3u8
 #EXTINF:-1 tvg-id="DiscoveryTurboLatinAmerica.us@Panregional" tvg-logo="https://i.imgur.com/1pQPxu3.png" group-title="Argentina",Discovery Turbo
 http://38.134.250.110:8000/play/a01y/index.m3u8
-#EXTINF:-1 tvg-id="DiscoveryWorld.us@LatinAmerica" tvg-logo="https://i.imgur.com/yNFmUkE.png" group-title="Argentina",Discovery World
+#EXTINF:-1 tvg-id="DiscoveryWorld.us@LatinAmerica" tvg-logo="https://i.imgur.com/yNFmUkE.png" group-title="Argentina" vybra-backup="http://190.61.101.11:7050/play/a05i/index.m3u8?hls",Discovery World
 http://168.196.127.137:6001/play/a097/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/disney-channel-ar.png" tvg-id="DisneyChannelLatinAmerica.ar@Panregional" group-title="Argentina",Disney Channel Latin America (1080p)
 http://15.204.246.24:8080/DisneyHD/index.m3u8
@@ -317,9 +327,9 @@ https://radiosargentina.com.ar/php/artvDI.php?id=ARTUBDA_D__21.1ELPALOMART
 https://radiosargentina.com.ar/php/artvDI.php?id=ARSTROSAR106.5_ELSIGNO___
 #EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VI-ESTRE.png" group-title="Argentina",Estrella Games
 https://radiosargentina.com.ar/php/artvDI.php?id=ARCD_CABA_____CESTRELLAGA
-#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VI-ESTRE.png" group-title="Argentina",Estrella News
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VI-ESTRE.png" group-title="Argentina" vybra-backup="https://estrella-news-oando.amagi.tv/playlist.m3u8",Estrella News
 https://radiosargentina.com.ar/php/artvDI.php?id=ARCD_CABA_____CESTRELLANE
-#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VI-ESTRE.png" group-title="Argentina",Estrella TV
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VI-ESTRE.png" group-title="Argentina" vybra-backup="https://estrellatv-oando.amagi.tv/playlist.m3u8",Estrella TV
 https://radiosargentina.com.ar/php/artvDI.php?id=ARCD_CABA_____CESTRELLATV
 #EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VIEST9DJ.png" group-title="Argentina",Estudio
 https://radiosargentina.com.ar/php/artvDI.php?id=ARBA9_DE_100.3_ESTUDIO___
@@ -329,15 +339,15 @@ https://radiosargentina.com.ar/php/artvDI.php?id=ARSTCASIL100.5_ESTUDIONET
 https://radiosargentina.com.ar/php/artvDI.php?id=ARCHESQUE____4CETC_______
 #EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VI--ETER.png" group-title="Argentina",Eter
 https://radiosargentina.com.ar/php/artvDI.php?id=ARBAMAR_D_90.5_ETER______
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/europa-europa-ar.png" tvg-id="EuropaEuropa.ar@SD" group-title="Argentina" vybra-genero="peliculas",Europa Europa (1080p)
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/europa-europa-ar.png" tvg-id="EuropaEuropa.ar@SD" group-title="Argentina" vybra-genero="peliculas" vybra-backup="http://186.33.1.71:8000/play/a00u/index.m3u8",Europa Europa (1080p)
 http://138.121.15.230:9002/EUROPA-EUROPA/index.m3u8
 #EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VI---FTV.png" group-title="Argentina",Fashion TV
 https://radiosargentina.com.ar/php/artvDI.php?id=ARCD_CABA_____CFASHIONTV_
 #EXTINF:-1 tvg-id="FIFAPlus.uk@HispanicAmerica" tvg-logo="https://raw.githubusercontent.com/electrodomainok-dotcom/vybra-tvplay/tvplay/logos/fifa-plus.png" group-title="Argentina",FIFA+ Hispanic America (720p)
 https://6c849fb3.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctbXhfRklGQVBsdXNTcGFuaXNoLTFfSExT/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/film-and-arts-ar.png" tvg-id="FilmArts.ar@Panregional" group-title="Argentina" vybra-genero="peliculas",Film & Arts (1080p)
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/film-and-arts-ar.png" tvg-id="FilmArts.ar@Panregional" group-title="Argentina" vybra-genero="peliculas" vybra-backup="http://181.119.177.253:8000/play/a00q/index.m3u8",Film & Arts (1080p)
 http://200.115.120.1:8000/play/ca131/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/film-and-arts-ar.png" tvg-id="FilmArts.ar@Panregional" group-title="Argentina" vybra-genero="peliculas",Film & Arts (1080p)
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/film-and-arts-ar.png" tvg-id="FilmArts.ar@Panregional" group-title="Argentina" vybra-genero="peliculas" vybra-backup="http://181.119.177.253:8000/play/a00q/index.m3u8",Film & Arts (1080p)
 https://cdnbarinas.tvzamora.com/filmyarts/index.m3u8
 #EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VIFIVETV.png" group-title="Argentina",Five TV
 https://radiosargentina.com.ar/php/artvDI.php?id=ARGBG_DE___16.1FIVETV____
@@ -359,13 +369,13 @@ https://radiosargentina.com.ar/php/artvDI.php?id=ARCD_CABA_____CGARAGETV__
 https://radiosargentina.com.ar/php/artvDI.php?id=ARGBSAN_M_88.9_GPTV______
 #EXTINF:-1 tvg-id="HBO2LatinAmerica.us@HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/hbo-2-ar.png" group-title="Argentina" vybra-genero="peliculas",HBO 2
 http://45.171.64.30:6060/play/a00i/index.m3u8
-#EXTINF:-1 tvg-id="HBOFamilyLatinAmerica.us@SD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/hbo-family-ar.png" group-title="Argentina" vybra-genero="peliculas",HBO Family
+#EXTINF:-1 tvg-id="HBOFamilyLatinAmerica.us@SD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/hbo-family-ar.png" group-title="Argentina" vybra-genero="peliculas" vybra-backup="http://168.194.103.219:2550/play/a04v/index.m3u8|http://190.60.59.60:8000/play/a0tn/index.m3u8",HBO Family
 http://45.171.64.30:6060/play/a00k/index.m3u8
 #EXTINF:-1 tvg-id="History2LatinAmerica.us@Panregional" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/history-channel-2-ar.png" group-title="Argentina",History 2
 http://138.121.15.230:9002/HISTORY-2/index.m3u8
 #EXTINF:-1 tvg-id="HistoryLatinAmerica.us@South" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/history-channel-ar.png" group-title="Argentina",History Latin America South
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/37.m3u8
-#EXTINF:-1 tvg-id="HTV.us@SD" tvg-logo="https://i.imgur.com/NlKFNHS.png" group-title="Argentina",HTV
+#EXTINF:-1 tvg-id="HTV.us@SD" tvg-logo="https://i.imgur.com/NlKFNHS.png" group-title="Argentina" vybra-backup="http://190.108.83.69:8000/play/a00q/index.m3u8",HTV
 http://45.171.64.30:6060/play/a012/index.m3u8
 #EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VIIDENPO.png" group-title="Argentina",Identidad
 https://radiosargentina.com.ar/php/artvDI.php?id=ARMIPOSAD_87.9_IDENTIDAD_
@@ -428,9 +438,9 @@ https://radiosargentina.com.ar/php/artvDI.php?id=ARSAGENER____7CMOSCONITVC
 https://radiosargentina.com.ar/php/artvDI.php?id=ARSASALTA__35.1MULTIVISIO
 #EXTINF:-1 tvg-id="MultivisionFederal.ar@SD" tvg-logo="https://i.imgur.com/jX0lqy3.png" group-title="Argentina",Multivision Federal
 https://videostream.shockmedia.com.ar/hls/multivisionfederal/multivisionfederal.m3u8
-#EXTINF:-1 tvg-id="771" tvg-name="Mundo de la Musica TV" tvg-logo="https://cdn.m3u.cl/logo/771_Mundo_de_la_Musica_TV.png" group-title="Argentina",Mundo de la Musica TV ✪ | CL
+#EXTINF:-1 tvg-id="771" tvg-name="Mundo de la Musica TV" tvg-logo="https://cdn.m3u.cl/logo/771_Mundo_de_la_Musica_TV.png" group-title="Argentina" vybra-backup="https://tv.arkeo.cl:1936/mundodelamusica/mundodelamusica/playlist.m3u8",Mundo de la Musica TV ✪ | CL
 https://tv.arkeo.cl:1936/mundodelamusica/mundodelamusica/playlist.m3u8?PlaylistM3UCL
-#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VIMUSTOP.png" group-title="Argentina",Musictop
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VIMUSTOP.png" group-title="Argentina" vybra-backup="http://stream-gtlc.telecentro.net.ar/hls/musictophls/main.m3u8",Musictop
 https://radiosargentina.com.ar/php/artvDI.php?id=ARCD_CABA_____CMUSICTOP__
 #EXTINF:-1 tvg-id="MusicTop.ar@SD" tvg-logo="https://cdn.mitvstatic.com/channels/ar_musictop_m.png" group-title="Argentina",MusicTop (1080p)
 https://stream-gtlc.telecentro.net.ar/hls/musictophls/main.m3u8
@@ -464,7 +474,7 @@ http://200.115.120.1:8000/play/ca091/index.m3u8
 http://38.250.174.39:8199/play/a03l/index.m3u8
 #EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VIPLU881.png" group-title="Argentina",Plus
 https://radiosargentina.com.ar/php/artvDI.php?id=ARGBSAN_M_88.1_PLUS______
-#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VIPOPROS.png" group-title="Argentina",Pop
+#EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VIPOPROS.png" group-title="Argentina" vybra-backup="https://amg01753-narrativeentert-popkids-lggb-xyy5k.amagi.tv/ts-eu-w1-n2/playlist/amg01753-narrativeentert-popkids-lggb/playlist.m3u8",Pop
 https://radiosargentina.com.ar/php/artvDI.php?id=ARSTROSAR_96.1_POP_______
 #EXTINF:-1 tvg-id="PowerHD.ar@SD" tvg-logo="https://i.imgur.com/15gMDG0.png" group-title="Argentina",PowerHD (720p)
 https://live2.tensila.com/1-1-1.power-tv/hls/master.m3u8
@@ -522,11 +532,11 @@ https://radiosargentina.com.ar/php/artvDI.php?id=ARTUCONCE____7CSOLIVE____
 https://stmv6.voxtvhd.com.br/solivetv/solivetv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VISUNOTV.png" group-title="Argentina",Somos Uno
 https://radiosargentina.com.ar/php/artvDI.php?id=ARCCRESIS__26.1SOMOSUNO__
-#EXTINF:-1 tvg-id="SonyChannel.ar@SD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/sony-channel-ar.png" group-title="Argentina" vybra-genero="series",Sony Channel (Argentina) (1080p)
+#EXTINF:-1 tvg-id="SonyChannel.ar@SD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/sony-channel-ar.png" group-title="Argentina" vybra-genero="series" vybra-backup="http://177.234.218.66:8084/play/a07n/index.m3u8|http://181.78.14.26:4000/play/a0al/index.m3u8",Sony Channel (Argentina) (1080p)
 http://138.121.15.230:9002/SONY/index.m3u8
-#EXTINF:-1 tvg-id="Space.ar@Panregional" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/space-ar.png" group-title="Argentina" vybra-genero="peliculas",Space (1080p)
+#EXTINF:-1 tvg-id="Space.ar@Panregional" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/space-ar.png" group-title="Argentina" vybra-genero="peliculas" vybra-backup="http://177.234.218.66:8084/play/a09e/index.m3u8|http://201.240.104.137:8000/play/space/index.m3u8",Space (1080p)
 http://45.171.64.30:6060/play/a04n/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/space-ar.png" tvg-id="Space.ar@Panregional" group-title="Argentina" vybra-genero="peliculas",Space (1080p)
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/space-ar.png" tvg-id="Space.ar@Panregional" group-title="Argentina" vybra-genero="peliculas" vybra-backup="http://177.234.218.66:8084/play/a09e/index.m3u8|http://201.240.104.137:8000/play/space/index.m3u8",Space (1080p)
 https://cdnbarinas.tvzamora.com/space/index.m3u8
 #EXTINF:-1 tvg-id="StarChannelLatinAmerica.us@South" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/star-channel-ar.png" group-title="Argentina" vybra-genero="series",Star Channel Latin America South
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/51.m3u8
@@ -556,7 +566,7 @@ https://mistserver.telpin.com.ar:8443/hls/telpinlive/index.m3u8
 https://radiosargentina.com.ar/php/artvDI.php?id=ARGBHAEDO_93.3_TEMPLE____
 #EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VITIEMIA.png" group-title="Argentina",TierraMia
 https://radiosargentina.com.ar/php/artvDI.php?id=ARCD_CABA_____CTIERRAMIA_
-#EXTINF:-1 tvg-id="TierraMiaTV.ar@SD" tvg-logo="https://cdn.m3u.cl/logo/294_Tierramia_TV.png" group-title="Argentina",Tierramia TV
+#EXTINF:-1 tvg-id="TierraMiaTV.ar@SD" tvg-logo="https://cdn.m3u.cl/logo/294_Tierramia_TV.png" group-title="Argentina" vybra-backup="http://stream-gtlc.telecentro.net.ar/hls/tierramiahls/main.m3u8",Tierramia TV
 https://stream-gtlc.telecentro.net.ar/hls/tierramiahls/main.m3u8
 #EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VI-TIVTV.png" group-title="Argentina",TIV
 https://radiosargentina.com.ar/php/artvDI.php?id=ARCCTRES____10_TIV_______
@@ -564,7 +574,7 @@ https://radiosargentina.com.ar/php/artvDI.php?id=ARCCTRES____10_TIV_______
 https://videohd.live:19360/8008/8008.m3u8
 #EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VI---TLS.png" group-title="Argentina",TLS 5 Telesol
 https://radiosargentina.com.ar/php/artvDI.php?id=ARSJSAN_J__36.1TLS5TELESO
-#EXTINF:-1 tvg-id="Tooncast.us@Panregional" tvg-logo="https://i.imgur.com/3yXRbQy.png" group-title="Argentina",Tooncast (1080p)
+#EXTINF:-1 tvg-id="Tooncast.us@Panregional" tvg-logo="https://i.imgur.com/3yXRbQy.png" group-title="Argentina" vybra-backup="http://45.167.1.137:8000/play/a03a|http://181.224.255.210:8001/play/a0ou/index.m3u8?hls",Tooncast (1080p)
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/69.m3u8
 #EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VITOTTAL.png" group-title="Argentina",Tottal
 https://radiosargentina.com.ar/php/artvDI.php?id=ARMIGARUP_88.7_TOTTAL____
@@ -1999,13 +2009,13 @@ https://5f2c1b0d880e5.streamlock.net/canal33tijuana/videocanal33tijuana/playlist
 https://5e50264bd6766.streamlock.net/canal442/videocanal442/playlist.m3u8
 #EXTINF:-1 tvg-id="1174" tvg-name="Canal 66 El Canal de las Noticias" tvg-logo="https://cdn.m3u.cl/logo/1174_Canal_66_El_Canal_de_las_Noticias.png" group-title="México Regional",Canal 66 El Canal de las Noticias | MX
 https://60417ddeaf0d9.streamlock.net:443/canal66/smil:canal66.smil/playlist.m3u8?PlaylistM3UCL
-#EXTINF:-1 tvg-id="TNTSportsPremium.cl@ArgentinaHD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/tnt-sports-ar.png" group-title="Chile",TNT Sports Premium ArgentinaHD (1080p)
+#EXTINF:-1 tvg-id="TNTSportsPremium.cl@ArgentinaHD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/tnt-sports-ar.png" group-title="Chile" vybra-backup="http://200.59.191.177:8000/play/a0o9/index.m3u8?hls|http://190.108.83.69:8000/play/a03i/index.m3u8|http://181.78.106.127:5000/play/ca026/index.m3u8",TNT Sports Premium ArgentinaHD (1080p)
 http://181.78.79.131:8000/play/a0q9
 #EXTINF:-1 tvg-name="Mega" tvg-logo="https://i.imgur.com/CYdWSDb.png" tvg-id="Mega.cl" tvg-chno="24" tvg-country="CL" group-title="Chile",Mega
 https://unlimited2-cl-isp.dps.live/mega/mega.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="Mega.cl@SD" tvg-logo="https://i.imgur.com/RlZfR84.png" group-title="Chile",Mega (Chile) (1080p)
 http://tr.live.clarovtrcdn.vtrplay.com/megahdchi/vxfmt=dp/playlist.m3u8?device_profile=STB_HLS_VCAS_LIVE_HD
-#EXTINF:-1 tvg-id="Mega2.cl@SD" tvg-logo="https://i.imgur.com/c1ME00r.png" group-title="Chile",Mega 2 (1080p)
+#EXTINF:-1 tvg-id="Mega2.cl@SD" tvg-logo="https://i.imgur.com/c1ME00r.png" group-title="Chile" vybra-backup="http://15.204.246.24:8080/Mega2HD/index.m3u8",Mega 2 (1080p)
 http://15.204.196.147:22880/MEGA2-MEGAMEDIA-EE.UU-PROVEEDOR/index.m3u8
 #EXTINF:-1 tvg-id="MegaFiccion.cl@SD" tvg-logo="https://i.imgur.com/aQdhJie.png" group-title="Chile" vybra-genero="series",Mega Ficcion (1080p)
 http://15.204.196.147:22880/MEGAFICCION-MEGAMEDIA-EE.UU-PROVEEDOR/index.m3u8
@@ -2123,7 +2133,7 @@ https://origin.skarnetchile.com:8081/iquiquetv-hd/index.m3u8
 https://scl.edge.grupoz.cl/isatv/live/playlist.m3u8
 #EXTINF:-1 tvg-id="IslitaTV.cl@SD" tvg-logo="https://i.imgur.com/YGLbCeC.png" group-title="Chile",Islita TV (1080p)
 https://tv.arkeo.cl:1936/unetev/unetev/playlist.m3u8
-#EXTINF:-1 tvg-id="ITVPatagonia.cl@SD" tvg-logo="https://rhk91h.infiniteuploads.cloud/2025/08/Logo-ITV-Patagonia.jpg" group-title="Chile",ITV Patagonia (720p)
+#EXTINF:-1 tvg-id="ITVPatagonia.cl@SD" tvg-logo="https://rhk91h.infiniteuploads.cloud/2025/08/Logo-ITV-Patagonia.jpg" group-title="Chile" vybra-backup="https://unlimited1-us.dps.live/itv/itv.smil/playlist.m3u8",ITV Patagonia (720p)
 https://redirector.dps.live/hls/itv/playlist.m3u8
 #EXTINF:-1 tvg-id="LaClave.cl@SD" tvg-logo="https://cdn.m3u.cl/logo/1270_La_Clave.png" group-title="Chile",La Clave (720p)
 https://unlimited1-cl-isp.dps.live/laclavetv/laclavetv.smil/playlist.m3u8
@@ -2167,7 +2177,7 @@ https://5ff3d9babae13.streamlock.net/8028/8028/playlist.m3u8
 https://polartv.webredirect.org/memfs/319ac83c-e602-4e91-8104-2b5501380b5e.m3u8
 #EXTINF:-1 tvg-id="PrimitivosTV.cl@SD" tvg-logo="https://i.imgur.com/w9WpbTN.jpeg" group-title="Chile",Primitivos TV (720p)
 https://5eaccbab48461.streamlock.net:1936/heqhvtgebg/heqhvtgebg/playlist.m3u8
-#EXTINF:-1 tvg-id="PuconTV.cl@SD" tvg-logo="https://i.imgur.com/nO4cV3E.png" group-title="Chile",Pucon TV (1080p)
+#EXTINF:-1 tvg-id="PuconTV.cl@SD" tvg-logo="https://i.imgur.com/nO4cV3E.png" group-title="Chile" vybra-backup="https://pantera1-100gb-cl-movistar.dps.live/pucontv/pucontv.smil/playlist.m3u8",Pucon TV (1080p)
 https://redirector.dps.live/hls/pucontv/playlist.m3u8
 #EXTINF:-1 tvg-id="PuranoticiaTV.cl@SD" tvg-logo="https://i.imgur.com/NklUi6Y.png" group-title="Chile",Puranoticia TV (720p)
 https://pnt.janusmedia.tv/hls/pnt.m3u8
@@ -2189,7 +2199,7 @@ https://tvcosta.gleeze.com/memfs/4d48db09-0b1e-4803-8da7-22be388bdd7e.m3u8
 https://5ff3d9babae13.streamlock.net/fzkqsdfray/fzkqsdfray/playlist.m3u8
 #EXTINF:-1 tvg-name="SoloTV" tvg-logo="https://i.imgur.com/Ad2ueID.png" tvg-id="SoloTV.cl" tvg-chno="5" tvg-country="CL" group-title="Chile",SoloTV
 https://stream.making.cl/memfs/ee909361-73e9-4e74-8391-5f1b0b8006c2.m3u8
-#EXTINF:-1 tvg-id="StarChannel.cl@SD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/star-channel-ar.png" group-title="Chile" vybra-genero="series",Star Channel (Chile) (720p)
+#EXTINF:-1 tvg-id="StarChannel.cl@SD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/argentina/star-channel-ar.png" group-title="Chile" vybra-genero="series" vybra-backup="http://181.78.14.26:4000/play/a075/index.m3u8",Star Channel (Chile) (720p)
 http://138.121.15.230:9002/STAR-CHANNEL/index.m3u8
 #EXTINF:-1 tvg-id="SURTV.cl@SD" tvg-logo="https://i.imgur.com/wDCqoor.png" group-title="Chile",SUR TV (720p)
 https://surtv-2.mddsoluciones.cl/play/ZZZ-WEB-001:ULpj2JxXM9/live/surtvweb/playlist.m3u8
@@ -2873,11 +2883,11 @@ https://video09.logicahost.com.br/bemmaistv01/bemmaistv01/playlist.m3u8
 https://jmp2.uk/plu-666c9c60a7efd40008f552f0.m3u8
 #EXTINF:-1 tvg-id="BoasNovas.br@SD" tvg-logo="https://i.imgur.com/ZqhizdP.png" group-title="Brasil",Boas Novas (1080p)
 https://cdn.jmvstream.com/w/LVW-9375/LVW9375_6i0wPBCHYc/playlist.m3u8
-#EXTINF:-1 tvg-id="CanaldoBoi.br@SD" tvg-logo="https://i.imgur.com/pVM5MhS.png" group-title="Brasil",Canal do Boi (720p)
+#EXTINF:-1 tvg-id="CanaldoBoi.br@SD" tvg-logo="https://i.imgur.com/pVM5MhS.png" group-title="Brasil" vybra-backup="http://186.219.52.187/canal_do_boi/index.m3u8",Canal do Boi (720p)
 http://170.83.16.50/CANAL_DO_BOI/index.m3u8
 #EXTINF:-1 tvg-id="CanalFDR.br@SD" tvg-logo="https://i.imgur.com/7SE4CkE.png" group-title="Brasil",Canal FDR (1080p)
 https://v-us-01.wisestream.io/memfs/e4ade538-7924-4359-81ef-b9d4dd229e91.m3u8
-#EXTINF:-1 tvg-id="CanalFutura.br@SD" tvg-logo="https://i.imgur.com/LgynEBC.png" group-title="Brasil",Canal Futura (720p)
+#EXTINF:-1 tvg-id="CanalFutura.br@SD" tvg-logo="https://i.imgur.com/LgynEBC.png" group-title="Brasil" vybra-backup="http://186.219.52.187/futura/index.m3u8",Canal Futura (720p)
 http://170.83.16.50/FUTURA/index.m3u8
 #EXTINF:-1 tvg-id="CanalMetropolitanodeNoticias.br@SD" tvg-logo="https://i.imgur.com/G0x4xqa.png" group-title="Brasil",Canal Metropolitano de Noticias
 https://stmv5.samcast.com.br/claudio8701/claudio8701/playlist.m3u8
@@ -2985,7 +2995,7 @@ https://isaocorp.cloudecast.com/ngt/index.m3u8
 http://186.219.52.187/seculo21/index.m3u8
 #EXTINF:-1 tvg-id="RedeSPTV.br@SD" tvg-logo="https://i.imgur.com/kh3LGAP.png" group-title="Brasil",Rede SPTV (360p)
 https://video01.logicahost.com.br/websptv/websptv/playlist.m3u8
-#EXTINF:-1 tvg-id="RedeTV.br@SD" tvg-logo="https://i.imgur.com/ZJgD38F.png" group-title="Brasil",Rede TV! SD (720p)
+#EXTINF:-1 tvg-id="RedeTV.br@SD" tvg-logo="https://i.imgur.com/ZJgD38F.png" group-title="Brasil" vybra-backup="http://186.219.52.187/rede_tv/index.m3u8",Rede TV! SD (720p)
 http://170.83.16.50/REDE_TV/index.m3u8
 #EXTINF:-1 tvg-id="RedeTVMais.br@SD" tvg-logo="https://i.ibb.co/F0Tm2WP/2103f4c07b851d64b4c96955765a9a95.png" group-title="Brasil",Rede TV! Mais (720p)
 https://cdn.live.br1.jmvstream.com/webtv/AVJ-15235/playlist/playlist.m3u8
@@ -3005,7 +3015,7 @@ https://live.tcm10.com.br/tcm10hd/stream.m3u8
 http://46.151.196.223:14326
 #EXTINF:-1 tvg-id="TooncastBrasil.br@SD" tvg-logo="https://static.wikia.nocookie.net/bravopedia/images/c/c7/Tooncast_%28green%29.png/revision/latest?cb=20230520025058" group-title="Brasil",Tooncast Brasil (480p)
 https://stmv7.voxtvhd.com.br/fabio4925/fabio4925/playlist.m3u8
-#EXTINF:-1 tvg-name="TV Câmara" tvg-logo="https://i.imgur.com/UpV2PRk.png" tvg-id="TVCamara.br" tvg-chno="10" tvg-country="BR" group-title="Brasil",TV Câmara
+#EXTINF:-1 tvg-name="TV Câmara" tvg-logo="https://i.imgur.com/UpV2PRk.png" tvg-id="TVCamara.br" tvg-chno="10" tvg-country="BR" group-title="Brasil" vybra-backup="http://186.219.52.187/tv_camara/index.m3u8",TV Câmara
 https://stream3.camara.gov.br/tv1/manifest.m3u8
 #EXTINF:-1 tvg-id="TVCancaoNova.br@SD" tvg-logo="https://i.imgur.com/OaM9hkH.png" group-title="Brasil",TV Cancao Nova (720p)
 http://170.83.16.50/CANCAO_NOVA/index.m3u8
@@ -3424,9 +3434,11 @@ https://ares.disfrutaenlared.com:1936/megatv/megatv/playlist.m3u8
 https://183.giatvcdn.com/ssh101/ssh101/radiotvmega26/playlist.m3u8
 #EXTINF:-1 tvg-id="RadioUniversitariaSanAndres.bo@SD" tvg-logo="https://tvu.umsa.bo/documents/780216/0/LogoRUSA+%283%29.jpg" group-title="Bolivia Regional",Radio Universitaria San Andres (720p)
 https://edge.enhdtv.com/8054/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/6lVrFvb.png" group-title="Paraguay" vybra-backup="http://45.170.130.224:8000/play/a04k/index.m3u8?hls",Tigo Sports (Paraguay)
+http://45.170.130.224:8000/play/a04i/index.m3u8
 #EXTINF:-1 tvg-id="Telefuturo.py@SD" tvg-logo="https://i.imgur.com/6lVrFvb.png" group-title="Paraguay",Telefuturo (Paraguay) (1080p)
 http://158.172.217.18:8000/play/a0ns/index.m3u8
-#EXTINF:-1 tvg-id="ParaguayTV.py@SD" tvg-logo="https://i.imgur.com/TWnTZ3c.png" group-title="Paraguay",Paraguay TV (1080p)
+#EXTINF:-1 tvg-id="ParaguayTV.py@SD" tvg-logo="https://i.imgur.com/TWnTZ3c.png" group-title="Paraguay" vybra-backup="http://45.170.130.224:8000/play/a02r/index.m3u8",Paraguay TV (1080p)
 https://stream.paraguaytv.gov.py/memfs/bbe36fed-9b49-4d1d-adaa-4bd6d1b2e386.m3u8
 #EXTINF:-1 tvg-id="NPY.py@SD" tvg-logo="https://i.imgur.com/pUEkaiW.png" http-referrer="https://www.npy.com.py/" group-title="Paraguay",NPY (1080p)
 #EXTVLCOPT:http-referrer=https://www.npy.com.py/
