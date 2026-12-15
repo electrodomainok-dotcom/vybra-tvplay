@@ -762,7 +762,7 @@ https://radiosargentina.com.ar/php/artvDI.php?id=ARSTALCOR____5_CANAL5DELP
 https://stmv4.voxtvhd.com.br/canal5pueblo/canal5pueblo/playlist.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VI---5PT.png" group-title="Argentina Regional",Canal 5 Paralelo 46
 https://radiosargentina.com.ar/php/artvDI.php?id=ARSCPICO_____5CCANAL5PARA
-#EXTINF:-1 tvg-id="Canal5PicoTruncado.ar" tvg-logo="https://lh3.googleusercontent.com/-nLhzzPBenzQ/YGpG1G6WqiI/AAAAAAABBNI/4EDWxIC8dxIgRXapYx9PIZvSEbPFfbODACK8BGAsYHg/s512/2021-04-04.jpg" group-title="Argentina Regional",Canal 5 Pico Truncado (540p)
+#EXTINF:-1 tvg-id="Canal5PicoTruncado.ar" tvg-logo="https://i.imgur.com/VwUiSVF.png" group-title="Argentina Regional",Canal 5 Pico Truncado (540p)
 https://stream.arcast.com.ar/canal5picotruncado/canal5picotruncado/playlist.m3u8
 #EXTINF:-1 tvg-id="Canal5SantaFe.ar@SD" tvg-logo="https://i.imgur.com/WX0esjQ.png" group-title="Argentina Regional",Canal 5 Santa Fe (240p)
 https://stream.arcast.com.ar/c5sf/c5sf/playlist.m3u8
@@ -956,7 +956,7 @@ https://stream.radiosmundiales.com/hls/sanluismas/sanluismas.m3u8
 https://canalsantaferts.argtelemax.workers.dev
 #EXTINF:-1 tvg-logo="https://radiosargentina.com.ar/png/VISOMOLP.png" group-title="Argentina Regional",Somos La Pampa
 https://radiosargentina.com.ar/php/artvDI.php?id=ARLPSANTA_____CSOMOSLAPAM
-#EXTINF:-1 tvg-id="SomosLaPampa.ar" tvg-logo="https://i2.paste.pics/91920f8c1ac64beaaf70f7fbc09982c8.png" group-title="Argentina Regional",Somos La Pampa (1080p)
+#EXTINF:-1 tvg-id="SomosLaPampa.ar" tvg-logo="https://i.imgur.com/BUNvyTY.png" group-title="Argentina Regional",Somos La Pampa (1080p)
 https://stream.arcast.com.ar/somosnoticias/somosnoticias/playlist.m3u8
 #EXTINF:-1 tvg-id="SomosLaPampa.ar@SD" tvg-logo="https://cdn.m3u.cl/logo/1072_Somos_La_Pampa.png" group-title="Argentina Regional",Somos La Pampa
 https://stream.arcast.com.ar/somosnoticias/somosnoticias/playlist.m3u8?PlaylistM3UCL
@@ -976,27 +976,27 @@ https://vivo.solumedia.com:19360/trutv/trutv.m3u8
 https://micanal.ovh/livestreams/515.AUTOOAAZ721F.m3u8
 #EXTINF:-1 tvg-id="TDP.TV" tvg-logo="https://graph.facebook.com/teledeporteRTVE/picture?width=200&height=200" tvg-name="Teledeporte" group-title="España",Teledeporte GEO
 https://rtvelivestream.rtve.es/rtvesec/tdp/tdp_main.m3u8
-#EXTINF:-1 tvg-id="TDP.TV" tvg-logo="https://graph.facebook.com/teledeporteRTVE/picture?width=200&height=200" tvg-name="Teledeporte" group-title="España",Teledeporte
+#EXTINF:-1 tvg-id="TDP.TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/TDP_2026.svg/960px-TDP_2026.svg.png" tvg-name="Teledeporte" group-title="España",Teledeporte
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=15601&avod=1&coppa=0&td=6&is_lat=[LMT]&dnt=[DNS]&us_privacy=[US_PRIVACY]&did=[DEVICE_ID]&ip=[IP]&ua=[UA]&ifa_type=[IFA_TYPE]&app_bundle=[APP_BUNDLE]
-#EXTINF:-1 tvg-id="La1.TV" tvg-logo="https://graph.facebook.com/la1detve/picture?width=200&height=200" tvg-name="La 1" group-title="España",La 1
+#EXTINF:-1 tvg-id="La1.TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/La_1_UHD_Logo_2026.svg/960px-La_1_UHD_Logo_2026.svg.png" tvg-name="La 1" group-title="España",La 1
 https://rtvelivestream.rtve.es/rtvesec/la1/la1_main_dvr.m3u8
-#EXTINF:-1 tvg-id="La1.TV" tvg-logo="https://graph.facebook.com/la1detve/picture?width=200&height=200" tvg-name="La 1" group-title="España",La 1
+#EXTINF:-1 tvg-id="La1.TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/La_1_UHD_Logo_2026.svg/960px-La_1_UHD_Logo_2026.svg.png" tvg-name="La 1" group-title="España",La 1
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=15619&avod=1&coppa=0&td=6&is_lat=[LMT]&dnt=[DNS]&us_privacy=[US_PRIVACY]&did=[DEVICE_ID]&ip=[IP]&ua=[UA]&ifa_type=[IFA_TYPE]&app_bundle=[APP_BUNDLE]
-#EXTINF:-1 tvg-id="La1_CAN.TV" tvg-logo="https://graph.facebook.com/la1detve/picture?width=200&height=200" tvg-name="La 1 Canarias" group-title="España",La 1 Canarias
+#EXTINF:-1 tvg-id="La1_CAN.TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/La_1_2026.svg/500px-La_1_2026.svg.png" tvg-name="La 1 Canarias" group-title="España",La 1 Canarias
 https://rtvelivestream.rtve.es/rtvesec/can/la1_can_main_dvr.m3u8
 #EXTINF:-1 tvg-id="La1Canarias.es@SD" tvg-logo="https://i.ibb.co/MxJNPHsn/La-1.png" group-title="España",La 1 Canarias (720p) [Geo-blocked]
 https://rtvelivestream.rtve.es/rtvesec/can/la1_can_main.m3u8
-#EXTINF:-1 tvg-id="La1_CAT.TV" tvg-logo="https://graph.facebook.com/la1detve/picture?width=200&height=200" tvg-name="La 1 Catalunya" group-title="España",La 1 Catalunya
+#EXTINF:-1 tvg-id="La1_CAT.TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/La_1_2026.svg/500px-La_1_2026.svg.png" tvg-name="La 1 Catalunya" group-title="España",La 1 Catalunya
 https://rtvelivestream.rtve.es/rtvesec/cat/la1_cat_main_dvr.m3u8
 #EXTINF:-1 tvg-id="La1Catalunya.es@SD" tvg-logo="https://i.ibb.co/MxJNPHsn/La-1.png" group-title="España",La 1 Catalunya (720p) [Geo-blocked]
 https://rtvelivestream.rtve.es/rtvesec/cat/la1_cat_main.m3u8
-#EXTINF:-1 tvg-id="La2.TV" tvg-logo="https://graph.facebook.com/la2detve/picture?width=200&height=200" tvg-name="La 2" group-title="España",La 2
+#EXTINF:-1 tvg-id="La2.TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/La_2_2026.svg/500px-La_2_2026.svg.png" tvg-name="La 2" group-title="España",La 2
 https://rtvelivestream.rtve.es/rtvesec/la2/la2_main_dvr.m3u8
-#EXTINF:-1 tvg-id="La2.TV" tvg-logo="https://graph.facebook.com/la2detve/picture?width=200&height=200" tvg-name="La 2" group-title="España",La 2
+#EXTINF:-1 tvg-id="La2.TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/La_2_2026.svg/500px-La_2_2026.svg.png" tvg-name="La 2" group-title="España",La 2
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=15618
 #EXTINF:-1 tvg-id="La2.es@SD" tvg-logo="https://i.ibb.co/rfsr9PSh/La-2.png" group-title="España",La 2 (720p)
 https://rtvelivestream.rtve.es/rtvesec/la2/la2_main.m3u8
-#EXTINF:-1 tvg-id="La2_CAN.TV" tvg-logo="https://graph.facebook.com/la2detve/picture?width=200&height=200" tvg-name="La 2 Canarias" group-title="España",La 2 Canarias
+#EXTINF:-1 tvg-id="La2_CAN.TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Logo_La_2_Canarias.png/960px-Logo_La_2_Canarias.png" tvg-name="La 2 Canarias" group-title="España",La 2 Canarias
 https://rtvelivestream.rtve.es/rtvesec/can/la2_can_main_dvr.m3u8
 #EXTINF:-1 tvg-id="La2Canarias.es@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Logo_La_2_Canarias.png/960px-Logo_La_2_Canarias.png" group-title="España",La 2 Canarias (720p)
 https://ztnr.rtve.es/ztnr/5468585.m3u8
@@ -1022,7 +1022,7 @@ https://directes-tv-int-dev.3catdirectes.cat/live-content/tv3-uhd-cmaf/master.m3
 https://directes3-tv-int.3catdirectes.cat/live-content/tvi-hls/master.m3u8
 #EXTINF:-1 tvg-id="CanalSur2.es@SD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/canal-sur-2-es.png" group-title="España",Canal Sur 2 (720p)
 https://cdnlive.codev8.net/rtvalive/smil:channel22.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="CanalSurA.TV" tvg-logo="https://graph.facebook.com/canalsurradioytv/picture?width=200&height=200" tvg-name="Canal Sur 2 Accesible" group-title="España",Canal Sur 2 Accesible
+#EXTINF:-1 tvg-id="CanalSurA.TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Canal_Sur_2_-_2017_logo.png/500px-Canal_Sur_2_-_2017_logo.png" tvg-name="Canal Sur 2 Accesible" group-title="España",Canal Sur 2 Accesible
 https://rtva-channel22.flumotion.cloud/playlist.m3u8
 #EXTINF:-1 tvg-id="CanalSurA.TV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/canal-sur-andalucia-es.png" tvg-name="Canal Sur Andalucía" group-title="España",Canal Sur Andalucía
 https://dfk2a268yviz9.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-ddiii1m6jt6of/CanalSurAndaluciaES.m3u8
@@ -1042,7 +1042,7 @@ https://ztnr.rtve.es/ztnr/6108720.m3u8
 https://ztnr.rtve.es/ztnr/6712432.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/tdp-es.png" tvg-name="+tdp" group-title="España",+tdp
 https://ztnr.rtve.es/ztnr/6712411.m3u8
-#EXTINF:-1 tvg-id="101Antequera.TV" tvg-logo="https://graph.facebook.com/101tvAntequera/picture?width=200&height=200" tvg-name="101TV Antequera" group-title="España",101TV Antequera
+#EXTINF:-1 tvg-id="101Antequera.TV" tvg-logo="https://i.imgur.com/GzI3RC4.png" tvg-name="101TV Antequera" group-title="España",101TV Antequera
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36 CrKey/1.44.191160
 #EXTVLCOPT:http-referrer=https://player.instantvideocloud.net/
 https://liveingesta318.cdnmedia.tv/101weblive/smil:antequera.smil/playlist.m3u8
@@ -1054,7 +1054,7 @@ https://liveingesta318.cdnmedia.tv/101weblive/smil:BENALMADENA.smil/playlist.m3u
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36 CrKey/1.44.191160
 #EXTVLCOPT:http-referrer=https://player.instantvideocloud.net/
 https://liveingesta318.cdnmedia.tv/101weblive/smil:granada.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="101Malaga.TV" tvg-logo="https://graph.facebook.com/101tvmalaga/picture?width=200&height=200" tvg-name="101TV Málaga" group-title="España",101TV Málaga
+#EXTINF:-1 tvg-id="101Malaga.TV" tvg-logo="https://i.imgur.com/GzI3RC4.png" tvg-name="101TV Málaga" group-title="España",101TV Málaga
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36 CrKey/1.44.191160
 #EXTVLCOPT:http-referrer=https://player.instantvideocloud.net/
 https://liveingesta318.cdnmedia.tv/101televisionlive/smil:malagaott.smil/playlist.m3u8?DVR
@@ -1066,7 +1066,7 @@ https://liveingesta318.cdnmedia.tv/101televisionlive/smil:malagaott.smil/playlis
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36 CrKey/1.44.191160
 #EXTVLCOPT:http-referrer=https://player.instantvideocloud.net/
 https://liveingesta318.cdnmedia.tv/101weblive/smil:CofradeMalaga.smil/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://graph.facebook.com/101TVSevilla/picture?width=200&height=200" tvg-name="101TV Sevilla" group-title="España",101TV Sevilla
+#EXTINF:-1 tvg-logo="https://i.imgur.com/GzI3RC4.png" tvg-name="101TV Sevilla" group-title="España",101TV Sevilla
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36 CrKey/1.44.191160
 #EXTVLCOPT:http-referrer=https://player.instantvideocloud.net/
 https://liveingesta360.cdnmedia.tv/101televisionlive/smil:sevillaott.smil/playlist.m3u8
@@ -1081,7 +1081,7 @@ https://liveingesta318.cdnmedia.tv/101weblive/smil:CofradeSevilla.smil/playlist.
 #EXTINF:-1 tvg-id="12tv.es@SD" tvg-logo="https://i.imgur.com/VSTgXsh.png" http-referrer="https://www.12tv.es/" group-title="España",12tv (1080p)
 #EXTVLCOPT:http-referrer=https://www.12tv.es/
 https://cloud.streamingconnect.tv/hls/12tv/12tv2.m3u8
-#EXTINF:-1 tvg-logo="https://graph.facebook.com/12tv.es/picture?width=200&height=200" tvg-name="12TV Alicante" group-title="España",12TV Alicante
+#EXTINF:-1 tvg-logo="https://i.imgur.com/VSTgXsh.png" tvg-name="12TV Alicante" group-title="España",12TV Alicante
 https://stream-us-east-1.getpublica.com/playlist.m3u8?cb=[CACHEBUSTER]&network_id=16126&live=1&avod=0&hls_marker=1&position=preroll&pod_duration=120&app_bundle=com.streamingconnect.viva&ssai_enabled=1&content_channel=12tv&app_domain=mirametv.live&app_category=linear_tv&content_cat=IAB1&content_genre=tv_broadcaster&content_network=streamingconnect&content_rating=TV-G&us_privacy=[US_PRIVACY]&gdpr=[GDPR]&ifa_type=[IFA_TYPE]&min_ad_duration=6&max_ad_duration=120&content_id=mirametv_live
 #EXTINF:-1 tvg-id="24Horas.TV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/24h-es.png" tvg-name="24h" group-title="España",24h
 https://ztnr.rtve.es/ztnr/1694255.m3u8
@@ -1101,13 +1101,13 @@ https://rtvelivestream.rtve.es/rtvesec/cat/24h_cat_main_dvr.m3u8
 https://streaming.28kanala.eus/hls/z.m3u8
 #EXTINF:-1 tvg-logo="https://graph.facebook.com/33Television/picture?width=200&height=200" tvg-name="33TV" group-title="España",33TV
 https://video.latinostv.es/hls/live/33tv.m3u8
-#EXTINF:-1 tvg-logo="https://graph.facebook.com/3CatInfoElTemps/picture?width=200&height=200" tvg-name="3Cat Càmeres del temps" group-title="España",3Cat Càmeres del temps
+#EXTINF:-1 tvg-logo="https://i.imgur.com/zXy2kbe.png" tvg-name="3Cat Càmeres del temps" group-title="España",3Cat Càmeres del temps
 https://directes-tv-int.3catdirectes.cat/live-content/beauties-hls/master.m3u8
 #EXTINF:-1 tvg-logo="https://graph.facebook.com/som3Cat/picture?width=200&height=200" tvg-name="3Cat Doraemon" group-title="España",3Cat Doraemon
 https://fast-tailor.3catdirectes.cat/v1/channel/doraemon/hls.m3u8
 #EXTINF:-1 tvg-logo="https://graph.facebook.com/som3Cat/picture?width=200&height=200" tvg-name="3Cat Joc de Cartes" group-title="España",3Cat Joc de Cartes
 https://fast-tailor.3catdirectes.cat/v1/channel/joc-de-cartes/hls.m3u8
-#EXTINF:-1 tvg-logo="https://graph.facebook.com/som3Cat/picture?width=200&height=200" tvg-name="3Cat Plats bruts" group-title="España",3Cat Plats bruts
+#EXTINF:-1 tvg-logo="https://i.imgur.com/49ZENis.png" tvg-name="3Cat Plats bruts" group-title="España",3Cat Plats bruts
 https://fast-tailor.3catdirectes.cat/v1/channel/ccma-channel2/hls.m3u8
 #EXTINF:-1 tvg-logo="https://graph.facebook.com/som3Cat/picture?width=200&height=200" tvg-name="3Cat Vinagreta" group-title="España",3Cat Vinagreta
 https://fast-tailor.3catdirectes.cat/v1/channel/vinagreta/hls.m3u8
@@ -1163,11 +1163,11 @@ https://rtvelivestream.rtve.es/eventual/gofast/playm26_main.m3u8
 https://live-hls-web-aje-gcp.thehlive.com/AJE/index.m3u8
 #EXTINF:-1 tvg-id="AlJQ.TV" tvg-logo="https://graph.facebook.com/aljazeera/picture?width=200&height=200" tvg-name="Al Jazeera Catar" group-title="España",Al Jazeera Catar AR
 https://live-hls-web-aja.getaj.net/AJA/index.m3u8
-#EXTINF:-1 tvg-logo="https://graph.facebook.com/AlcarriaTV/picture?width=200&height=200" tvg-name="Alcarria TV" group-title="España",Alcarria TV
+#EXTINF:-1 tvg-logo="https://i.imgur.com/pzJAYan.png" tvg-name="Alcarria TV" group-title="España",Alcarria TV
 https://cls.alcarria.tv/live/alcarriatv-livestream.m3u8
-#EXTINF:-1 tvg-logo="https://graph.facebook.com/AlcarriaTV/picture?width=200&height=200" tvg-name="Alcarria TV" group-title="España",Alcarria TV
+#EXTINF:-1 tvg-logo="https://i.imgur.com/pzJAYan.png" tvg-name="Alcarria TV" group-title="España",Alcarria TV
 http://217.182.77.27/live/alcarriatv-livestream.m3u8
-#EXTINF:-1 tvg-id="Almería_24h.TV" tvg-logo="https://graph.facebook.com/107654981928274/picture?width=200&height=200" tvg-name="Almería 24h TV" group-title="España",Almería 24h TV
+#EXTINF:-1 tvg-id="Almería_24h.TV" tvg-logo="https://i.imgur.com/GFjWtrV.png" tvg-name="Almería 24h TV" group-title="España",Almería 24h TV
 https://broadcast1.radioponiente.org/almeria24h_aac/index.m3u8
 #EXTINF:-1 tvg-logo="https://graph.facebook.com/AlmerTV/picture?width=200&height=200" tvg-name="Almería TV" group-title="España",Almería TV
 https://broadcast1.radioponiente.org/atv/index.m3u8
@@ -1216,23 +1216,23 @@ https://cloudvideo.servers10.com:8081/8004/index.m3u8
 https://canalcoin.garjim.es/hls/directo.m3u8
 #EXTINF:-1 tvg-id="CanalDiocesano.es@SD" tvg-logo="https://i.imgur.com/uWhVKL3.png" group-title="España",Canal Diocesano (576p)
 https://nlb2-live.emitstream.com/hls/5i3pxfuz4az356yu22ij/master.m3u8
-#EXTINF:-1 tvg-logo="https://graph.facebook.com/donanacomunica/picture?width=200&height=200" tvg-name="Canal Doñana" group-title="España",Canal Doñana
+#EXTINF:-1 tvg-logo="https://i.imgur.com/0WrKIxm.png" tvg-name="Canal Doñana" group-title="España",Canal Doñana
 https://secure5.todostreaming.es/live/division-alm.m3u8
 #EXTINF:-1 tvg-id="Extremadura.TV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/canal-extremadura-es.png" tvg-name="Canal Extremadura" group-title="España",Canal Extremadura
 https://d2ymuyhevki1a1.cloudfront.net/wct-ddd2992e-86fc-4611-a491-7f392259e9ba/continuous/9be76611-d2cd-474d-bf19-ef702ba31b02/index.m3u8
 #EXTINF:-1 tvg-id="CanalMalaga.TV" tvg-logo="https://graph.facebook.com/CanalMalagaRTVMunicipal/picture?width=200&height=200" tvg-name="Canal Málaga" group-title="España",Canal Málaga
 https://canalmalaga-tv-live.flumotion.com/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://graph.facebook.com/CongresodelosDiputados/picture?width=200&height=200" tvg-name="Canal Parlamento" group-title="España",Canal Parlamento
+#EXTINF:-1 tvg-logo="https://i.imgur.com/BUO0wH6.png" tvg-name="Canal Parlamento" group-title="España",Canal Parlamento
 https://congresodirecto.akamaized.net/hls/live/2037973/canalparlamento/master.m3u8
 #EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/6SgTMpyVCJlMGBcip6gvloYy2u-BP4vY-H2paJ2zO471owJq_YcgPhUUB0tBaKIKlNUKzeRf=s200" tvg-name="Canal San Roque" group-title="España",Canal San Roque
 https://cdnlivevlc.codev8.net/aytosanroquelive/smil:channel1.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="CanalSierradeCadiz.es@SD" tvg-logo="https://i.imgur.com/94rn7pb.png" group-title="España",Canal Sierra de Cadiz (1080p) [Not 24/7]
 https://s.emisoras.tv:8081/sierradecadiz/index.m3u8
-#EXTINF:-1 tvg-id="Xarxa_Canal_Taronja_Anoia.TV" tvg-logo="https://graph.facebook.com/canaltaronjaanoia/picture?width=200&height=200" tvg-name="Canal Taronja Anoia" group-title="España",Canal Taronja Anoia
+#EXTINF:-1 tvg-id="Xarxa_Canal_Taronja_Anoia.TV" tvg-logo="https://i.imgur.com/RP8VcqZ.png" tvg-name="Canal Taronja Anoia" group-title="España",Canal Taronja Anoia
 https://ingest1-video.streaming-pro.com/canaltaronja/anoia/playlist.m3u8
 #EXTINF:-1 tvg-id="Xarxa_Canal_Taronja_Central.TV" tvg-logo="https://graph.facebook.com/taronja.cat/picture?width=200&height=200" tvg-name="Canal Taronja Central" group-title="España",Canal Taronja Central
 https://ingest1-video.streaming-pro.com/canaltaronja/central/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://graph.facebook.com/TaronjaTV/picture?width=200&height=200" tvg-name="Canal Taronja Osona i Moianès" group-title="España",Canal Taronja Osona i Moianès
+#EXTINF:-1 tvg-logo="https://i.imgur.com/RP8VcqZ.png" tvg-name="Canal Taronja Osona i Moianès" group-title="España",Canal Taronja Osona i Moianès
 https://ingest1-video.streaming-pro.com/canaltaronja/osona/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://graph.facebook.com/radiocartaya/picture?width=200&height=200" tvg-name="Cartaya TV" group-title="España",Cartaya TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36 CrKey/1.44.191160
@@ -1280,13 +1280,13 @@ https://cdn.teveo.cu/live/video/A36pWmuWvZBQskuZ/ngrp:gppfydfzpSUn9Udy.stream/pl
 https://ztnr.rtve.es/ztnr/6909843.m3u8
 #EXTINF:-1 tvg-id="RTVE_Cuentame.TV" tvg-logo="https://graph.facebook.com/rtveplay/picture?width=200&height=200" tvg-name="Cuéntame (RTVE)" group-title="España",Cuéntame (RTVE)
 https://rtvelivestream.rtve.es/eventual/gofast/playm7_main.m3u8
-#EXTINF:-1 tvg-id="Dejate.TV" tvg-logo="https://graph.facebook.com/DejateDeHistoriasTV/picture?width=200&height=200" tvg-name="Déjate de Historias TV" group-title="España",Déjate de Historias TV
+#EXTINF:-1 tvg-id="Dejate.TV" tvg-logo="https://i.imgur.com/Vortgm7.png" tvg-name="Déjate de Historias TV" group-title="España",Déjate de Historias TV
 https://limited44.todostreaming.es/live/dejatedeh-livestream.m3u8
-#EXTINF:-1 tvg-id="DiezTV_LasVillas.TV" tvg-logo="https://graph.facebook.com/dieztv/picture?width=200&height=200" tvg-name="Diez TV Las Villas" group-title="España",Diez TV Las Villas
+#EXTINF:-1 tvg-id="DiezTV_LasVillas.TV" tvg-logo="https://i.imgur.com/QTA40lP.png" tvg-name="Diez TV Las Villas" group-title="España",Diez TV Las Villas
 https://streaming.cloud.innovasur.es/mmj2/index.m3u8
-#EXTINF:-1 tvg-id="DiezTV_Ubeda.TV" tvg-logo="https://graph.facebook.com/dieztv/picture?width=200&height=200" tvg-name="Diez TV Úbeda" group-title="España",Diez TV Úbeda
+#EXTINF:-1 tvg-id="DiezTV_Ubeda.TV" tvg-logo="https://i.imgur.com/o2a7s4W.png" tvg-name="Diez TV Úbeda" group-title="España",Diez TV Úbeda
 https://streaming.cloud.innovasur.es/mmj/index.m3u8
-#EXTINF:-1 tvg-id="Distrito.TV" tvg-logo="https://graph.facebook.com/2004860103163343/picture?width=200&height=200" tvg-name="Distrito TV" group-title="España",Distrito TV
+#EXTINF:-1 tvg-id="Distrito.TV" tvg-logo="https://i.imgur.com/AqGIoIt.png" tvg-name="Distrito TV" group-title="España",Distrito TV
 https://live.emitstream.com/hls/3mn7wpcv7hbmxmdzaxap/master.m3u8
 #EXTINF:-1 tvg-id="DistritoTV.es@SD" tvg-logo="https://i.imgur.com/AqGIoIt.png" group-title="España",Distrito TV (1080p)
 https://nlb2-live.emitstream.com/hls/3mn7wpcv7hbmxmdzaxap/master.m3u8
@@ -1313,9 +1313,9 @@ https://d2epgk1fomaa1g.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68
 https://streaming-1.eltorotv.com/lb0/eltorotv-streaming-web/index.m3u8
 #EXTINF:-1 tvg-id="ElToroTV.TV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/el-toro-tv-es.png" tvg-name="El Toro TV" group-title="España",El Toro TV
 https://edge-nodo-002.streaming.hitcloser.net/eltorotv-streaming-web/index.m3u8
-#EXTINF:-1 tvg-id="Elche7.TV" tvg-logo="https://graph.facebook.com/Elche7HD/picture?width=200&height=200" tvg-name="Elche 7 TV" group-title="España",Elche 7 TV
+#EXTINF:-1 tvg-id="Elche7.TV" tvg-logo="https://i.imgur.com/tjI0dLx.png" tvg-name="Elche 7 TV" group-title="España",Elche 7 TV
 https://elche7tv.gestec-video.com/hls/canal2.m3u8
-#EXTINF:-1 tvg-id="Xarxa_EmpordaTV.TV" tvg-logo="https://graph.facebook.com/empordatv/picture?width=200&height=200" tvg-name="Empordà TV" group-title="España",Empordà TV
+#EXTINF:-1 tvg-id="Xarxa_EmpordaTV.TV" tvg-logo="https://i.imgur.com/jc0lUbX.png" tvg-name="Empordà TV" group-title="España",Empordà TV
 https://video3.lhdserver.es/empordatv2/live.m3u8
 #EXTINF:-1 tvg-id="EnergeekFan.TV" tvg-logo="https://cdn.energeek.cl/logos/EG-Fan-2025_pfp.png" tvg-name="EnerGeek Fan" group-title="España",EnerGeek Fan HD
 https://cl-2.backend.energeek.cl/bkp/egfanweb/index.m3u8?token=TDTCh4nnelsES
@@ -1334,11 +1334,11 @@ https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=16818&live=1&av
 #EXTINF:-1 tvg-id="EsTuTele.es@SD" tvg-logo="https://i.imgur.com/bsAbcmC.png" http-referrer="https://player.streamingconnect.com/" group-title="España",EsTuTele (720p)
 #EXTVLCOPT:http-referrer=https://player.streamingconnect.com/
 https://cloud.streamingconnect.tv/hls/estutele/estutele.m3u8
-#EXTINF:-1 tvg-id="ETB1.TV" tvg-logo="https://graph.facebook.com/eitb/picture?width=200&height=200" tvg-name="ETB 1" group-title="España",ETB 1
+#EXTINF:-1 tvg-id="ETB1.TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/ETB1_2022_logo.svg/960px-ETB1_2022_logo.svg.png" tvg-name="ETB 1" group-title="España",ETB 1
 https://cdn1.etbon.eus/etb1/index.m3u8
 #EXTINF:-1 tvg-id="ETB1ON.TV" tvg-logo="https://play-lh.googleusercontent.com/GUW-ipQpsCCLhoJwWarfUDYO_vr3-5rpxhfipNSHAAvlaaWdfBwdUtVVUzs3PPyQzrSBVepKSqPzNAwDHvljII0=w200" tvg-name="ETB 1 On" group-title="España",ETB 1 On
 https://cdn1.etbon.eus/etb1on/index.m3u8
-#EXTINF:-1 tvg-id="ETB2.TV" tvg-logo="https://graph.facebook.com/eitb/picture?width=200&height=200" tvg-name="ETB 2" group-title="España",ETB 2
+#EXTINF:-1 tvg-id="ETB2.TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/ETB2_2022_logo.svg/960px-ETB2_2022_logo.svg.png" tvg-name="ETB 2" group-title="España",ETB 2
 https://cdn1.etbon.eus/etb2/index.m3u8
 #EXTINF:-1 tvg-id="ETB2ON.TV" tvg-logo="https://play-lh.googleusercontent.com/GUW-ipQpsCCLhoJwWarfUDYO_vr3-5rpxhfipNSHAAvlaaWdfBwdUtVVUzs3PPyQzrSBVepKSqPzNAwDHvljII0=w200" tvg-name="ETB 2 On" group-title="España",ETB 2 On
 https://cdn1.etbon.eus/etb2on/index.m3u8
@@ -1351,13 +1351,13 @@ https://multimedia.eitb.eus/live-content/oka2hd-hls/master.m3u8
 #EXTINF:-1 tvg-id="ETBD.TV" tvg-logo="https://graph.facebook.com/deportes.eitb.kirolak/picture?width=200&height=200" tvg-name="ETB Deportes (Kirolak 360)" group-title="España",ETB Deportes (Kirolak 360)
 #EXTVLCOPT:http-referrer=https://kirolakeitb.eus/es/kirolak-360/en-directo/
 https://multimedia.eitb.eus/live-content/oka3hd-hls/master.m3u8
-#EXTINF:-1 tvg-id="ETBON_Oca1.TV" tvg-logo="https://graph.facebook.com/eitb/picture?width=200&height=200" tvg-name="ETB Eventos 1" group-title="España",ETB Eventos 1
+#EXTINF:-1 tvg-id="ETBON_Oca1.TV" tvg-logo="https://i.imgur.com/bVUEmx9.png" tvg-name="ETB Eventos 1" group-title="España",ETB Eventos 1
 https://cdn1.etbon.eus/oc1/index.m3u8
 #EXTINF:-1 tvg-name="ETB1" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/etb1-es.png" tvg-id="ETB1.es" tvg-chno="10" tvg-country="ES" group-title="España",ETB1
 https://multimedia.eitb.eus/live-content/etb1hd-hls/master.m3u8
 #EXTINF:-1 tvg-name="ETB2" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/etb2-es.png" tvg-id="ETB2.es" tvg-chno="11" tvg-country="ES" group-title="España",ETB2
 https://multimedia.eitb.eus/live-content/etb2hd-hls/master.m3u8
-#EXTINF:-1 tvg-id="Xarxa_ETV.TV" tvg-logo="https://graph.facebook.com/etv.llobregat/picture?width=200&height=200" tvg-name="etv" group-title="España",etv
+#EXTINF:-1 tvg-id="Xarxa_ETV.TV" tvg-logo="https://i.imgur.com/Waf1SOq.png" tvg-name="etv" group-title="España",etv
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36 CrKey/1.44.191160
 #EXTVLCOPT:http-referrer=https://player.instantvideocloud.net/
 https://liveingesta318.cdnmedia.tv/tvetvlive/smil:rtmp01.smil/playlist.m3u8?DVR
@@ -1374,7 +1374,7 @@ https://cdn3.wowza.com/1/SmVrQmZCUXZhVDgz/b3J3MFJv/hls/live/playlist.m3u8
 https://1211313014.rsc.cdn77.org/1211313014/index.m3u8
 #EXTINF:-1 tvg-id="EWTN.TV" tvg-logo="https://graph.facebook.com/ewtnespanol/picture?width=200&height=200" tvg-name="EWTN USA" group-title="España",EWTN USA EN
 https://cdn3.wowza.com/1/YW5wSWZiRGd2eFlU/bGV0aVBq/hls/live/playlist.m3u8
-#EXTINF:-1 tvg-id="FuengirolaTV.TV" tvg-logo="https://graph.facebook.com/fuengirolatvoficial/picture?width=200&height=200" tvg-name="Fuengirola TV" group-title="España",Fuengirola TV
+#EXTINF:-1 tvg-id="FuengirolaTV.TV" tvg-logo="https://i.ibb.co/D9LGcNf/Patalla-streaming.png" tvg-name="Fuengirola TV" group-title="España",Fuengirola TV
 https://streaming004.gestec-video.com/hls/FTV.m3u8
 #EXTINF:-1 tvg-logo="https://yt3.ggpht.com/qj92f7GsPI7R-YCYzsFj5mDoSCduHSgh8lwCWHFXbHAx6rNmLsB78RZlmfiqbjYzQdNh1Fj9sQ=s200" tvg-name="Fuerteventura TV" group-title="España",Fuerteventura TV
 https://live.lancelot.tv/directo/fuerteventura.television/index.m3u8
@@ -1384,7 +1384,7 @@ https://5c0956165db0b.streamlock.net/ftv/directo/.m3u8
 http://200.59.191.177:8000/play/a0p7/index.m3u8
 #EXTINF:-1 tvg-id="GaliciaTVEuropa.es@SD" tvg-logo="https://i.imgur.com/dvkzH8n.png" group-title="España",Galicia TV Europa (720p)
 https://crtvg-europa.flumotion.cloud/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://graph.facebook.com/goiena.eus/picture?width=200&height=200" tvg-name="Goiena Eus" group-title="España",Goiena Eus
+#EXTINF:-1 tvg-logo="https://i.imgur.com/eaLIJzK.png" tvg-name="Goiena Eus" group-title="España",Goiena Eus
 https://zuzenean.goienamedia.eus/goiena-telebista.m3u8
 #EXTINF:-1 tvg-logo="https://graph.facebook.com/GoierriIrratiTelebista/picture?width=200&height=200" tvg-name="Goierri Irrati TV" group-title="España",Goierri Irrati TV
 https://streaming.gitb.eus/hls/z.m3u8
@@ -1404,11 +1404,11 @@ https://d1k3vzh2ivy22k.cloudfront.net/Historia1080.m3u8
 https://jmp2.uk/plu-67517f923a61d40008c451f0.m3u8
 #EXTINF:-1 tvg-id="Horse.TV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/horse-tv-es.png" tvg-name="Horse TV" group-title="España",Horse TV
 https://squirrel.cdn.plenitas.pro/hprse-es/hls/master.m3u8
-#EXTINF:-1 tvg-id="Imas.TV" tvg-logo="https://graph.facebook.com/television.imas/picture?width=200&height=200" tvg-name="Imás TV" group-title="España",Imás TV
+#EXTINF:-1 tvg-id="Imas.TV" tvg-logo="https://i.imgur.com/a9hgTmM.png" tvg-name="Imás TV" group-title="España",Imás TV
 https://secure3.todostreaming.es/live/imastv-livestream.m3u8
 #EXTINF:-1 tvg-logo="https://graph.facebook.com/CanalExtremadura/picture?width=200&height=200" tvg-name="Infantil (Canal Extremadura)" group-title="España",Infantil (Canal Extremadura)
 https://cdn-canalextremadura.watchity.net/fast2/master.m3u8
-#EXTINF:-1 tvg-id="InterAlmeria.TV" tvg-logo="https://graph.facebook.com/Interalmeriatv/picture?width=200&height=200" tvg-name="Interalmería TV" group-title="España",Interalmería TV
+#EXTINF:-1 tvg-id="InterAlmeria.TV" tvg-logo="https://i.imgur.com/ulSkAjZ.png" tvg-name="Interalmería TV" group-title="España",Interalmería TV
 https://interalmeria.tv/directo/live.m3u8
 #EXTINF:-1 tvg-logo="https://graph.facebook.com/Intercomarcal.Television/picture?width=200&height=200" tvg-name="Intercomarcal TV" group-title="España",Intercomarcal TV
 https://streamingtvi.gestec-video.com/hls/tvixa.m3u8
@@ -1478,7 +1478,7 @@ https://squirrel.cdn.plenitas.pro/nautical-es/hls/master.m3u8
 https://negociostv-negociostv-samsunges.amagi.tv/hls/amagi_hls_data_negociost-negociostv-samsunges/CDN/playlist.m3u8
 #EXTINF:-1 tvg-id="NegociosTV.es@SD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/negocios-es.png" group-title="España",Negocios TV (1080p)
 https://streaming013.gestec-video.com/hls/negociostv.m3u8
-#EXTINF:-1 tvg-logo="https://graph.facebook.com/aljoamyvisual/picture?width=200&height=200" tvg-name="NORTEvisión" group-title="España",NORTEvisión
+#EXTINF:-1 tvg-logo="https://i.imgur.com/C5SYw7B.png" tvg-name="NORTEvisión" group-title="España",NORTEvisión
 http://amaru.dyndns.org:8870/0.m3u8
 #EXTINF:-1 tvg-id="Nortevision.es@SD" tvg-logo="https://i.imgur.com/C5SYw7B.png" group-title="España",Nortevision (1080p)
 http://amaru.dyndns.org:8870/1.m3u8
@@ -1494,13 +1494,13 @@ https://ondacadiztv.es:30443/octv/24h/playlist.m3u8
 https://live.telemadrid.cross-media.es/6389769037112/eu-central-1/6416060453001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiajI5YjgyLmVncmVzcy5haGc3NmwiLCJhY2NvdW50X2lkIjoiNjQxNjA2MDQ1MzAwMSIsImVobiI6ImxpdmUudGVsZW1hZHJpZC5jcm9zcy1tZWRpYS5lcyIsImlzcyI6ImJsaXZlLXBsYXliYWNrLXNvdXJjZS1hcGkiLCJzdWIiOiJwYXRobWFwdG9rZW4iLCJhdWQiOlsiNjQxNjA2MDQ1MzAwMSJdLCJqdGkiOiI2Mzg5NzY5MDM3MTEyIn0.mSEPQICNIKBAWWzolDpDk6cERGe7k93rkqQunSc6cG4/playlist-hls.m3u8
 #EXTINF:-1 tvg-id="OndaValenciaTV.es@SD" tvg-logo="https://i.imgur.com/6HxLUQd.png" group-title="España",Onda Valencia TV (720p)
 https://cloudvideo.servers10.com:8081/8116/index.m3u8
-#EXTINF:-1 tvg-logo="https://graph.facebook.com/parlamentodeandalucia.es/picture?width=200&height=200" tvg-name="Parlamento de Andalucía" group-title="España",Parlamento de Andalucía
+#EXTINF:-1 tvg-logo="https://i.imgur.com/J6h5IQS.png" tvg-name="Parlamento de Andalucía" group-title="España",Parlamento de Andalucía
 https://stream1.parlamentodeandalucia.es/realizacion1/realizacion1/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://graph.facebook.com/parlamentodeandalucia.es/picture?width=200&height=200" tvg-name="Parlamento de Andalucía" group-title="España",Parlamento de Andalucía
+#EXTINF:-1 tvg-logo="https://i.imgur.com/J6h5IQS.png" tvg-name="Parlamento de Andalucía" group-title="España",Parlamento de Andalucía
 https://stream2.parlamentodeandalucia.es/realizacion2/realizacion2/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://graph.facebook.com/parlamentodeandalucia.es/picture?width=200&height=200" tvg-name="Parlamento de Andalucía" group-title="España",Parlamento de Andalucía
+#EXTINF:-1 tvg-logo="https://i.imgur.com/J6h5IQS.png" tvg-name="Parlamento de Andalucía" group-title="España",Parlamento de Andalucía
 https://stream2.parlamentodeandalucia.es/realizacion3/realizacion3/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://graph.facebook.com/parlamentodeandalucia.es/picture?width=200&height=200" tvg-name="Parlamento de Andalucía" group-title="España",Parlamento de Andalucía
+#EXTINF:-1 tvg-logo="https://i.imgur.com/J6h5IQS.png" tvg-name="Parlamento de Andalucía" group-title="España",Parlamento de Andalucía
 https://stream2.parlamentodeandalucia.es/realizacion4/realizacion4/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://graph.facebook.com/parlamentodegalicia/picture?width=200&height=200" tvg-name="Parlamento de Galicia" group-title="España",Parlamento de Galicia
 https://pgalicia-live.akamaized.net/hls/live/2040697/pleno/playlist.m3u8
@@ -1513,7 +1513,7 @@ https://broadcasting.parlamentodenavarra.es/live/canal3/playlist.m3u8?DVR
 #EXTINF:-1 tvg-id="PenedesTelevisio.es@SD" tvg-logo="https://i.imgur.com/mNuv3OL.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160" group-title="España",Penedes Televisio (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160
 https://liveingesta318.cdnmedia.tv/rtvvilafrancalive/smil:live.smil/playlist.m3u8?DVR=
-#EXTINF:-1 tvg-id="Xarxa_Penedes_TV.TV" tvg-logo="https://graph.facebook.com/rtvvilafranca/picture?width=200&height=200" tvg-name="Penedès TV" group-title="España",Penedès TV
+#EXTINF:-1 tvg-id="Xarxa_Penedes_TV.TV" tvg-logo="https://i.imgur.com/mNuv3OL.png" tvg-name="Penedès TV" group-title="España",Penedès TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36 CrKey/1.44.191160
 #EXTVLCOPT:http-referrer=https://player.instantvideocloud.net/
 https://liveingesta318.cdnmedia.tv/rtvvilafrancalive/smil:live.smil/playlist.m3u8?DVR
@@ -1543,7 +1543,7 @@ https://rmtv.akamaized.net/hls/live/2043154/rmtv-en-web/master.m3u8
 http://90.163.85.113:8093/stream/26/index.m3u8
 #EXTINF:-1 tvg-id="RealMadridTVEnglish.es@SD" tvg-logo="https://i.imgur.com/5pMo7dL.png" group-title="España",Real Madrid TV English
 http://88.212.15.50/live/real_madrid_tv/index.m3u8
-#EXTINF:-1 tvg-logo="https://graph.facebook.com/grup.televisio/picture?width=200&height=200" tvg-name="Ribera TV" group-title="España",Ribera TV
+#EXTINF:-1 tvg-logo="https://i.imgur.com/mPvSubP.png" tvg-name="Ribera TV" group-title="España",Ribera TV
 https://common01.todostreaming.es/live/ribera-livestream.m3u8
 #EXTINF:-1 tvg-id="RNE.TV" tvg-logo="https://graph.facebook.com/radionacionalrne/picture?width=200&height=200" tvg-name="RNE Accesible" group-title="España",RNE Accesible
 https://ztnr.rtve.es/ztnr/6688753.m3u8
@@ -1553,7 +1553,7 @@ https://rtvelivestream.rtve.es/rtvesec/rne/rne_para_todos_main.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36 CrKey/1.44.191160
 #EXTVLCOPT:http-referrer=https://player.instantvideocloud.net/
 https://liveingesta318.cdnmedia.tv/tvcardedeulive/smil:rtmp01.smil/playlist.m3u8?DVR
-#EXTINF:-1 tvg-logo="https://graph.facebook.com/rtvelvendrell/picture?width=200&height=200" tvg-name="RTV El Vendrell" group-title="España",RTV El Vendrell
+#EXTINF:-1 tvg-logo="https://i.imgur.com/x9CgczD.png" tvg-name="RTV El Vendrell" group-title="España",RTV El Vendrell
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36 CrKey/1.44.191160
 #EXTVLCOPT:http-referrer=https://player.instantvideocloud.net/
 https://liveingesta318.cdnmedia.tv/tvvendrelllive/smil:directe.smil/playlist.m3u8
@@ -1587,9 +1587,9 @@ https://senadolive.akamaized.net/hls/live/2006589/punto7/master.m3u8
 https://senadolive.akamaized.net/hls/live/2006590/punto8/master.m3u8
 #EXTINF:-1 tvg-id="SolMusica.TV" tvg-logo="https://graph.facebook.com/solmusica/picture?width=200&height=200" tvg-name="Sol Música España" group-title="España",Sol Música España
 https://d2glyu450vvghm.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-21u4g5cjglv02/sm.m3u8
-#EXTINF:-1 tvg-id="Solidaria.TV" tvg-logo="https://graph.facebook.com/solidariatv/picture?width=200&height=200" tvg-name="Solidaria TV" group-title="España",Solidaria TV
+#EXTINF:-1 tvg-id="Solidaria.TV" tvg-logo="https://i.imgur.com/Bgm2iZY.png" tvg-name="Solidaria TV" group-title="España",Solidaria TV
 https://stream.visual777.com/hls/out_2000/index.m3u8
-#EXTINF:-1 tvg-id="Solidaria.TV" tvg-logo="https://graph.facebook.com/solidariatv/picture?width=200&height=200" tvg-name="Solidaria TV" group-title="España",Solidaria TV
+#EXTINF:-1 tvg-id="Solidaria.TV" tvg-logo="https://i.imgur.com/Bgm2iZY.png" tvg-name="Solidaria TV" group-title="España",Solidaria TV
 https://stream.visual777.com/hls/out_3071/index.m3u8
 #EXTINF:-1 tvg-id="RTVE_SomosCine.TV" tvg-logo="https://graph.facebook.com/rtveplay/picture?width=200&height=200" tvg-name="Somos Cine (RTVE)" group-title="España" vybra-genero="peliculas",Somos Cine (RTVE)
 https://ztnr.rtve.es/ztnr/6909845.m3u8
@@ -1609,13 +1609,13 @@ https://rtvelivestream.rtve.es/rtvesec/int/star_main_dvr.m3u8
 https://jmp2.uk/plu-66177d18c8311c0008d077d0.m3u8
 #EXTINF:-1 tvg-id="Xarxa_TAC12.TV" tvg-logo="https://graph.facebook.com/tacdotze/picture?width=200&height=200" tvg-name="TAC 12" group-title="España",TAC 12
 https://ingest3-video.streaming-pro.com/tac12_ABR/stream/playlist.m3u8
-#EXTINF:-1 tvg-id="Taroteame.es@SD" tvg-logo="" group-title="España",Taroteame (576p)
+#EXTINF:-1 tvg-id="Taroteame.es@SD" tvg-logo="https://www.taroteame.com/wp-content/themes/taroteame/img/taroteame-logo-web.png" group-title="España",Taroteame (576p)
 https://5d2733224ac48.streamlock.net/taroteame/tarot_web/playlist.m3u8
 #EXTINF:-1 tvg-id="TEF.es@SD" tvg-logo="https://i.imgur.com/WVVIDoA.png" group-title="España",TEF
 https://tef.servertv.online:3268/live/teflive.m3u8
-#EXTINF:-1 tvg-logo="https://graph.facebook.com/Telesaforcom/picture?width=200&height=200" tvg-name="Tele Safor" group-title="España",Tele Safor
+#EXTINF:-1 tvg-logo="https://i.imgur.com/EowJfr0.png" tvg-name="Tele Safor" group-title="España",Tele Safor
 https://video.telesafor.com/hls/video.m3u8
-#EXTINF:-1 tvg-logo="https://graph.facebook.com/312994995454199/picture?width=200&height=200" tvg-name="TeleBilbao" group-title="España",TeleBilbao
+#EXTINF:-1 tvg-logo="https://i.imgur.com/x2HmBq1.png" tvg-name="TeleBilbao" group-title="España",TeleBilbao
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36 CrKey/1.44.191160
 #EXTVLCOPT:http-referrer=https://www.telebilbao.es/directo/
 https://player.telebilbao.es/hls/web-public/live.m3u8
@@ -1625,19 +1625,19 @@ https://tvdirecto.teleelx.es/stream/teleelx.m3u8
 https://nlb2-live.emitstream.com/hls/5z6oj7ziwxzfnj78vg2m/master.m3u8
 #EXTINF:-1 tvg-logo="https://graph.facebook.com/Telegranada/picture?width=200&height=200" tvg-name="TeleGranada" group-title="España",TeleGranada
 https://telegranada.es/hls/stream.m3u8
-#EXTINF:-1 tvg-logo="https://graph.facebook.com/teleminho/picture?width=200&height=200" tvg-name="Telemiño" group-title="España",Telemiño
+#EXTINF:-1 tvg-logo="https://i.imgur.com/8hWehAQ.png" tvg-name="Telemiño" group-title="España",Telemiño
 https://laregionlive.flumotion.cloud/laregionlive/smil:channel1.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="Teleonuba.es@SD" tvg-logo="https://i.imgur.com/cHMfmO7.png" group-title="España",Teleonuba (1080p)
 https://5f71743aa95e4.streamlock.net:1936/Teleonuba/endirecto/playlist.m3u8
 #EXTINF:-1 tvg-id="TeleSUR.TV" tvg-logo="https://graph.facebook.com/teleSUR/picture?width=200&height=200" tvg-name="TeleSUR Venezuela" group-title="España",TeleSUR Venezuela
 https://mblesmain01.telesur.ultrabase.net/mbliveMain/hd/playlist.m3u8
-#EXTINF:-1 tvg-id="TeleVigo.TV" tvg-logo="https://graph.facebook.com/televigo/picture?width=200&height=200" tvg-name="TeleVigo" group-title="España",TeleVigo
+#EXTINF:-1 tvg-id="TeleVigo.TV" tvg-logo="https://i.imgur.com/4iVmlFa.png" tvg-name="TeleVigo" group-title="España",TeleVigo
 https://stream-us-east-1.getpublica.com/playlist.m3u8?cb=[CACHEBUSTER]&network_id=16113&live=1&avod=0&hls_marker=1&position=preroll&pod_duration=120&app_bundle=com.streamingconnect.viva&app_domain=mirametv.live&app_category=linear_tv&ssai_enabled=1&content_cat=IAB1&content_channel=televigo&content_genre=tv_broadcaster&content_network=streamingconnect&content_rating=TV-G&us_privacy=[US_PRIVACY]&gdpr=[GDPR]&ifa_type=[IFA_TYPE]&min_ad_duration=6&max_ad_duration=120&content_id=[CONTENT_ID]
 #EXTINF:-1 tvg-logo="https://graph.facebook.com/Rtvalhaurin/picture?width=200&height=200" tvg-name="Televisión Alhaurín" group-title="España",Televisión Alhaurín
 https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=13354&live=1
 #EXTINF:-1 tvg-id="TenerifePlusTV.es@Main" tvg-logo="https://www.tenerifeplus.tv/assets/logo/tfplus.svg" group-title="España",Tenerife Plus TV
 https://k20.usastreams.com:8081/tenerifeplus/index.m3u8
-#EXTINF:-1 tvg-logo="https://graph.facebook.com/TG7tv/picture?width=200&height=200" tvg-name="TG7" group-title="España",TG7
+#EXTINF:-1 tvg-logo="https://i.imgur.com/bbEW4W1.png" tvg-name="TG7" group-title="España",TG7
 https://flu-01.hucame.es/TG7/index.fmp4.m3u8
 #EXTINF:-1 tvg-id="TitoTV.es@HD" tvg-logo="https://tvomix.com/Logos/Titotv.png" group-title="España",Tito TV (720p)
 https://cloud.tvomix.com/TITOTV/index.m3u8
@@ -1655,7 +1655,7 @@ https://play.cdn.enetres.net/091DB7AFBD77442B9BA2F141DCC182F5021/live.smil/playl
 https://nimble.tuyapro.es/app/tv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://graph.facebook.com/TV4LaVall/picture?width=200&height=200" tvg-name="TV 4 La Vall" group-title="España",TV 4 La Vall
 https://valldeuxo.gestec-video.com/hls/lavall.m3u8
-#EXTINF:-1 tvg-logo="https://graph.facebook.com/tvalmassora/picture?width=200&height=200" tvg-name="TV Almassora" group-title="España",TV Almassora
+#EXTINF:-1 tvg-logo="https://i.imgur.com/syeJXGh.png" tvg-name="TV Almassora" group-title="España",TV Almassora
 https://play.turesportmedia.com/hls/abr_tvalmassora/index.m3u8
 #EXTINF:-1 tvg-logo="https://graph.facebook.com/575943555801687/picture?width=200&height=200" tvg-name="TV Aranda" group-title="España",TV Aranda
 https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=12686&live=1
@@ -1663,15 +1663,15 @@ https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=12686&live=1
 https://d1oyt3v08gcy18.cloudfront.net/index-events.m3u8
 #EXTINF:-1 tvg-id="Canarias.TV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/spain/television-canaria-es.png" tvg-name="TV Canaria (RTVC)" group-title="España",TV Canaria (RTVC)
 https://rtvclive.flumotion.cloud/rtvc1live/smil:channel1PRG.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="Xarxa_TV_Costa_Brava.TV" tvg-logo="https://graph.facebook.com/tvcostabrava/picture?width=200&height=200" tvg-name="TV Costa Brava" group-title="España",TV Costa Brava
+#EXTINF:-1 tvg-id="Xarxa_TV_Costa_Brava.TV" tvg-logo="https://i.imgur.com/i6EnVZa.png" tvg-name="TV Costa Brava" group-title="España",TV Costa Brava
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36 CrKey/1.44.191160
 #EXTVLCOPT:http-referrer=https://player.instantvideocloud.net/
 https://liveingesta318.cdnmedia.tv/costabravatvlive/smil:live.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="TVR.TV" tvg-logo="https://pbs.twimg.com/profile_images/1777371033835569152/vuHm8KUZ_200x200.jpg" tvg-name="TV Rioja" group-title="España",TV Rioja
 https://5924d3ad0efcf.streamlock.net/riojatv/riojatvlive/playlist.m3u8
-#EXTINF:-1 tvg-id="Xarxa_TV_Sabadell_Valles.TV" tvg-logo="https://graph.facebook.com/tvsabadellvalles/picture?width=200&height=200" tvg-name="TV Sabadell - Vallès" group-title="España",TV Sabadell - Vallès
+#EXTINF:-1 tvg-id="Xarxa_TV_Sabadell_Valles.TV" tvg-logo="https://i.imgur.com/fSTsGbG.png" tvg-name="TV Sabadell - Vallès" group-title="España",TV Sabadell - Vallès
 https://ingest1-video.streaming-pro.com/canaltaronja/sabadell/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://graph.facebook.com/tvArtequatre/picture?width=200&height=200" tvg-name="tvA" group-title="España",tvA
+#EXTINF:-1 tvg-logo="https://i.imgur.com/aobkgrS.png" tvg-name="tvA" group-title="España",tvA
 https://streaming007.gestec-video.com/hls/artequatreTVA.m3u8
 #EXTINF:-1 tvg-id="TVEInternacionalAmerica.es@HD" tvg-logo="https://i.ibb.co/RpKLCMvp/tve.png" group-title="España",TVE Internacional America HD (1080p) [Geo-blocked]
 https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/tvei_ame_main_1080.m3u8
@@ -1691,11 +1691,11 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tve/live.livx/playlist.m3u8
 https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/star_main_1080.m3u8
 #EXTINF:-1 tvg-id="TVEStar.es@SD" tvg-logo="https://i.ibb.co/j98NY8Mr/starcolor.png" group-title="España" vybra-genero="series",TVE Star (576p)
 https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/star_main_576.m3u8
-#EXTINF:-1 tvg-id="TVGAL.TV" tvg-logo="https://graph.facebook.com/CRTVG/picture?width=200&height=200" tvg-name="TVG" group-title="España",TVG
+#EXTINF:-1 tvg-id="TVGAL.TV" tvg-logo="https://i.imgur.com/dvkzH8n.png" tvg-name="TVG" group-title="España",TVG
 https://crtvg-europa.flumotion.cloud/playlist_dvr.m3u8
 #EXTINF:-1 tvg-id="TVG2.TV" tvg-logo="https://graph.facebook.com/CRTVG/picture?width=200&height=200" tvg-name="TVG 2" group-title="España",TVG 2
 https://crtvg-tvg2.flumotion.cloud/playlist_dvr.m3u8
-#EXTINF:-1 tvg-logo="https://graph.facebook.com/oxabarinclub/picture?width=200&height=200" tvg-name="TVG Cativ@s" group-title="España",TVG Cativ@s
+#EXTINF:-1 tvg-logo="https://i.imgur.com/rS9i9RL.png" tvg-name="TVG Cativ@s" group-title="España",TVG Cativ@s
 https://crtvg-xabarinr2-schlive.flumotion.cloud/crtvglive/smil:channel7PRG.smil/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://graph.facebook.com/CRTVG/picture?width=200&height=200" tvg-name="TVG Eventos" group-title="España",TVG Eventos
 https://crtvg-events1.flumotion.cloud/playlist.m3u8
@@ -1705,9 +1705,9 @@ https://crtvg-events2.flumotion.cloud/playlist.m3u8
 https://crtvg-events3.flumotion.cloud/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://graph.facebook.com/CRTVG/picture?width=200&height=200" tvg-name="TVG Eventos" group-title="España",TVG Eventos
 https://crtvg-events4.flumotion.cloud/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://graph.facebook.com/oxabarinclub/picture?width=200&height=200" tvg-name="TVG Mociñ@s" group-title="España",TVG Mociñ@s
+#EXTINF:-1 tvg-logo="https://i.imgur.com/rS9i9RL.png" tvg-name="TVG Mociñ@s" group-title="España",TVG Mociñ@s
 https://crtvg-xabarinr3-schlive.flumotion.cloud/crtvglive/smil:channel8PRG.smil/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://graph.facebook.com/oxabarinclub/picture?width=200&height=200" tvg-name="TVG Pequerrech@s" group-title="España",TVG Pequerrech@s
+#EXTINF:-1 tvg-logo="https://i.imgur.com/rS9i9RL.png" tvg-name="TVG Pequerrech@s" group-title="España",TVG Pequerrech@s
 https://crtvg-xabarinr1-schlive.flumotion.cloud/crtvglive/smil:channel6PRG.smil/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://graph.facebook.com/CRTVG/picture?width=200&height=200" tvg-name="TVG Universo Castelao" group-title="España",TVG Universo Castelao
 https://crtvg-universo-castelao-schlive.flumotion.cloud/playlist.m3u8
@@ -1715,7 +1715,7 @@ https://crtvg-universo-castelao-schlive.flumotion.cloud/playlist.m3u8
 https://crtvg-infantil-schlive.flumotion.cloud/crtvglive/smil:channel5PRG.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="TVG2.es@SD" tvg-logo="https://i.imgur.com/yFy6gxg.png" group-title="España",TVG2 (720p) [Geo-blocked]
 https://crtvg-tvg2.flumotion.cloud/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://graph.facebook.com/TVM.Cordoba/picture?width=200&height=200" tvg-name="TVM Córdoba" group-title="España",TVM Córdoba
+#EXTINF:-1 tvg-logo="https://i.imgur.com/jN5k8Ob.png" tvg-name="TVM Córdoba" group-title="España",TVM Córdoba
 https://d16pwlnz9msuji.cloudfront.net/wct-dad9c712-1c61-4a61-aeee-8be9f5c9e6e9/continuous/8fbfd2f5-30c2-4d48-a24e-73f5d35ba491/index.m3u8
 #EXTINF:-1 tvg-id="TVOJesus.es@SD" tvg-logo="https://tvomix.com/Logos/Tvojesus.png" group-title="España",TVO Jesus (720p)
 https://cloud.tvomix.com/TVOJESUS/index.m3u8
@@ -1723,7 +1723,7 @@ https://cloud.tvomix.com/TVOJESUS/index.m3u8
 https://cloud.tvomix.com/TVOMIX/index.m3u8
 #EXTINF:-1 tvg-id="TVReus.es@SD" tvg-logo="https://i.imgur.com/Ee0C8UH.jpg" group-title="España",TVReus (720p) [Not 24/7]
 https://eu1.servers10.com:8081/8166/index.m3u8
-#EXTINF:-1 tvg-logo="https://graph.facebook.com/UneVinalopo/picture?width=200&height=200" tvg-name="Une Vinalopó" group-title="España",Une Vinalopó
+#EXTINF:-1 tvg-logo="https://i.imgur.com/WpGR7RQ.png" tvg-name="Une Vinalopó" group-title="España",Une Vinalopó
 https://streamingtvi.gestec-video.com/hls/unesd.m3u8
 #EXTINF:-1 tvg-id="UniversTV.es@SD" tvg-logo="https://i.imgur.com/EW2bfix.png" group-title="España",Univers TV (720p)
 https://cloud2.streaminglivehd.com:1936/universfaller/universfaller/playlist.m3u8
@@ -1735,7 +1735,7 @@ https://5940924978228.streamlock.net/j_Directo2/mp4:j_Directo2/playlist.m3u8
 https://ventdelnord.tv:8080/hls/directe.m3u8
 #EXTINF:-1 tvg-id="VOTV.es@SD" tvg-logo="https://i.imgur.com/1g2Z64L.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160" group-title="España",VOTV (1080p)
 https://ingest2-video.streaming-pro.com/votv/streaming_web/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://graph.facebook.com/xaloatb/picture?width=200&height=200" tvg-name="Xaloa Telebista" group-title="España",Xaloa Telebista
+#EXTINF:-1 tvg-logo="https://i.imgur.com/buitZQD.png" tvg-name="Xaloa Telebista" group-title="España",Xaloa Telebista
 https://streaming.mediacast.pro/live/xaloa/playlist.m3u8
 #EXTINF:-1 tvg-id="XPTVUS.es@SD" tvg-logo="https://i.imgur.com/1m7kDmc.png" group-title="España",XPTV US (720p)
 https://janus.xpbroadcasting.com:8443/hls/xptvUS.m3u8
@@ -1773,7 +1773,7 @@ https://cdnapisec.kaltura.com/p/2288691/sp/228869100/playManifest/entryId/1_fmx3
 https://ztnr.rtve.es/ztnr/6924117.m3u8
 #EXTINF:-1 tvg-id="RTVE_Conciertos_R3.TV" tvg-logo="https://graph.facebook.com/rtveplay/picture?width=200&height=200" tvg-name="Conciertos Radio 3 (RTVE)" group-title="España Regional",Conciertos Radio 3 (RTVE)
 https://rtvelivestream.rtve.es/eventual/gofast/playm11_main.m3u8
-#EXTINF:-1 tvg-id="Radio3.es@SD" tvg-logo="https://graph.facebook.com/radio3/picture?width=200&height=200" group-title="España Regional",Radio 3 (720p)
+#EXTINF:-1 tvg-id="Radio3.es@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/RNE_Radio_3_2026.svg/500px-RNE_Radio_3_2026.svg.png" group-title="España Regional",Radio 3 (720p)
 https://rtvelivestream.rtve.es/rtvesec/rne/rne3_main.m3u8
 #EXTINF:-1 tvg-id="RNE_Radio3.TV" tvg-logo="https://graph.facebook.com/radio3/picture?width=200&height=200" tvg-name="Radio 3 España" group-title="España Regional",Radio 3 España
 https://ztnr.rtve.es/ztnr/6982918.m3u8
@@ -1791,7 +1791,7 @@ https://nrvideo1.newradio.it:443/calimafm/calimafm/playlist.m3u8
 https://eu1.servers10.com:8081/8116/index.m3u8
 #EXTINF:-1 tvg-id="RNE.TV" tvg-logo="https://graph.facebook.com/radionacionalrne/picture?width=200&height=200" tvg-name="Radio Nacional" group-title="España Regional",Radio Nacional
 https://ztnr.rtve.es/ztnr/6982891.m3u8
-#EXTINF:-1 tvg-logo="https://graph.facebook.com/CRTVG/picture?width=200&height=200" tvg-name="TVG Mira Radio Galega" group-title="España Regional",TVG Mira Radio Galega
+#EXTINF:-1 tvg-logo="https://i.imgur.com/dvkzH8n.png" tvg-name="TVG Mira Radio Galega" group-title="España Regional",TVG Mira Radio Galega
 https://crtvg-mirarg-schlive.flumotion.cloud/crtvglive/smil:channel1PRG.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="ClaroSports.mx@SD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/claro-sports-lam.png" group-title="México",Claro Sports (1080p)
 http://45.171.64.30:6060/play/a00w/index.m3u8
@@ -2967,7 +2967,7 @@ https://6836041ea1117.streamlock.net/tvodia/tvodia/playlist.m3u8
 https://video04.logicahost.com.br/petloverstv/petloverstv/playlist.m3u8
 #EXTINF:-1 tvg-id="PlenaTV.br@SD" tvg-logo="https://i.imgur.com/lH4RT7b.png" group-title="Brasil",Plena TV (720p)
 https://cdn.jmvstream.com/w/LVW-9591/LVW9591_PmXtgATnaS/playlist.m3u8
-#EXTINF:-1 tvg-id="PlenitudeTV.br@SD" tvg-logo="" group-title="Brasil",Plenitude TV (1080p)
+#EXTINF:-1 tvg-id="PlenitudeTV.br@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/pt/b/be/TV_Plenitude.png" group-title="Brasil",Plenitude TV (1080p)
 https://strv.painelvox.top/plenitude/plenitude/playlist.m3u8
 #EXTINF:-1 tvg-id="PrimerTV.br@SD" tvg-logo="https://i.imgur.com/PMptSP3.png" group-title="Brasil",Primer TV (1080p)
 http://200.194.238.229:8383/live/primer/playlist.m3u8
@@ -3758,13 +3758,13 @@ https://streamunoapp.com:3149/live/alegretvlive.m3u8
 https://stream.haislin.com/ls_j3BOKxBbUJ/index.m3u8
 #EXTINF:-1 tvg-id="Ame47.do@SD" tvg-logo="https://i.imgur.com/MUEbjeP.png" group-title="Rep. Dominicana",Ame 47 (576p)
 https://ss2.tvrdomi.com:1936/ame47/ame47/playlist.m3u8
-#EXTINF:-1 tvg-id="AtabalTV.do@HD" tvg-logo="https://imgur.com/QWR9SOH.png" group-title="Rep. Dominicana",Atabal TV (1080p) [Not 24/7]
+#EXTINF:-1 tvg-id="AtabalTV.do@HD" tvg-logo="https://i.imgur.com/QWR9SOH.png" group-title="Rep. Dominicana",Atabal TV (1080p) [Not 24/7]
 https://vdopanel.jlahozconsulting.com:3648/live/atabaltvlive.m3u8
 #EXTINF:-1 tvg-id="BajoTechoTV.do@SD" tvg-logo="https://i.imgur.com/I2wRq88.png" group-title="Rep. Dominicana",Bajo Techo TV (1080p) [Not 24/7]
 https://fox.hostlagarto.com:8081/bajotechotv/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="BaniVision.do@HD" tvg-logo="https://www.banivision.com/wp-content/uploads/2023/04/Bani-Vision-Favicon.png" group-title="Rep. Dominicana",Bani Vision (720p) [Not 24/7]
 https://videostream.shockmedia.com.ar/hls/banivision/banivision.m3u8
-#EXTINF:-1 tvg-id="BebetoTV.do@SD" tvg-logo="" group-title="Rep. Dominicana",Bebeto TV (1080p)
+#EXTINF:-1 tvg-id="BebetoTV.do@SD" tvg-logo="https://bebetohd.com/imagen/logo.png" group-title="Rep. Dominicana",Bebeto TV (1080p)
 https://cloud5.livescast.com:19360/bebetotv/bebetotv.m3u8
 #EXTINF:-1 tvg-id="Bellavision.do@SD" tvg-logo="https://i.imgur.com/XqQ3kCs.png" group-title="Rep. Dominicana",Bellavision (1080p) [Not 24/7]
 https://fox.hostlagarto.com:8081/bellavision8hd/tracks-v1a1/mono.m3u8
@@ -3792,7 +3792,7 @@ https://183.giatvcdn.com/ssh101/ssh101/canalmulti24/playlist.m3u8
 https://ss2.tvrdomi.com:1936/carivision/carivision/playlist.m3u8
 #EXTINF:-1 tvg-id="CascaraTV.do@SD" tvg-logo="https://i.imgur.com/DEUR7mB.png" group-title="Rep. Dominicana",Cascara TV (720p)
 https://ss2.tvrdomi.com:1936/cascaratv/cascaratv/playlist.m3u8
-#EXTINF:-1 tvg-id="CenovisionHD.do@HD" tvg-logo="https://imgur.com/ShPaOvn.jpg" group-title="Rep. Dominicana",Cenovision HD (720p)
+#EXTINF:-1 tvg-id="CenovisionHD.do@HD" tvg-logo="https://i.imgur.com/ShPaOvn.jpg" group-title="Rep. Dominicana",Cenovision HD (720p)
 https://5790d294af2dc.streamlock.net/cenovision/cenovision/playlist.m3u8
 #EXTINF:-1 tvg-id="CibaenaTV.do@SD" tvg-logo="https://i.imgur.com/iHjdckl.png" group-title="Rep. Dominicana",Cibaena TV (720p)
 https://streamunoapp.com:3958/live/cibaenatvlive.m3u8
@@ -3810,7 +3810,7 @@ https://streamunoapp.com:3057/live/clarovisiontvlive.m3u8
 https://edge.essastream.com/cntmas/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="COCOTV.do@SD" tvg-logo="https://i.imgur.com/CnAc7jU.png" group-title="Rep. Dominicana",COCO TV (1080p) [Not 24/7]
 https://edge.essastream.com/canalcocotv/playlist.m3u8
-#EXTINF:-1 tvg-id="CodigoTV.do@HD" tvg-logo="https://imgur.com/DbjywI3.png" group-title="Rep. Dominicana",Codigo TV (1080p) [Not 24/7]
+#EXTINF:-1 tvg-id="CodigoTV.do@HD" tvg-logo="https://i.imgur.com/DbjywI3.png" group-title="Rep. Dominicana",Codigo TV (1080p) [Not 24/7]
 https://edge.essastream.com/codigotv/playlist.m3u8
 #EXTINF:-1 tvg-id="ColimdoTV.do@SD" tvg-logo="https://i.imgur.com/ZeUgLCa.png" group-title="Rep. Dominicana",Colimdo TV (1080p)
 https://edge.livestreaminggroup.info/colimdotvlive/index.m3u8
@@ -3826,11 +3826,11 @@ https://fox.hostlagarto.com:8081/cromtv/tracks-v1a1/mono.m3u8
 https://cdnfox.hostlagarto.com/cct49/index.m3u8
 #EXTINF:-1 tvg-id="CVVisionTV.do@SD" tvg-logo="https://dominicanchannels.com/wp-content/uploads/ccviison-1.png" group-title="Rep. Dominicana",CV Vision TV (288p) [Geo-blocked]
 https://eu1.servers10.com:8081/8128/index.m3u8
-#EXTINF:-1 tvg-id="DeltaTVCanal50.do@SD" tvg-logo="https://imgur.com/Z1K1tyl.jpg" group-title="Rep. Dominicana",Delta TV Canal 50 (720p) [Not 24/7]
+#EXTINF:-1 tvg-id="DeltaTVCanal50.do@SD" tvg-logo="https://i.imgur.com/Z1K1tyl.jpg" group-title="Rep. Dominicana",Delta TV Canal 50 (720p) [Not 24/7]
 https://fox.hostlagarto.com:8081/deltatv50/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="DigitalVision63.do@SD" tvg-logo="https://i.imgur.com/FQkLIMR.png" group-title="Rep. Dominicana",Digital Vision 63 (720p) [Geo-blocked]
 https://ss2.tvrdomi.com:1936/digitalvision/digitalvision/playlist.m3u8
-#EXTINF:-1 tvg-id="Ecovision.do@SD" tvg-logo="https://imgur.com/Y4ahiYu.png" group-title="Rep. Dominicana",Ecovision (720p)
+#EXTINF:-1 tvg-id="Ecovision.do@SD" tvg-logo="https://i.imgur.com/Y4ahiYu.png" group-title="Rep. Dominicana",Ecovision (720p)
 https://streaming.grupomediosdelnorte.com:19360/ecovision/ecovision.m3u8
 #EXTINF:-1 tvg-id="ElNuevoDiarioTV.do@SD" tvg-logo="https://i.imgur.com/yjuTl6N.png" http-referrer="https://nuevodiario01.streamprolive.com/i/cp/hls/player.html" group-title="Rep. Dominicana",El Nuevo Diario TV (480p)
 #EXTVLCOPT:http-referrer=https://nuevodiario01.streamprolive.com/i/cp/hls/player.html
@@ -3857,7 +3857,7 @@ https://streaming.grupomediosdelnorte.com:19360/galaxiateve/galaxiateve.m3u8
 https://fox.hostlagarto.com:8081/ghtelevision/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="GiTelevision.do@SD" tvg-logo="https://i.imgur.com/br9TNG8.png" group-title="Rep. Dominicana",Gi Television (720p) [Not 24/7]
 https://canal.gitelevisionserver.com/live/DIEEFIh506fL8huspvl0f0c2PZF3/index.m3u8
-#EXTINF:-1 tvg-id="GlobalSocialTV.do@SD" tvg-logo="https://imgur.com/sGN1NbR.png" http-referrer="https://player.castr.com/" http-user-agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/113.0.0.0 Safari/537.36" group-title="Rep. Dominicana",Global Social TV (720p) [Not 24/7]
+#EXTINF:-1 tvg-id="GlobalSocialTV.do@SD" tvg-logo="https://i.imgur.com/sGN1NbR.png" http-referrer="https://player.castr.com/" http-user-agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/113.0.0.0 Safari/537.36" group-title="Rep. Dominicana",Global Social TV (720p) [Not 24/7]
 #EXTVLCOPT:http-referrer=https://player.castr.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/113.0.0.0 Safari/537.36
 https://stream.castr.com/6809124f3f3e7e594c63cf15/live_8e5d0b50206a11f08690576446b3c082/index.fmp4.m3u8
@@ -3871,9 +3871,9 @@ https://cdn.streamingcpanel.com:3447/live/hainavisionlive.m3u8
 https://fox.hostlagarto.com:8081/hmtv/index.m3u8
 #EXTINF:-1 tvg-id="HTVLive.do@SD" tvg-logo="https://i.imgur.com/0WBsAin.png" group-title="Rep. Dominicana",HTV Live (1080p) [Not 24/7]
 https://stream1.28tv.online/HTVLiveCanal52/index.m3u8
-#EXTINF:-1 tvg-id="InformeTV.do@HD" tvg-logo="https://imgur.com/TmJaXrO.jpg" group-title="Rep. Dominicana",Informe TV (1080p) [Not 24/7]
+#EXTINF:-1 tvg-id="InformeTV.do@HD" tvg-logo="https://i.imgur.com/TmJaXrO.jpg" group-title="Rep. Dominicana",Informe TV (1080p) [Not 24/7]
 https://edge.essastream.com/informetv/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="JARABACOATV.do@HD" tvg-logo="https://imgur.com/m9WCrlw.jpg" group-title="Rep. Dominicana",JARABACOA TV (1080p) [Not 24/7]
+#EXTINF:-1 tvg-id="JARABACOATV.do@HD" tvg-logo="https://i.imgur.com/m9WCrlw.jpg" group-title="Rep. Dominicana",JARABACOA TV (1080p) [Not 24/7]
 https://streaming.jarabacoatv.com/Jarabacoa_tv/playlist.m3u8
 #EXTINF:-1 tvg-id="LaHoraTV.do@HD" tvg-logo="https://lahoratv.org/imagen/lahora.jpeg" group-title="Rep. Dominicana",La Hora TV (720p) [Not 24/7]
 https://edge.enhdtv.com/8206/index.m3u8
@@ -3903,9 +3903,9 @@ https://5790d294af2dc.streamlock.net/markatv/markatv/playlist.m3u8
 https://cnn.hostlagarto.com/megacinetv/playlist.m3u8
 #EXTINF:-1 tvg-id="MegaVisionTV.do@SD" tvg-logo="https://i.imgur.com/u5ECnZd.png" group-title="Rep. Dominicana",MegaVision TV (480p)
 http://server3.prostudionetwork.com:1943/megavision/MV/playlist.m3u8
-#EXTINF:-1 tvg-id="MITurnoTV.do@SD" tvg-logo="https://imgur.com/uODDaEY.png" group-title="Rep. Dominicana",MI Turno TV
+#EXTINF:-1 tvg-id="MITurnoTV.do@SD" tvg-logo="https://i.imgur.com/uODDaEY.png" group-title="Rep. Dominicana",MI Turno TV
 https://video.udwn.net:19360/miturnotv/miturnotv.m3u8
-#EXTINF:-1 tvg-id="MiavisionTV.do@HD" tvg-logo="https://imgur.com/Bbcrjvs.png" group-title="Rep. Dominicana",Miavision TV (1080p) [Not 24/7]
+#EXTINF:-1 tvg-id="MiavisionTV.do@HD" tvg-logo="https://i.imgur.com/Bbcrjvs.png" group-title="Rep. Dominicana",Miavision TV (1080p) [Not 24/7]
 https://edge.essastream.com/miavisiontv/playlist.m3u8
 #EXTINF:-1 tvg-id="728" tvg-name="Microvision" tvg-logo="https://cdn.m3u.cl/logo/728_Microvision.jpg" group-title="Rep. Dominicana",Microvision | DO
 https://streaming.telecablecentral.com.do/live/MicroHD/playlist.m3u8?PlaylistM3UCL
@@ -3925,7 +3925,7 @@ https://cnn.hostlagarto.com/ntvnavarrete/index.m3u8
 https://5790d294af2dc.streamlock.net/Nexxo/Nexxo/playlist.m3u8
 #EXTINF:-1 tvg-id="NitidaTV.do@SD" tvg-logo="https://i.imgur.com/z9JkxcM.png" group-title="Rep. Dominicana",Nitida TV (720p) [Not 24/7]
 https://vs20.live.opencaster.com/bznudxxdtppv/index.m3u8
-#EXTINF:-1 tvg-id="Noticias16.do@SD" tvg-logo="" group-title="Rep. Dominicana",Noticias 16 (720p) [Not 24/7]
+#EXTINF:-1 tvg-id="Noticias16.do@SD" tvg-logo="https://noticias16.com.do/wp-content/uploads/2025/06/cropped-FEED-POST-2.png" group-title="Rep. Dominicana",Noticias 16 (720p) [Not 24/7]
 https://edge.essastream.com/noticias16/playlist.m3u8
 #EXTINF:-1 tvg-id="OEPMTV.do@SD" tvg-logo="https://i.imgur.com/QghtwMB.jpeg" group-title="Rep. Dominicana",OEPM TV (720p)
 https://cnn.hostlagarto.com/oepmtelevision/tracks-v1a1/mono.m3u8
@@ -3941,7 +3941,7 @@ https://edge.essastream.com/portaldigital/index.m3u8
 https://fox.hostlagarto.com:8081/pronemstv/playlist.m3u8
 #EXTINF:-1 tvg-id="PuntaCanaTV.do@SD" tvg-logo="https://i.imgur.com/KF7fLTx.png" group-title="Rep. Dominicana",Punta Cana TV (720p) [Not 24/7]
 https://fox.hostlagarto.com:8081/puntacanatv/index.m3u8
-#EXTINF:-1 tvg-id="PuntoTV.do@SD" tvg-logo="https://imgur.com/vfvN6ox.png" group-title="Rep. Dominicana",Punto TV (1080p) [Not 24/7]
+#EXTINF:-1 tvg-id="PuntoTV.do@SD" tvg-logo="https://i.imgur.com/vfvN6ox.png" group-title="Rep. Dominicana",Punto TV (1080p) [Not 24/7]
 https://fox.hostlagarto.com:8081/puntotv/index.m3u8
 #EXTINF:-1 tvg-id="PuntoTVDigital40.do@SD" tvg-logo="https://puntotvdigital.net/wp-content/uploads/2024/02/logo.png" group-title="Rep. Dominicana",Punto TV Digital 40 (360p) [Geo-blocked]
 https://ss2.tvrdomi.com:1936/puntotvdigital/puntotvdigital/playlist.m3u8
@@ -4001,7 +4001,7 @@ https://vdopanel.jlahozconsulting.com/p/3417/hybrid/play.m3u8
 https://teleola.ddns.net/hls/stream.m3u8
 #EXTINF:-1 tvg-id="TelePoderTV.do@HD" tvg-logo="https://www.telepoder.online/wp-content/uploads/2024/02/cropped-cropped-Logo-PoderTV2.png" group-title="Rep. Dominicana",Tele Poder TV (720p) [Not 24/7]
 https://cdn.telepoder.online:3229/dash/stream.m3u8
-#EXTINF:-1 tvg-id="TeleProyectoTV.do@HD" tvg-logo="https://imgur.com/LmBxN5x.png" group-title="Rep. Dominicana",Tele Proyecto TV (720p) [Not 24/7]
+#EXTINF:-1 tvg-id="TeleProyectoTV.do@HD" tvg-logo="https://i.imgur.com/LmBxN5x.png" group-title="Rep. Dominicana",Tele Proyecto TV (720p) [Not 24/7]
 https://5790d294af2dc.streamlock.net/Teleproyecto/Teleproyecto/playlist.m3u8
 #EXTINF:-1 tvg-id="TeleBendicion.do@SD" tvg-logo="https://i.imgur.com/nh4sNVI.png" group-title="Rep. Dominicana",TeleBendicion (720p) [Not 24/7]
 https://ss2.tvrdomi.com:1936/telebendicion/telebendicion/playlist.m3u8
@@ -4011,13 +4011,13 @@ https://edge.essastream.com/telecanal12/tracks-v1a1/mono.m3u8
 https://edge.essastream.com/telecanal28/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="TeleCibaoHD.do@SD" tvg-logo="https://i.imgur.com/IpInp05.png" group-title="Rep. Dominicana",TeleCibaoHD (720p) [Not 24/7]
 https://edge.essastream.com/telecibaotv/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="TelecomercioTV.do@SD" tvg-logo="https://imgur.com/FtV5TCs.jpg" group-title="Rep. Dominicana",Telecomercio TV (720p) [Not 24/7]
+#EXTINF:-1 tvg-id="TelecomercioTV.do@SD" tvg-logo="https://i.imgur.com/FtV5TCs.jpg" group-title="Rep. Dominicana",Telecomercio TV (720p) [Not 24/7]
 https://streaming.grupomediosdelnorte.com:19360/telecomerciotv/telecomerciotv.m3u8
 #EXTINF:-1 tvg-id="Teleimpacto.do@SD" tvg-logo="https://i.imgur.com/dBEysOV.png" group-title="Rep. Dominicana",Teleimpacto (720p) [Not 24/7]
 https://vpss2003.streamprolive.com/hls/live.m3u8
 #EXTINF:-1 tvg-id="Telemax.do@SD" tvg-logo="https://i.imgur.com/QvKmjvV.png" group-title="Rep. Dominicana",Telemax (Dominican Republic) (1080p) [Not 24/7]
 https://edge.essastream.com/telemax/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="TelemetroTV.do@SD" tvg-logo="https://imgur.com/Ck2NL0t.png" group-title="Rep. Dominicana",Telemetro TV [Not 24/7]
+#EXTINF:-1 tvg-id="TelemetroTV.do@SD" tvg-logo="https://i.imgur.com/Ck2NL0t.png" group-title="Rep. Dominicana",Telemetro TV [Not 24/7]
 https://streamunoapp.com:3366/live/telemetrolive.m3u8
 #EXTINF:-1 tvg-id="Telemicro.do@HD" tvg-logo="https://i.imgur.com/WhgySAk.png" group-title="Rep. Dominicana",Telemicro HD (720p) [Geo-blocked]
 https://cdn4.wind.do/streams/telemicro/telemicro_1080.m3u8
@@ -4059,7 +4059,7 @@ https://ss2.tvrdomi.com:1936/tigueritostv/tigueritostv/playlist.m3u8
 https://ss2.tvrdomi.com:1936/nuevaisabelatv/nuevaisabelatv/playlist.m3u8
 #EXTINF:-1 tvg-id="TomAndJerry.do@HD" tvg-logo="https://gia.tv/streams/pptv/208314.jpg?1750373428" group-title="Rep. Dominicana",Tom And Jerry (720p) [Not 24/7]
 https://183.giatvcdn.com/giatvplayout7/giatv-208314/playlist.m3u8
-#EXTINF:-1 tvg-id="TourSpotTV.do@HD" tvg-logo="https://imgur.com/khj869k.png" group-title="Rep. Dominicana",Tour Spot TV (1280p) [Not 24/7]
+#EXTINF:-1 tvg-id="TourSpotTV.do@HD" tvg-logo="https://i.imgur.com/khj869k.png" group-title="Rep. Dominicana",Tour Spot TV (1280p) [Not 24/7]
 https://fox.hostlagarto.com:8081/toursporttv/playlist.m3u8
 #EXTINF:-1 tvg-id="TVCotuiCanal31.do@SD" tvg-logo="https://i.imgur.com/sMF7JDm.png" group-title="Rep. Dominicana",TV Cotui Canal 31 (1080p) [Not 24/7]
 https://183.giatvcdn.com/ssh101/ssh101/tvcotui/playlist.m3u8
@@ -4093,11 +4093,11 @@ https://edge.essastream.com/xtratv/index.m3u8
 https://ss2.tvrdomi.com:1936/xtremochannel/xtremochannel/playlist.m3u8
 #EXTINF:-1 tvg-id="Yunavision.do@SD" tvg-logo="https://i.imgur.com/YjceEv5.png" group-title="Rep. Dominicana",Yunavision (720p) [Not 24/7]
 https://tele-stream.telecasa.net/live/st1/yunavision-hd/index.m3u8
-#EXTINF:-1 tvg-id="ZonavisionTV.do@SD" tvg-logo="https://imgur.com/B3PrrMH.png" group-title="Rep. Dominicana",Zonavision TV (720p) [Not 24/7]
+#EXTINF:-1 tvg-id="ZonavisionTV.do@SD" tvg-logo="https://i.imgur.com/B3PrrMH.png" group-title="Rep. Dominicana",Zonavision TV (720p) [Not 24/7]
 https://ds.tvabierta.net/memfs/b295f254-7af9-45e4-bfc6-7e0bba41929d.m3u8
 #EXTINF:-1 tvg-id="Canal4RD.do@SD" tvg-logo="https://i.imgur.com/3AqCAji.png" group-title="Rep. Dominicana Regional",Canal 4 RD (1080p)
 https://cdn.protvradiostream.com/canal4rd-1/ngrp:canal4rd-1_all/playlist.m3u8
-#EXTINF:-1 tvg-id="Canal70.do@HD" tvg-logo="https://imgur.com/LfcHA2d.jpg" group-title="Rep. Dominicana Regional",Canal 70 (1080p)
+#EXTINF:-1 tvg-id="Canal70.do@HD" tvg-logo="https://i.imgur.com/LfcHA2d.jpg" group-title="Rep. Dominicana Regional",Canal 70 (1080p)
 https://183.giatvcdn.com/giatv/giatv-cnal70tv/cnal70tv/playlist.m3u8
 #EXTINF:-1 tvg-id="Cubavision.cu@SD" tvg-logo="https://i.imgur.com/ki9ipMU.png" http-referrer="https://teveo.cu/" http-user-agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36" group-title="Cuba",Cubavision (720p) [Not 24/7]
 #EXTVLCOPT:http-referrer=https://teveo.cu/
